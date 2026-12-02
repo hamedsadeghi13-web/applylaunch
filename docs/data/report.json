@@ -233,7 +233,7 @@
   "duplicates_dropped_last_run": 4604,
   "stale_or_expired_dropped_last_run": 0,
   "failed_sources": 385,
-  "new_positions_first_seen_today": 2927,
+  "new_positions_first_seen_today": 0,
   "discovery_by_method": {
    "openalex": 1852,
    "institutions-db": 15068,
@@ -777,6 +777,6 @@
    "RO": 301,
    "PL": 280
   },
-  "updated": "2026-11-28"
+  "updated": "2026-12-01"
  }
 }
