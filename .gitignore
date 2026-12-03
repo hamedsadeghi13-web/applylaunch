@@ -1,2 +1,6 @@
 *.pyc
 __pycache__/
+
+# half-written files from an interrupted save (crawler writes *.tmp then renames)
+docs/data/*.tmp
+crawler/*.tmp

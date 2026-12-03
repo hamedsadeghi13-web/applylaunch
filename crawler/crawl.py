@@ -648,7 +648,19 @@ def main():
             if done[0] % 25 == 0:
                 print(f'  {done[0]}/{len(todo)} sources, {len(pos)} positions, {int(time.time()-t0)}s', flush=True)
 
+    save_lock = threading.Lock()                 # periodic / watchdog / final saves must never run at the same time
+
+    def write_atomic(path, obj):
+        tmp = path + '.tmp'                      # a crash while writing leaves the previous complete file in place (*.tmp is git-ignored)
+        with open(tmp, 'w', encoding='utf-8') as f:
+            json.dump(obj, f, ensure_ascii=False, separators=(',', ':'))
+        return tmp
+
     def save():
+        with save_lock:
+            return _save()
+
+    def _save():
         """clean + publish + checkpoint (end of run, every 15 min, and by the watchdog)"""
         import guard
         with lock:
@@ -673,12 +685,15 @@ def main():
         PRIV = ('sid', 'desc', 'req', 'rt', 'ks', 'enr', 'enr_fail')            # page text lives in text.json (loaded on demand), not in the search index
         pub = [{k: v for k, v in r.items() if k not in PRIV} for r in out]
         txt = {str(r['id']): [r.get('desc', ''), r.get('req', ''), r.get('rt', '')] for r in out if r.get('desc') or r.get('req') or r.get('rt')}
-        json.dump(dict(updated=TODAY.isoformat(), count=len(txt), text=txt), open(os.path.join(os.path.dirname(a.out), 'text.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         os.makedirs(os.path.dirname(a.out) or '.', exist_ok=True)
-        json.dump(dict(updated=TODAY.isoformat(), count=len(pub), positions=pub), open(a.out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        tp = os.path.join(os.path.dirname(a.out), 'text.json')
+        t_txt = write_atomic(tp, dict(updated=TODAY.isoformat(), count=len(txt), text=txt))
+        t_pos = write_atomic(a.out, dict(updated=TODAY.isoformat(), count=len(pub), positions=pub))
         assert len({r['id'] for r in out}) == len(out), 'duplicate ids in output'
         meta = dict(updated=TODAY.isoformat(), render=render.stats(), duplicates_dropped=dup_n[0], expired_or_stale_dropped=stale_n[0], id_collisions_resolved=len(idx.changes))
-        json.dump(dict(positions=pos_c, sources=ss_c, meta=meta), open(a.state, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        t_st = write_atomic(a.state, dict(positions=pos_c, sources=ss_c, meta=meta))
+        for t, f in ((t_txt, tp), (t_pos, a.out), (t_st, a.state)):   # all three are complete on disk before any is replaced
+            os.replace(t, f)
         return out, ss_c
 
     import guard
