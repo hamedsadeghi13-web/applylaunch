@@ -600,6 +600,9 @@ def main():
     state = json.load(open(a.state, encoding='utf-8')) if os.path.exists(a.state) else {}
     pos = state.get('positions', {})
     print('retyped stored positions:', retype_stored(pos), flush=True)
+    import ids as IDS
+    idx = IDS.IdIndex(pos)                                   # ids must be unique (crc32 collisions are repaired here, deterministically)
+    print('id collisions repaired:', [(k[:70], o, n) for k, o, n in idx.changes], flush=True)
     sstat = state.get('sources', {})
     # sources that failed many times in a row are retried only once a week
     def due(s):
@@ -634,6 +637,7 @@ def main():
                 r.setdefault('ks', 't')
                 r['first_seen'] = now
                 r['last_seen'] = now
+                idx.assign(k, r)
                 pos[k] = r
             old = sstat.get(s['id'], {})
             sstat[s['id']] = dict(name=s['name'], last_try=now, ok=stat['ok'], found=stat['found'], new=stat['new'], err=stat['err'],
@@ -647,6 +651,8 @@ def main():
     def save():
         """clean + publish + checkpoint (end of run, every 15 min, and by the watchdog)"""
         import guard
+        with lock:
+            idx.resolve(pos)                                       # invariant check before publishing: one id per record
         pos_c, ss_c = guard.snapshot(pos), guard.snapshot(sstat)
         out, seen_key = [], set()
         dup_n[0] = stale_n[0] = 0
@@ -670,7 +676,8 @@ def main():
         json.dump(dict(updated=TODAY.isoformat(), count=len(txt), text=txt), open(os.path.join(os.path.dirname(a.out), 'text.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         os.makedirs(os.path.dirname(a.out) or '.', exist_ok=True)
         json.dump(dict(updated=TODAY.isoformat(), count=len(pub), positions=pub), open(a.out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-        meta = dict(updated=TODAY.isoformat(), render=render.stats(), duplicates_dropped=dup_n[0], expired_or_stale_dropped=stale_n[0])
+        assert len({r['id'] for r in out}) == len(out), 'duplicate ids in output'
+        meta = dict(updated=TODAY.isoformat(), render=render.stats(), duplicates_dropped=dup_n[0], expired_or_stale_dropped=stale_n[0], id_collisions_resolved=len(idx.changes))
         json.dump(dict(positions=pos_c, sources=ss_c, meta=meta), open(a.state, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         return out, ss_c
 

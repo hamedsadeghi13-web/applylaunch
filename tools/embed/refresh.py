@@ -13,7 +13,13 @@ def main(argv=None):
     ap=argparse.ArgumentParser();ap.add_argument('--docs',default=os.path.join(HERE,'..','..','docs'));ap.add_argument('--state',default=os.path.join(HERE,'state'));ap.add_argument('--embedder',default='st');a=ap.parse_args(argv)
     D=os.path.join(a.docs,'data');binp,jsp,crcp=os.path.join(D,'affinity.bin'),os.path.join(D,'affinity.json'),os.path.join(a.state,'affinity.crc')
     meta=json.load(open(jsp));nd=meta['nd'];assert meta['version']==1 and meta['text_spec']==spec.TEXT_SPEC,'text spec / format changed - rebuild with a new freeze'
-    P,T,_=embed.load_data(D);ids=[p['id'] for p in P];assert len(set(ids))==len(ids)
+    P,T,_=embed.load_data(D)
+    seen=set();dups=[];P2=[]
+    for p in P:                       # the site keeps the FIRST record of an id (normPos); mirror that and say so loudly - duplicates are an upstream bug (crawler/ids.py)
+        if p['id'] in seen:dups.append(p['id']);continue
+        seen.add(p['id']);P2.append(p)
+    if dups:print(f"::warning::positions.json has {len(dups)} duplicate id(s) {dups[:5]}; only the first record of each gets an affinity row")
+    P=P2;ids=[p['id'] for p in P]
     texts=[spec.opp_text(p,T.get(str(p['id']))) for p in P];crc=np.array([zlib.crc32(t.encode())&0xffffffff for t in texts],dtype='<u4')
     old_ids=np.frombuffer(open(binp,'rb').read(meta['n']*4),dtype='<u4').tolist() if os.path.exists(binp) and meta['n'] else []
     oldU=np.frombuffer(open(binp,'rb').read(),dtype=np.uint8,offset=meta['n']*4).reshape(meta['n'],nd) if old_ids else np.zeros((0,nd),np.uint8)

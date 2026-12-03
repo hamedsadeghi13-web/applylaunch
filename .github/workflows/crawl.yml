@@ -48,8 +48,12 @@ jobs:
           BUDGET_MIN: "210"
           WORKERS: "24"
           RENDER_BUDGET_MIN: "45"
+      - name: Check data invariants (unique ids, text.json matches positions)
+        id: inv
+        if: always()
+        run: python tests/test_data_invariants.py && python tests/test_ids.py
       - name: Publish data
-        if: always()          # also commit partial results if the run above failed or was stopped
+        if: always() && steps.inv.outcome != 'failure'          # never publish data that breaks the invariants; partial results are still committed otherwise
         run: |
           git config user.name  "applylaunch-bot"
           git config user.email "bot@users.noreply.github.com"
