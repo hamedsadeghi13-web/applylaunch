@@ -226,13 +226,13 @@
   "needs_adapter_count": 520,
   "registry_js_required": 503,
   "browser": {
-   "rendered": 142,
-   "failed": 1,
-   "seconds": 1816,
-   "available": true
+   "rendered": 0,
+   "failed": 0,
+   "seconds": 0,
+   "available": false
   },
   "duplicates_dropped_last_run": 6868,
-  "stale_or_expired_dropped_last_run": 64,
+  "stale_or_expired_dropped_last_run": 0,
   "failed_sources": 438,
   "new_positions_first_seen_today": 3565,
   "discovery_by_method": {
@@ -699,10 +699,10 @@
    "Postdoc": 2625,
    "Scholarship": 21747,
    "Master": 11608,
-   "Internship": 2108,
+   "Internship": 1935,
    "PhD": 23746,
    "Research job": 114,
-   "Other": 4158
+   "Other": 4331
   },
   "with_deadline": 1878,
   "with_salary": 1976,
