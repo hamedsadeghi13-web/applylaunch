@@ -226,7 +226,7 @@
    "R606c3f8a"
   ],
   "needs_adapter_count": 550,
-  "registry_js_required": 528,
+  "registry_js_required": 529,
   "browser": {
    "rendered": 0,
    "failed": 0,
@@ -240,7 +240,7 @@
   "discovery_by_method": {
    "institutions-db": 26663,
    "ror": 2968,
-   "openalex": 3292,
+   "openalex": 3412,
    "wikidata": 281,
    "hub-seed": 11
   },
@@ -449,7 +449,7 @@
    "AS": 1
   },
   "discovered_sources_by_country": {
-   "US": 4232,
+   "US": 4233,
    "CN": 2819,
    "IN": 2304,
    "ID": 2225,
@@ -460,8 +460,8 @@
    "GB": 651,
    "BR": 644,
    "DE": 640,
+   "FR": 573,
    "UA": 554,
-   "FR": 544,
    "KR": 531,
    "MY": 502,
    "NG": 474,
@@ -471,8 +471,8 @@
    "PK": 362,
    "PL": 338,
    "IT": 327,
+   "CH": 326,
    "ES": 310,
-   "CH": 296,
    "NL": 284,
    "BD": 283,
    "CO": 277,
@@ -480,28 +480,28 @@
    "TH": 265,
    "VN": 261,
    "TR": 252,
-   "AT": 228,
+   "AT": 230,
    "AR": 227,
+   "BE": 215,
    "TW": 213,
-   "BE": 203,
+   "SE": 196,
    "RO": 194,
-   "SE": 188,
-   "FI": 185,
+   "FI": 193,
+   "DK": 186,
    "IL": 182,
    "EG": 176,
    "PE": 167,
-   "DK": 166,
    "GH": 159,
    "CZ": 156,
    "CL": 155,
    "HU": 154,
    "GR": 153,
+   "NO": 149,
    "UZ": 148,
    "KZ": 147,
    "SG": 147,
    "DZ": 144,
    "ZA": 142,
-   "NO": 139,
    "KE": 137,
    "NZ": 133,
    "MA": 133,
@@ -557,8 +557,8 @@
    "GN": 34,
    "PS": 34,
    "MD": 33,
-   "OM": 33,
    "PR": 33,
+   "OM": 33,
    "BA": 33,
    "AO": 33,
    "MN": 32,
@@ -681,19 +681,19 @@
  },
  "sources": {
   "curated": 886,
-  "discovered": 33215,
+  "discovered": 33335,
   "discovered_by_status": {
-   "verified": 9472,
-   "unverified": 7874,
-   "unreachable": 8610,
-   "no_listing": 6409,
-   "js_required": 528,
-   "blocked_robots": 322
+   "verified": 9475,
+   "unverified": 7929,
+   "unreachable": 8646,
+   "no_listing": 6431,
+   "js_required": 529,
+   "blocked_robots": 325
   },
   "curated_reachable": 598,
   "curated_with_real_positions": 448,
-  "discovered_verified": 9472,
-  "really_extractable_total": 9920
+  "discovered_verified": 9475,
+  "really_extractable_total": 9923
  },
  "positions": {
   "total": 74884,
@@ -740,13 +740,13 @@
    "wikidata": 9310
   },
   "checked_for_opportunities": 29372,
-  "with_verified_source": 8954,
+  "with_verified_source": 8931,
   "pages_identified": {
    "jobs": 8261,
    "admissions": 9525,
-   "scholarship": 7173,
-   "phd": 3110,
-   "graduate": 5635
+   "scholarship": 7172,
+   "phd": 3108,
+   "graduate": 5636
   },
   "directory_tasks_done": {
    "ror": 224,
