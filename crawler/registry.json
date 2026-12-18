@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17",
+"updated": "2026-12-18",
 "sources": [
 {
 "id": "R6a44e030",
@@ -575,6 +575,53 @@
 "sample": [
 "いのちをつなぎ いのちを育み 地域と共に歩む",
 "いのちをつなぎ いのちを育み 地域と共に歩む"
+]
+},
+{
+"id": "Rdb0b2322",
+"name": "Akrofi-Christaller Institute of Theology, Mission and Culture",
+"type": "university",
+"country": "Ghana",
+"cc": "GH",
+"city": "Akropong",
+"url": "https://www.aci.edu.gh/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I010519",
+"ror": "03c31cf61",
+"wd": "Q55603451",
+"discovered": "2026-11-21",
+"vetted": "2026-12-18",
+"status": "verified",
+"reason": "5 real position(s) extracted at vetting",
+"quality": 90,
+"pages": {
+"admissions": "https://www.aci.edu.gh/",
+"graduate": "https://www.aci.edu.gh/academics/master-of-artsma/",
+"phd": "https://www.aci.edu.gh/doctor-of-philosophy-phd-theology/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"listing": [
+"https://www.aci.edu.gh/doctor-of-philosophy-phd-theology/",
+"https://www.aci.edu.gh/phd-thesis-list/",
+"https://www.aci.edu.gh/phd-thesis-abstract/",
+"https://www.aci.edu.gh/",
+"https://www.aci.edu.gh/academics/master-of-artsma/"
+],
+"rss": [
+"https://www.aci.edu.gh/feed/",
+"https://www.aci.edu.gh/comments/feed/"
+],
+"sitemap": [
+"https://www.aci.edu.gh/wp-sitemap.xml"
+],
+"sample": [
+"Doctor of Philosophy (PhD) (Theology)",
+"PhD Thesis List"
 ]
 },
 {
@@ -17900,6 +17947,52 @@
 ]
 },
 {
+"id": "Rdb249840",
+"name": "Canadian University of Dubai",
+"type": "university",
+"country": "United Arab Emirates",
+"cc": "AE",
+"city": "Dubai",
+"url": "http://www.cud.ac.ae/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I000015",
+"ror": "029zgsn59",
+"wd": "Q5030654",
+"discovered": "2026-11-21",
+"vetted": "2026-12-18",
+"status": "verified",
+"reason": "5 real position(s) extracted at vetting",
+"quality": 80,
+"pages": {
+"jobs": "https://careers.cud.ac.ae/",
+"admissions": "https://www.cud.ac.ae/admissions",
+"scholarship": "https://www.cud.ac.ae/scholarships",
+"graduate": "https://www.cud.ac.ae/programs/masters/management/master-of-business-administration"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"listing": [
+"https://www.cud.ac.ae/scholarships",
+"https://www.cud.ac.ae/news/canadian-university-dubai-launches-sun-student-scholarships-to-promote-social-justice",
+"https://careers.cud.ac.ae/",
+"https://www.cud.ac.ae/student-affairs/industry-placement",
+"https://www.cud.ac.ae/",
+"https://www.cud.ac.ae/programs/masters/management/master-of-business-administration"
+],
+"rss": [],
+"sitemap": [
+"https://www.cud.ac.ae/sitemap.xml"
+],
+"sample": [
+"Scholarships at Canadian University Dubai",
+"Master of Business Administration"
+]
+},
+{
 "id": "R9d5d22a4",
 "name": "Cancer Council Victoria",
 "type": "institute",
@@ -20269,6 +20362,41 @@
 ]
 },
 {
+"id": "R7d74f27a",
+"name": "Cure Brain Cancer Foundation",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "http://www.curebraincancer.org.au/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/02db9yt31",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+rss",
+"status": "verified",
+"reason": "4 real position(s) extracted at vetting",
+"quality": 80,
+"listing": [],
+"rss": [
+"https://www.curebraincancer.org.au/feed/",
+"https://www.curebraincancer.org.au/comments/feed/"
+],
+"sitemap": [
+"https://www.curebraincancer.org.au/sitemap_index.xml"
+],
+"sample": [
+"2021 Early Career Fellow Announced",
+"Launch of Guardian Trust Fellowship"
+]
+},
+{
 "id": "Raa08ea81",
 "name": "Cyprus Institute of Marketing",
 "type": "university",
@@ -22144,6 +22272,53 @@
 "sample": [
 "Graduate Program Scholarships",
 "Explore Social Work, Early Education, and Child Development Masters Programs"
+]
+},
+{
+"id": "R125b4ec0",
+"name": "Esade",
+"type": "university",
+"country": "Spain",
+"cc": "ES",
+"city": "Barcelona",
+"url": "https://www.esade.edu",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "openalex",
+"oa": "https://openalex.org/I4387155155",
+"ror": "https://ror.org/02d9gec76",
+"works": 3666,
+"discovered": "2026-11-21",
+"vetted": "2026-12-18",
+"status": "verified",
+"reason": "5 real position(s) extracted at vetting",
+"quality": 80,
+"pages": {
+"graduate": "https://www.esade.edu/master-of-science/en",
+"scholarship": "https://www.esade.edu/en/programs/scholarship-program-and-financial-aid",
+"jobs": "https://www.esade.edu/en/careers",
+"admissions": "https://www.esade.edu/master-of-science/en/admissions/upcoming-msc-admissions-events"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"listing": [
+"https://www.esade.edu/en/programs/scholarship-program-and-financial-aid",
+"https://www.esade.edu/en/careers",
+"https://www.esade.edu/en/news/esade-supports-journalists-professional-development-new-executive-education-scholarships",
+"https://www.esade.edu/en/about-us/work-with-us",
+"https://www.esade.edu/en/careers/organizations",
+"https://www.esade.edu/en/careers/students"
+],
+"rss": [],
+"sitemap": [
+"https://www.esade.edu/executive-education/sitemap.xml",
+"https://www.esade.edu/masters-law-school/sitemap.xml"
+],
+"sample": [
+"Career Development Opportunities",
+"Career Development Opportunities"
 ]
 },
 {
@@ -24165,6 +24340,48 @@
 "sample": [
 "Master’s Degree Programmes - The Global University Nagaland",
 "(M.Sc.) VLSI Design and Technology - The Global University Nagaland"
+]
+},
+{
+"id": "R5041ff5d",
+"name": "Goce Delcev University",
+"type": "university",
+"country": "North Macedonia",
+"cc": "MK",
+"city": "Shtip",
+"url": "https://www.ugd.edu.mk",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I020232",
+"ror": "058q1cn43",
+"wd": "Q2469823",
+"discovered": "2026-11-21",
+"vetted": "2026-12-18",
+"status": "verified",
+"reason": "4 real position(s) extracted at vetting",
+"quality": 80,
+"pages": {
+"admissions": "https://www.ugd.edu.mk/en/admissions-first-cycle/"
+},
+"outlinks": [
+"uni-foundation.eu",
+"uni-lj.si"
+],
+"js": false,
+"method_used": "adapter+rss",
+"listing": [],
+"rss": [
+"https://www.ugd.edu.mk/feed/",
+"https://www.ugd.edu.mk/comments/feed/"
+],
+"sitemap": [
+"https://www.ugd.edu.mk/sitemap.xml"
+],
+"sample": [
+"TÜRKİYE SCHOLARSHIPS SUMMER RESEARCH PROGRAM",
+"Можности за македонските студенти: MOE Fellowship Програмата на DBU"
 ]
 },
 {
@@ -61946,6 +62163,41 @@
 "Ungarn - DBU"
 ],
 "pages": {}
+},
+{
+"id": "Rcce51e98",
+"name": "Deutsche Gesellschaft für Klinische Neurophysiologie und Funktionelle Bildgebung",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "https://dgkn.de/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/0015efc98",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "verified",
+"reason": "4 real position(s) extracted at vetting",
+"quality": 70,
+"listing": [
+"https://dgkn.de/dgkn/preise-und-stipendien",
+"https://dgkn.de/fuer-experten/news/632-stellenausschreibung-charite-berlin-w2-professur-auf-lebenszeit-fuer-neurophysiologie-m-s-dynamik-neuronaler-schaltkreise"
+],
+"rss": [],
+"sitemap": [
+"https://dgkn.de/sitemap.xml"
+],
+"sample": [
+"Preise und Stipendien der DGKN",
+"Das DGKN-Forschungs-stipendium"
+]
 },
 {
 "id": "R99870786",
@@ -123224,6 +123476,38 @@
 ]
 },
 {
+"id": "R53d915ec",
+"name": "Fertiliser Association of New Zealand",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://www.fertiliser.org.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01sg4ey85",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": true,
+"method_used": "adapter",
+"status": "verified",
+"reason": "3 real position(s) extracted at vetting",
+"quality": 60,
+"listing": [],
+"rss": [],
+"sitemap": [
+"https://www.fertiliser.org.nz/sitemap.xml"
+],
+"sample": [
+"Research measuring the impact of soil fluorine",
+"Nutrient Cycling Under Regenerative and Conventional Agriculture Management"
+]
+},
+{
 "id": "R0a25dd1f",
 "name": "Fife College",
 "type": "university",
@@ -140566,6 +140850,40 @@
 "sample": [
 "Master’s Degrees",
 "Doctoral Degrees"
+]
+},
+{
+"id": "R36c14860",
+"name": "Lien Foundation",
+"type": "funder",
+"country": "Singapore",
+"cc": "SG",
+"city": "",
+"url": "https://lienfoundation.org",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/017xvmx13",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [
+"duke-nus.edu.sg"
+],
+"js": false,
+"method_used": "adapter",
+"status": "verified",
+"reason": "3 real position(s) extracted at vetting",
+"quality": 60,
+"listing": [],
+"rss": [],
+"sitemap": [
+"https://lienfoundation.org/sitemap_index.xml"
+],
+"sample": [
+"Lien Environmental Fellowship - Lien Foundation",
+"Cynthia Goh Fellowship - Lien Foundation"
 ]
 },
 {
@@ -180605,6 +180923,43 @@
 ]
 },
 {
+"id": "Re79f3250",
+"name": "Wine Australia",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "https://www.wineaustralia.com/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/014gyb994",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "verified",
+"reason": "3 real position(s) extracted at vetting",
+"quality": 60,
+"listing": [
+"https://www.wineaustralia.com/selling-exporting/grow-sales-marketing-promotion",
+"https://www.wineaustralia.com/industry-support-innovation/leadership-skills-career-development",
+"https://www.wineaustralia.com/careers-in-viticulture-and-wine",
+"https://www.wineaustralia.com/about-us/careers-at-wine-australia"
+],
+"rss": [],
+"sitemap": [
+"https://beta.wineaustralia.com/sitemap.xml"
+],
+"sample": [
+"Emerging Talent Bursary",
+"Scholarship recipients"
+]
+},
+{
 "id": "R06e385ec",
 "name": "Winona State University",
 "type": "university",
@@ -182249,6 +182604,44 @@
 ],
 "sample": [
 "Scholarship for Meritorious Students – AAA College of Engineering & Technology, "
+]
+},
+{
+"id": "Rb08e0102",
+"name": "ACEM Foundation",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://acem.org.au/Content-Sources/About/ACEM-Foundation",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04qedy716",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [
+"https://acem.org.au/membership/current-members/advancing-my-career/",
+"https://acem.org.au/membership/current-members/career-transition-support/",
+"https://acem.org.au/our-college/acem-foundation/acem-foundation-awards-grants-and-scholarships/",
+"https://jobs.acem.org.au/",
+"https://acem.org.au/our-college/work-with-us/"
+],
+"rss": [],
+"sitemap": [
+"https://acem.org.au/sitemap.xml"
+],
+"sample": [
+"Progression to Fellowship",
+"Stage 3 Paediatric Emergency Medicine Training (Dual Fellowship)"
 ]
 },
 {
@@ -195120,6 +195513,40 @@
 ]
 },
 {
+"id": "Raeee58d4",
+"name": "Building Research Association of New Zealand",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://www.branz.co.nz/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04v2xzv40",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [
+"https://www.branz.co.nz/branz-services/about-us/careers"
+],
+"rss": [],
+"sitemap": [
+"https://www.branz.co.nz/sitemap.xml"
+],
+"sample": [
+"Apply for a research scholarship",
+"Scholarship: Gordon Chen - Steel beam-column connections in fire"
+]
+},
+{
 "id": "R6d4bf153",
 "name": "Bujumbura International University",
 "type": "university",
@@ -198749,6 +199176,41 @@
 ]
 },
 {
+"id": "R4fceb59e",
+"name": "Central Lakes Trust",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://www.clt.net.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/05w52vs07",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "rss",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [
+"https://www.clt.net.nz/grants/central-lakes-trust-scholarship-fund"
+],
+"rss": [
+"https://www.clt.net.nz/blog-feed.xml"
+],
+"sitemap": [
+"https://www.clt.net.nz/sitemap.xml"
+],
+"sample": [
+"Youth, heritage, and water safety among Central Lakes Trust's final 2026 grants"
+]
+},
+{
 "id": "R7758ea97",
 "name": "Central Metropolitan College",
 "type": "university",
@@ -198825,6 +199287,53 @@
 "wp": "https://cpu.edu.ph",
 "sample": [
 "Centralian nurse leads the way in servant leadership: Inspiring excellence in Nu"
+]
+},
+{
+"id": "R2f4d7342",
+"name": "Central University",
+"type": "university",
+"country": "Ghana",
+"cc": "GH",
+"city": "Accra",
+"url": "https://www.central.edu.gh",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I010505",
+"ror": "037732v94",
+"wd": "Q1054042",
+"discovered": "2026-11-21",
+"vetted": "2026-12-18",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 50,
+"pages": {
+"admissions": "https://www.central.edu.gh/admissions",
+"scholarship": "https://www.central.edu.gh/scholarships",
+"jobs": "https://ccsd.central.edu.gh",
+"graduate": "https://www.central.edu.gh/school-graduate-studies",
+"phd": "https://www.central.edu.gh/school-graduate-studies"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"listing": [
+"https://www.central.edu.gh/scholarships",
+"https://www.central.edu.gh/vacancy",
+"https://ccsd.central.edu.gh",
+"https://www.central.edu.gh/school-graduate-studies",
+"https://www.central.edu.gh/programme-phd-finance"
+],
+"rss": [],
+"sitemap": [
+"https://www.central.edu.gh/sitemap.xml",
+"https://www.central.edu.gh/sitemap-programmes"
+],
+"sample": [
+"Doctor of Philosophy (PhD) in Finance",
+"Investing in you."
 ]
 },
 {
@@ -200935,6 +201444,40 @@
 ]
 },
 {
+"id": "R69937d1f",
+"name": "Charles Koch Foundation",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "https://www.charleskochfoundation.org/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/039ymf386",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [
+"https://charleskochfoundation.org/careers/"
+],
+"rss": [],
+"sitemap": [
+"https://charleskochfoundation.org/sitemap.xml"
+],
+"sample": [
+"Research Fellowship Provides Student Opportunity to Study Poverty-Relief Program",
+"The mikeroweWORKS Foundation to Fund SkillsUSA Scholarship Program"
+]
+},
+{
 "id": "R33c66ead",
 "name": "Chartered Institute of Personnel Management Sri Lanka (Inc.)",
 "type": "university",
@@ -202621,6 +203164,42 @@
 ],
 "sample": [
 "III Congreso de Educación y Pedagogía Colsalle"
+]
+},
+{
+"id": "R5328dc52",
+"name": "Colegio Universitario de San Juan",
+"type": "university",
+"country": "PR",
+"cc": "PR",
+"city": "San Juan",
+"url": "http://www.cunisanjuan.edu/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I024949",
+"ror": "03vd86m49",
+"wd": null,
+"discovered": "2026-11-21",
+"vetted": "2026-12-18",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 50,
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"listing": [],
+"rss": [
+"https://www.cunisanjuan.edu/feed/",
+"https://www.cunisanjuan.edu/comments/feed/"
+],
+"sitemap": [
+"https://www.cunisanjuan.edu/sitemap_index.xml"
+],
+"sample": [
+"Free Scholarship Match Engine & Search Platform"
 ]
 },
 {
@@ -204552,6 +205131,49 @@
 ],
 "sample": [
 "Master di Secondo livello"
+]
+},
+{
+"id": "Ra94d1acc",
+"name": "Constantin Brâncuși University of Targu Jiu",
+"type": "university",
+"country": "Romania",
+"cc": "RO",
+"city": "Târgu Jiu",
+"url": "http://www.utgjiu.ro",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I025365",
+"ror": "0058xhs49",
+"wd": "Q3551393",
+"discovered": "2026-11-21",
+"vetted": "2026-12-18",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 50,
+"pages": {
+"graduate": "https://www.utgjiu.ro/studii-de-masterat/",
+"phd": "https://www.utgjiu.ro/alegeri-consiliul-scolii-doctorale-de-stiinte-economice-2/",
+"admissions": "http://ir-ucb.utgjiu.ro/admission_international_students/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html+rss",
+"listing": [
+"https://www.utgjiu.ro/alegeri-consiliul-scolii-doctorale-de-stiinte-economice-2/",
+"https://www.utgjiu.ro/studii-de-masterat/"
+],
+"rss": [
+"https://www.utgjiu.ro/feed/",
+"https://www.utgjiu.ro/comments/feed/"
+],
+"sitemap": [
+"https://www.utgjiu.ro/sitemap_index.xml"
+],
+"sample": [
+"Conducători doctorat - Universitatea „Constantin Brâncuşi\" din Târgu Jiu"
 ]
 },
 {
@@ -222211,6 +222833,37 @@
 ]
 },
 {
+"id": "Ra4bb682e",
+"name": "Hugo Charitable Trust",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://www.hugocharitabletrust.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/05xj9vn54",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [],
+"rss": [],
+"sitemap": [],
+"wp": "https://www.hugocharitabletrust.nz",
+"sample": [
+"Tironui Music Trust, Auckland",
+"InZone Education Trust, Auckland"
+]
+},
+{
 "id": "Re1481a7f",
 "name": "Hull York Medical School",
 "type": "university",
@@ -228784,6 +229437,45 @@
 "sample": [
 "A thermodynamic analysis of nonsecular master equations, beyond strict energy co",
 "Multimode Quantum Optical Reservoir Computing: Theory and Experiment"
+]
+},
+{
+"id": "R0fe3c5dc",
+"name": "Institute for Empirical Research in Political Economy",
+"type": "university",
+"country": "BJ",
+"cc": "BJ",
+"city": "Cotonou",
+"url": "https://africanschoolofeconomics.com/the-institute-for-empirical-research-in-political-economy/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I001697",
+"ror": "0301k0y09",
+"wd": null,
+"discovered": "2026-11-21",
+"vetted": "2026-12-18",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 50,
+"pages": {},
+"outlinks": [
+"ase.edu.ao",
+"ase.edu.ng"
+],
+"js": false,
+"method_used": "adapter+rss",
+"listing": [],
+"rss": [
+"https://africanschoolofeconomics.com/feed/",
+"https://africanschoolofeconomics.com/comments/feed/"
+],
+"sitemap": [
+"https://africanschoolofeconomics.com/sitemap_index.xml"
+],
+"sample": [
+"ASE Nigeria\\’s Pioneer Cohort: Scholarship Empowers 200 Students"
 ]
 },
 {
@@ -250334,6 +251026,42 @@
 ]
 },
 {
+"id": "R111e9e0e",
+"name": "National Cerebral and Cardiovascular Center",
+"type": "funder",
+"country": "Japan",
+"cc": "JP",
+"city": "",
+"url": "http://www.ncvc.go.jp/english/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01v55qb38",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [
+"https://www.ncvc.go.jp/english/res/diversity/",
+"https://www.ncvc.go.jp/english/recruit/"
+],
+"rss": [],
+"sitemap": [
+"https://www.ncvc.go.jp/wp-sitemap.xml",
+"https://www.ncvc.go.jp/sitemap.xml"
+],
+"sample": [
+"Research Institute",
+"Research Institute"
+]
+},
+{
 "id": "R63a78548",
 "name": "National College of Art and Design",
 "type": "university",
@@ -256163,6 +256891,39 @@
 "pages": {
 "scholarship": "https://oamk.fi/oamk/nain-toimimme/stipendit/"
 }
+},
+{
+"id": "R8a4c8b5f",
+"name": "Outride",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "https://outridebike.org",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/048468w19",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [],
+"rss": [
+"https://outridebike.org/home?format=rss"
+],
+"sitemap": [
+"https://outridebike.org/sitemap.xml"
+],
+"sample": [
+"RIDING FOR FOCUS 2019 GRANT WINDOW NOW OPEN"
+]
 },
 {
 "id": "Rb65b0d6b",
@@ -274447,6 +275208,43 @@
 ]
 },
 {
+"id": "R06405ccc",
+"name": "Special Olympics",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "https://www.specialolympics.org",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04581yq69",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html+rss",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [
+"https://www.specialolympics.org/about/careers",
+"https://support.specialolympics.org/a/join-us?utm_source=wwwAcqFT&utm_medium=www&utm_campaign=2021"
+],
+"rss": [
+"https://www.specialolympics.org/index.rss"
+],
+"sitemap": [
+"https://www.specialolympics.org/sitemap.xml",
+"https://www.specialolympics.org/news-sitemap.xml"
+],
+"sample": [
+"Internship & Fellowship Opportunities"
+]
+},
+{
 "id": "R4b7ab3b9",
 "name": "Spelman College",
 "type": "university",
@@ -280400,6 +281198,40 @@
 ]
 },
 {
+"id": "R789ae2df",
+"name": "The Asian American Foundation",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "https://www.taaf.org/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/02v7r2e51",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [
+"https://www.taaf.org/about-us/careers"
+],
+"rss": [],
+"sitemap": [
+"https://www.taaf.org/sitemap.xml"
+],
+"sample": [
+"Investing in the next generation of AAPI artists through transformative creative",
+"Sundance Institute Partners With The Asian American Foundation On New Fellowship"
+]
+},
+{
 "id": "R4322b880",
 "name": "The Culinary Institute of America",
 "type": "university",
@@ -281791,6 +282623,40 @@
 ],
 "sample": [
 "TCV Scholarship Guidelines & Form – Tibetan Children`s Villages"
+]
+},
+{
+"id": "Rd0e9ea78",
+"name": "Tides Foundation",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "https://www.tides.org/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/05ascfq76",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [
+"https://www.tides.org/about/careers/"
+],
+"rss": [],
+"sitemap": [
+"https://www.tides.org/sitemap_index.xml"
+],
+"sample": [
+"Inside Playwrights' Center's Playwright Fellowship Model",
+"Tides and the Bowie State Fellowship Program - Tides"
 ]
 },
 {
@@ -301882,6 +302748,36 @@
 "Master i barnevern: - Jeg har fått noen nye perspektiver på jobben jeg gjør - vi"
 ],
 "pages": {}
+},
+{
+"id": "R2d3054d0",
+"name": "VIVA Foundation for Children with Cancer",
+"type": "funder",
+"country": "Singapore",
+"cc": "SG",
+"city": "",
+"url": "https://www.viva.sg",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/010qnk582",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [],
+"rss": [],
+"sitemap": [],
+"wp": "https://www.viva.sg",
+"sample": [
+"Scientists & Doctors"
+]
 },
 {
 "id": "Rb27aa00a",
@@ -344736,6 +345632,49 @@
 ]
 },
 {
+"id": "Rcb983b79",
+"name": "Jawaharlal College of Engineering & Technology",
+"type": "university",
+"country": "India",
+"cc": "IN",
+"city": "",
+"url": "https://jawaharlalcolleges.com",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/042w2vc04",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {
+"admissions": "https://jawaharlalcolleges.com/civil-engineering-with-computer-application.php",
+"graduate": "https://jawaharlalcolleges.com/mba.php",
+"jobs": "https://jawaharlalcolleges.com/admission/",
+"scholarship": "https://jawaharlalcolleges.com/scholarship.php"
+},
+"outlinks": [
+"ndl.iitkgp.ac.in"
+],
+"js": false,
+"method_used": "html",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 40,
+"listing": [
+"https://jawaharlalcolleges.com/scholarship.php",
+"https://jawaharlalcolleges.com/admission/",
+"https://jawaharlalcolleges.com/",
+"https://jawaharlalcolleges.com/mba.php"
+],
+"rss": [],
+"sitemap": [
+"https://jawaharlalcolleges.com/sitemap.xml"
+],
+"sample": [
+"JAWAHARLAL BUSINESS SCHOOL MBA (Master of Business Administration) ( NBA Accredi"
+]
+},
+{
 "id": "R0d548649",
 "name": "Jawaharlal Nehru Technological University-Gurajada, Vizianagaram",
 "type": "university",
@@ -350566,6 +351505,37 @@
 ]
 },
 {
+"id": "R84cd1615",
+"name": "Lotto New Zealand",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://mylotto.co.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01kvas983",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": true,
+"method_used": "adapter+playwright",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 40,
+"listing": [],
+"rss": [],
+"sitemap": [
+"https://assets.mylotto.co.nz/assets/sitemap/sitemap.xml"
+],
+"sample": [
+"Careers at Lotto NZ"
+]
+},
+{
 "id": "R42f113e9",
 "name": "Louisiana State University",
 "type": "university",
@@ -356326,6 +357296,36 @@
 ]
 },
 {
+"id": "R614ecec0",
+"name": "National Additive Manufacturing Innovation Cluster",
+"type": "funder",
+"country": "Singapore",
+"cc": "SG",
+"city": "",
+"url": "https://namic.sg",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/021th1780",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 40,
+"listing": [],
+"rss": [],
+"sitemap": [],
+"wp": "https://namic.sg",
+"sample": [
+"Innovation & Enterprise Fellowship Programme"
+]
+},
+{
 "id": "R837b9199",
 "name": "National Advanced School of Public Works",
 "type": "university",
@@ -359013,6 +360013,41 @@
 ]
 },
 {
+"id": "R9c882c34",
+"name": "New Zealand College of Public Health Medicine",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://nzcphm.org.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/05fat9366",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 40,
+"listing": [
+"https://nzcphm.org.nz/Careers-in-Public-Health/10930/",
+"https://nzcphm.org.nz/Job-Vacancies/10931/",
+"https://nzcphm.org.nz/Scholarships--Awards/10934/"
+],
+"rss": [],
+"sitemap": [
+"https://nzcphm.org.nz/sitemap.xml"
+],
+"sample": [
+"Scholarships & Awards - NZCPHM"
+]
+},
+{
 "id": "Rd4ecf6c4",
 "name": "New Zealand Institute for Public Health and Forensic Science",
 "type": "institute",
@@ -359047,6 +360082,39 @@
 ],
 "sample": [
 "Scholarship recipient learns about CSI at ESR’s Auckland and Christchurch forens"
+]
+},
+{
+"id": "R1b543c50",
+"name": "New Zealand Pharmacy Education and Research Foundation",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://www.psnz.org.nz/nzperf",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/05bne9c30",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 40,
+"listing": [
+"https://www.psnz.org.nz/DataFilter?Action=View&DataFilter_id=247"
+],
+"rss": [],
+"sitemap": [
+"https://www.psnz.org.nz/sitemap.xml"
+],
+"sample": [
+"Intern Training"
 ]
 },
 {
@@ -363722,6 +364790,39 @@
 ]
 },
 {
+"id": "R86985256",
+"name": "Philadelphia Water Department",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "https://water.phila.gov/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03v275937",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 40,
+"listing": [
+"https://water.phila.gov/jobs"
+],
+"rss": [],
+"sitemap": [
+"https://water.phila.gov/sitemap.xml"
+],
+"sample": [
+"Student Internships – Careers"
+]
+},
+{
 "id": "R77c7a36b",
 "name": "Phnom Penh International University",
 "type": "university",
@@ -367757,6 +368858,37 @@
 ],
 "sample": [
 "Roane State Community College"
+]
+},
+{
+"id": "Rf5425e5f",
+"name": "Robert Connor Dawes Foundation",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "https://www.rcdfoundation.org",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/036p67w50",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 40,
+"listing": [],
+"rss": [],
+"sitemap": [
+"https://www.rcdfoundation.org/sitemap.xml"
+],
+"sample": [
+"CERN & RCDF FELLOWSHIP"
 ]
 },
 {
@@ -372983,6 +374115,37 @@
 ],
 "sample": [
 "List of Scholarships for International Students"
+]
+},
+{
+"id": "Rf79ed93d",
+"name": "Singapore Food Agency",
+"type": "funder",
+"country": "Singapore",
+"cc": "SG",
+"city": "",
+"url": "https://www.sfa.gov.sg",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/0478mpy30",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": true,
+"method_used": "playwright",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 40,
+"listing": [],
+"rss": [],
+"sitemap": [
+"https://www.sfa.gov.sg/sitemap.xml"
+],
+"sample": [
+"Scholarships"
 ]
 },
 {
@@ -408370,6 +409533,41 @@
 ]
 },
 {
+"id": "R64a6ec76",
+"name": "Altria (United States)",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "http://www.altria.com/Pages/default.aspx",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04sme7s65",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": true,
+"method_used": "adapter+html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.altria.com/people-and-careers?src=topnav",
+"https://www.altria.com/people-and-careers/careers?src=topnav",
+"https://careers.altria.com/?src=topnav",
+"https://www.altria.com/people-and-careers/workplace-and-culture?src=topnav",
+"https://www.altria.com/people-and-careers/workforce-development-and-capability-building?src=topnav",
+"https://www.altria.com/people-and-careers/community-impact-and-partnership?src=topnav"
+],
+"rss": [],
+"sitemap": [
+"https://www.altria.com/sitemap.xml"
+]
+},
+{
 "id": "R0edbc59e",
 "name": "Alytus College",
 "type": "university",
@@ -408934,6 +410132,37 @@
 ],
 "sitemap": [
 "https://afs.edu.gr/sitemap.xml"
+]
+},
+{
+"id": "R36ec190b",
+"name": "American Federation of Labor and Congress of Industrial Organizations",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "http://www.aflcio.org/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/00z39za88",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://aflcio.org/careers",
+"https://aflcio.org/dotj"
+],
+"rss": [],
+"sitemap": [
+"https://aflcio.org/sitemap.xml"
 ]
 },
 {
@@ -416386,6 +417615,37 @@
 ]
 },
 {
+"id": "R26569cb5",
+"name": "Australian Fisheries Management Authority",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "https://www.afma.gov.au",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/05x0dkw54",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.afma.gov.au/careers",
+"https://www.afma.gov.au/careers-us/graduate-opportunities"
+],
+"rss": [],
+"sitemap": [
+"https://www.afma.gov.au/sitemap.xml"
+]
+},
+{
 "id": "Rc9cb61ce",
 "name": "Australian Flora Foundation",
 "type": "funder",
@@ -417967,6 +419227,41 @@
 "rss": [],
 "sitemap": [
 "https://azmanuniversity.edu.ng/sitemap.xml"
+]
+},
+{
+"id": "R5a5cb8a6",
+"name": "B. Braun (Germany)",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "https://www.bbraun.de/de.html",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04nxj7050",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.bbraun.de/de/karriere/karrieremoeglichkeiten.html",
+"https://www.bbraun.de/de/karriere/karrieremoeglichkeiten/jobs-und-karriere.html",
+"https://www.bbraun.de/de/karriere.html",
+"https://www.bbraun.de/de/karriere/unsere-kultur.html",
+"https://www.bbraun.de/de/karriere/unsere-kultur/arbeiten-bei-bbraun.html",
+"https://www.bbraun.de/de/karriere/karrieremoeglichkeiten/benefits.html"
+],
+"rss": [],
+"sitemap": [
+"https://www.bbraun.de/sitemap.xml"
 ]
 },
 {
@@ -421792,6 +423087,40 @@
 "rss": [],
 "sitemap": [
 "https://bnbu.edu.cn/sitemap.xml"
+]
+},
+{
+"id": "R39d83d03",
+"name": "Beijing Tian Tan Hospital",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "https://www.bjtth.org/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/003regz62",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.bjtth.cn/hospitals/Jobs/List",
+"https://www.bjtth.cn/Hospitals/Jobs/List",
+"https://www.bjtth.cn/Hospitals/Jobs/Detail/287",
+"https://www.bjtth.cn/Hospitals/Jobs/Detail/284",
+"https://www.bjtth.cn/Hospitals/Jobs/Detail/283"
+],
+"rss": [],
+"sitemap": [
+"https://www.bjtth.cn/sitemap.xml"
 ]
 },
 {
@@ -431985,6 +433314,41 @@
 "rss": [],
 "sitemap": [
 "https://www.diabetes.ca/sitemap.xml"
+]
+},
+{
+"id": "R232e32ee",
+"name": "Canadian Institute for Energy Training",
+"type": "university",
+"country": "Canada",
+"cc": "CA",
+"city": "Toronto",
+"url": "http://cietcanada.com/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I002541",
+"ror": "03f98n803",
+"wd": null,
+"discovered": "2026-11-21",
+"vetted": "2026-12-18",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"pages": {
+"jobs": "https://cietcanada.com/energy-career-paths/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"listing": [
+"https://cietcanada.com/careers-at-ciet/",
+"https://cietcanada.com/energy-career-paths/"
+],
+"rss": [],
+"sitemap": [
+"https://cietcanada.com/sitemap.xml"
 ]
 },
 {
@@ -442846,6 +444210,37 @@
 ]
 },
 {
+"id": "R57660a2d",
+"name": "Citrin Foundation",
+"type": "funder",
+"country": "Singapore",
+"cc": "SG",
+"city": "",
+"url": "https://citrinfoundation.org",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01y2q2410",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [],
+"rss": [
+"https://citrinfoundation.org/feed/",
+"https://citrinfoundation.org/comments/feed/"
+],
+"sitemap": [
+"https://citrinfoundation.org/sitemap_index.xml"
+]
+},
+{
 "id": "R6bbcc0bb",
 "name": "Citrus Research International",
 "type": "funder",
@@ -446183,6 +447578,39 @@
 ]
 },
 {
+"id": "R56532e67",
+"name": "Colorado Department of Transportation",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "https://www.codot.gov",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/052bngf68",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html+rss",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.codot.gov/topcontent/employment"
+],
+"rss": [
+"https://www.codot.gov/RSS",
+"https://www.codot.gov/rss.xml"
+],
+"sitemap": [
+"https://www.codot.gov/sitemap.xml.gz"
+]
+},
+{
 "id": "R964c0055",
 "name": "Colorado School of Mines",
 "type": "university",
@@ -446792,6 +448220,36 @@
 "rss": [],
 "sitemap": [
 "https://cobi.org.mx/sitemap.xml"
+]
+},
+{
+"id": "R8a8bf920",
+"name": "Comvita (New Zealand)",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://www.comvita.co.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/0576se461",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://comvita.co.nz/pages/careers"
+],
+"rss": [],
+"sitemap": [
+"https://comvita.co.nz/sitemap.xml"
 ]
 },
 {
@@ -454480,6 +455938,40 @@
 ]
 },
 {
+"id": "R09acebd8",
+"name": "Deutsches Klimarechenzentrum",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "https://www.dkrz.de",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "openalex",
+"oa": "https://openalex.org/F4320318393",
+"ror": null,
+"works": 3256,
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.dkrz.de/de/about/stellenangebote",
+"https://www.dkrz.de/resolveuid/d0c796af2971f2d274d306ac9ce6e57d",
+"https://www.dkrz.de/de/about/stellenangebote/64384773"
+],
+"rss": [],
+"sitemap": [
+"https://www.dkrz.de/sitemap.xml.gz"
+]
+},
+{
 "id": "R5c74b7fc",
 "name": "Devdaha Medical College & Research Institute",
 "type": "university",
@@ -456481,6 +457973,39 @@
 "rss": [],
 "sitemap": [
 "https://www.dorisduke.org/sitemap.xml"
+]
+},
+{
+"id": "Ra52cc7c7",
+"name": "Douglas Pharmaceuticals (New Zealand)",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://www.douglas.co.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/030c0zd77",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.douglas.co.nz/careers",
+"https://careers.douglas.co.nz/search",
+"https://www.douglas.co.nz/news/douglas-named-1-inspiring-workplace-in-australasia",
+"https://www.douglas.co.nz/careers/teams-at-douglas"
+],
+"rss": [],
+"sitemap": [
+"https://www.douglas.co.nz/sitemap.xml"
 ]
 },
 {
@@ -466856,6 +468381,41 @@
 ]
 },
 {
+"id": "R079b1c52",
+"name": "ExxonMobil (United States)",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "https://corporate.exxonmobil.com/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01xcepn55",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://corporate.exxonmobil.com/careers",
+"https://corporate.exxonmobil.com/careers#careerpaths",
+"https://jobs.exxonmobil.com/",
+"https://corporate.exxonmobil.com/careers/benefits",
+"https://corporate.exxonmobil.com/careers/internship-opportunities"
+],
+"rss": [],
+"sitemap": [
+"https://corporate.exxonmobil.com/sitemaps/sitemap-website-en.xml",
+"https://corporate.exxonmobil.com/sitemaps/sitemap-website-es.xml"
+]
+},
+{
 "id": "R0833fb6b",
 "name": "Eye and Tissue Bank Foundation",
 "type": "funder",
@@ -468915,6 +470475,42 @@
 "rss": [],
 "sitemap": [
 "https://www.fwu.edu.np/sitemap.xml"
+]
+},
+{
+"id": "R6df8b1a3",
+"name": "Farah University",
+"type": "university",
+"country": "Afghanistan",
+"cc": "AF",
+"city": "Farah",
+"url": "https://farau.edu.af",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I000131",
+"ror": "03b1fjv98",
+"wd": "Q18914774",
+"discovered": "2026-11-21",
+"vetted": "2026-12-18",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"pages": {
+"jobs": "https://farau.edu.af/vacancies"
+},
+"outlinks": [
+"ku.edu.af"
+],
+"js": false,
+"method_used": "adapter+html",
+"listing": [
+"https://farau.edu.af/vacancies"
+],
+"rss": [],
+"sitemap": [
+"https://farau.edu.af/sitemap.xml"
 ]
 },
 {
@@ -473296,6 +474892,36 @@
 "rss": [],
 "sitemap": [
 "https://www.fhda.edu/sitemap.xml"
+]
+},
+{
+"id": "Rff1af0e7",
+"name": "Ford Motor Company (United States)",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "http://www.ford.com/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/00g2tkw06",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.careers.ford.com/en/home.html/?gnav=footer-aboutford"
+],
+"rss": [],
+"sitemap": [
+"https://www.ford.com/sitemap.xml"
 ]
 },
 {
@@ -479703,6 +481329,36 @@
 ]
 },
 {
+"id": "R2012badf",
+"name": "German Network for Motor Neuron Diseases",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "https://mnd-net.de",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/05kezjs22",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [],
+"rss": [
+"https://mnd-net.de/de/feed/"
+],
+"sitemap": [
+"https://mnd-net.de/sitemap_index.xml"
+]
+},
+{
 "id": "Rcdc9443d",
 "name": "German-Russian Interdisciplinary Science Center",
 "type": "funder",
@@ -482908,6 +484564,36 @@
 ],
 "sitemap": [
 "https://www.gzu.ac.zw/wp-sitemap.xml"
+]
+},
+{
+"id": "R1528c993",
+"name": "Green Climate Fund",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.greenclimate.fund",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/022tspp03",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.greenclimate.fund/about/careers"
+],
+"rss": [],
+"sitemap": [
+"https://www.greenclimate.fund/sitemap.xml"
 ]
 },
 {
@@ -488247,6 +489933,48 @@
 ]
 },
 {
+"id": "Rf80e008c",
+"name": "Herat University",
+"type": "university",
+"country": "Afghanistan",
+"cc": "AF",
+"city": "Herat",
+"url": "https://hu.edu.af",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I000133",
+"ror": "050zs3956",
+"wd": "Q2620139",
+"discovered": "2026-11-21",
+"vetted": "2026-12-18",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"pages": {
+"graduate": "https://hu.edu.af/dr/%D8%A2%D9%85%D8%B1%DB%8C%D8%AA-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D9%82-%D9%84%DB%8C%D8%B3%D8%A7%D9%86%D8%B3",
+"jobs": "https://hu.edu.af/"
+},
+"outlinks": [
+"ku.edu.af"
+],
+"js": false,
+"method_used": "adapter+html",
+"listing": [
+"https://hu.edu.af/vacancies",
+"https://hu.edu.af/",
+"https://hu.edu.af/index.php/en",
+"https://hu.edu.af/dr/%D8%A2%D9%85%D8%B1%DB%8C%D8%AA-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D9%82-%D9%84%DB%8C%D8%B3%D8%A7%D9%86%D8%B3",
+"https://hu.edu.af/index.php/en/monitoring-attendance-various-departments-herat-university",
+"https://hu.edu.af/en"
+],
+"rss": [],
+"sitemap": [
+"https://hu.edu.af/sitemap.xml"
+]
+},
+{
 "id": "R1ac27169",
 "name": "Herbier National de Guinée",
 "type": "university",
@@ -492246,6 +493974,37 @@
 ]
 },
 {
+"id": "Ra53b7297",
+"name": "Hong Kong Cancer Fund",
+"type": "funder",
+"country": "Hong Kong",
+"cc": "HK",
+"city": "",
+"url": "http://cancer-fund.org",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/05ty08124",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [],
+"rss": [
+"https://www.cancer-fund.org/feed/",
+"https://www.cancer-fund.org/comments/feed/"
+],
+"sitemap": [
+"https://www.cancer-fund.org/sitemap.xml"
+]
+},
+{
 "id": "Rb99ec142",
 "name": "Hong Kong Centre for Logistics Robotics",
 "type": "funder",
@@ -495746,6 +497505,36 @@
 "rss": [],
 "sitemap": [
 "https://www.ikuei-g.ac.jp/sitemap.xml"
+]
+},
+{
+"id": "R61ce5ef4",
+"name": "Illawarra Cancer Carers",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "https://illawarracancercarers.org.au",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/058m7qw63",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [],
+"rss": [
+"https://illawarracancercarers.org.au/home/feed/"
+],
+"sitemap": [
+"https://illawarracancercarers.org.au/sitemap_index.xml"
 ]
 },
 {
@@ -515863,6 +517652,37 @@
 ]
 },
 {
+"id": "R0eca1505",
+"name": "Interreg Alpenrhein-Bodensee-Hochrhein",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "https://www.interreg.org",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/053f51657",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [],
+"rss": [
+"https://www.interreg.org/RSS",
+"https://www.interreg.org/rss.xml"
+],
+"sitemap": [
+"https://www.interreg.org/sitemap.xml.gz"
+]
+},
+{
 "id": "R952f85de",
 "name": "Inver Hills Community College",
 "type": "university",
@@ -519931,6 +521751,41 @@
 "rss": [],
 "sitemap": [
 "https://www.eiyo.ac.jp/sitemap.xml"
+]
+},
+{
+"id": "R575fd837",
+"name": "Japan Organization of Occupational Health and Safety",
+"type": "funder",
+"country": "Japan",
+"cc": "JP",
+"city": "",
+"url": "https://www.johas.go.jp/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03khcdd80",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.johas.go.jp/careers",
+"https://www.johas.go.jp/facilities/promotion-health-employment-support",
+"https://www.johas.go.jp/careers/administrative/",
+"https://www.johas.go.jp/careers/medical-staff/pharmacists/",
+"https://www.johas.go.jp/careers/doctors",
+"https://www.johas.go.jp/careers/clinical-residents"
+],
+"rss": [],
+"sitemap": [
+"https://www.johas.go.jp/wp-sitemap.xml"
 ]
 },
 {
@@ -527423,6 +529278,37 @@
 ]
 },
 {
+"id": "R019d0122",
+"name": "KfW Development Bank",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "https://www.kfw-entwicklungsbank.de",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/00ymvms89",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.kfw.de/Über-die-KfW/Karriere/Berufserfahrene/Entwicklungszusammenarbeit-Jobs/"
+],
+"rss": [],
+"sitemap": [
+"/Technische-Seiten/Sitemap-XML.xml",
+"/Technische-Seiten/Sitemap-XML-2.xml"
+]
+},
+{
 "id": "R5b16f09d",
 "name": "Khairun University",
 "type": "university",
@@ -528522,6 +530408,41 @@
 ],
 "sitemap": [
 "https://kidney.org.au/sitemap.xml"
+]
+},
+{
+"id": "R07fd6a58",
+"name": "Kiel Institute for the World Economy",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "https://www.kielinstitut.de/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/032yym934",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.kielinstitut.de/institute/career/",
+"https://www.kielinstitut.de/institute/career/job-vacancies/",
+"https://www.kielinstitut.de/institute/career/hirschman-postdoc-program/",
+"https://www.kielinstitut.de/institute/career/support-for-junior-researchers-doctoral-students/",
+"https://www.kielinstitut.de/institute/career/next-geo-program/",
+"https://www.kielinstitut.de/institute/career/equal-opportunity/"
+],
+"rss": [],
+"sitemap": [
+"https://www.kielinstitut.de/sitemap.xml"
 ]
 },
 {
@@ -531838,6 +533759,37 @@
 "rss": [],
 "sitemap": [
 "https://www.knsu.ac.kr/sitemap.xml"
+]
+},
+{
+"id": "Rb133b3cc",
+"name": "Korea Toray Science Foundation",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://koreatoraysf.org",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/02tavw492",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://koreatoraysf.org/ko/scholarship/scholarshipInfo.do",
+"https://koreatoraysf.org/ko/promotion/promotionInfo.do"
+],
+"rss": [],
+"sitemap": [
+"https://koreatoraysf.org/sitemap.xml"
 ]
 },
 {
@@ -550355,6 +552307,36 @@
 ]
 },
 {
+"id": "Rb2482cec",
+"name": "Ministry of Data and Statistics",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://mods.go.kr/anse/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/004g7jm05",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://mods.go.kr/menu.es?mid=a20204060000"
+],
+"rss": [],
+"sitemap": [
+"https://mods.go.kr/sitemap.xml"
+]
+},
+{
 "id": "R8b559425",
 "name": "Ministry of Education",
 "type": "institute",
@@ -564313,6 +566295,39 @@
 ]
 },
 {
+"id": "Rd94577fd",
+"name": "National Supercomputing Centre Singapore",
+"type": "funder",
+"country": "Singapore",
+"cc": "SG",
+"city": "",
+"url": "https://www.nscc.sg",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/05qbsk739",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.nscc.sg/careers/",
+"https://www.nscc.sg/careers/#career",
+"https://www.nscc.sg/careers/#internships",
+"https://www.nscc.sg/careers/#learning"
+],
+"rss": [],
+"sitemap": [
+"https://www.nscc.sg/sitemap_index.xml"
+]
+},
+{
 "id": "R191b3bd6",
 "name": "National Taipei University of Nursing and Health Science",
 "type": "university",
@@ -566249,6 +568264,39 @@
 ]
 },
 {
+"id": "R6aa67180",
+"name": "Neuro Research Charitable Trust",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://www.cureparkinsonsnz.org.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01aqex188",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [
+"auckland.ac.nz"
+],
+"js": false,
+"method_used": "adapter+html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [],
+"rss": [
+"https://www.cureparkinsonsnz.org.nz/feed/",
+"https://www.cureparkinsonsnz.org.nz/comments/feed/"
+],
+"sitemap": [
+"https://www.cureparkinsonsnz.org.nz/sitemap_index.xml"
+]
+},
+{
 "id": "R7cb76208",
 "name": "Neuromuscular Research Association Basel",
 "type": "funder",
@@ -567201,6 +569249,39 @@
 "sitemap": [
 "https://www.ucyt.edu.ni/sitemap.xml",
 "https://www.ucyt.edu.ni/sitemap.rss"
+]
+},
+{
+"id": "R57106fe0",
+"name": "Niedersächsische Krebsgesellschaft",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "https://nds-krebsgesellschaft.de",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/05pvx4085",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://nds-krebsgesellschaft.de/krebswegweiser/krebsberatungsstellen/"
+],
+"rss": [
+"https://nds-krebsgesellschaft.de/feed/",
+"https://nds-krebsgesellschaft.de/comments/feed/"
+],
+"sitemap": [
+"https://nds-krebsgesellschaft.de/sitemap.xml"
 ]
 },
 {
@@ -573561,6 +575642,36 @@
 ],
 "sitemap": [
 "https://odysseyschool.com/sitemap.xml"
+]
+},
+{
+"id": "R5cc207b6",
+"name": "Office for Government Policy Coordination Prime Minister's Secretariat",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.opm.go.kr",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03bamq636",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.opm.go.kr/en/prime/news.do?mode=view&articleNo=164498"
+],
+"rss": [],
+"sitemap": [
+"http://opm.jiniworks.com/sitemap_index.xml"
 ]
 },
 {
@@ -619608,6 +621719,37 @@
 ]
 },
 {
+"id": "Rf4fd22a7",
+"name": "Shanghai Clinical Research Center",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "http://www.scrcnet.org/eindex.asp",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/057tkkm33",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"http://www.scrcnet.org/Careers_en.asp",
+"http://www.scrcnet.org/Job_en.asp"
+],
+"rss": [],
+"sitemap": [
+"http://www.scrcnet.org/site-map.xml"
+]
+},
+{
 "id": "R9f874682",
 "name": "Shanghai Normal University",
 "type": "university",
@@ -624011,6 +626153,36 @@
 "rss": [],
 "sitemap": [
 "https://www.skis.kr/sitemap.xml"
+]
+},
+{
+"id": "Ra8fc6e54",
+"name": "Singapore Telecommunications Limited (Singapore)",
+"type": "funder",
+"country": "Singapore",
+"cc": "SG",
+"city": "",
+"url": "https://www.singtel.com",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/0481r3q55",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": true,
+"method_used": "adapter+playwright",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://groupcareers.singtel.com"
+],
+"rss": [],
+"sitemap": [
+"https://www.singtel.com/sitemap-index.xml"
 ]
 },
 {
@@ -628945,6 +631117,45 @@
 ],
 "sitemap": [
 "https://stin.ac.th/wp-sitemap.xml"
+]
+},
+{
+"id": "R6984ed3b",
+"name": "St Johns Theological College",
+"type": "university",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://stjohnscollege.ac.nz/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04sdeh354",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {
+"graduate": "https://stjohnscollege.ac.nz/learn/undergraduate-studies/",
+"jobs": "https://stjohnscollege.ac.nz/jobs/"
+},
+"outlinks": [
+"kinderlibrary.ac.nz"
+],
+"js": false,
+"method_used": "adapter+html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://stjohnscollege.ac.nz/jobs/",
+"https://stjohnscollege.ac.nz/learn/undergraduate-studies/"
+],
+"rss": [
+"https://stjohnscollege.ac.nz/feed/",
+"https://stjohnscollege.ac.nz/comments/feed/"
+],
+"sitemap": [
+"https://stjohnscollege.ac.nz/sitemap_index.xml"
 ]
 },
 {
@@ -689454,6 +691665,36 @@
 ]
 },
 {
+"id": "Rdc6177ec",
+"name": "Virbac New Zealand (New Zealand)",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://nz.virbac.com",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03tch0y71",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://corporate.virbac.com/home/career.html"
+],
+"rss": [],
+"sitemap": [
+"https://nz.virbac.com/sitemap.xml"
+]
+},
+{
 "id": "R1d93c901",
 "name": "Virginia Military Institute",
 "type": "university",
@@ -691272,6 +693513,37 @@
 ]
 },
 {
+"id": "R4d4e8f10",
+"name": "Waikato Graduate Women Educational Trust",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://wgweducationaltrust.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/003j6dg09",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [],
+"rss": [
+"https://wgweducationaltrust.nz/feed/",
+"https://wgweducationaltrust.nz/comments/feed/"
+],
+"sitemap": [
+"https://wgweducationaltrust.nz/sitemap.xml"
+]
+},
+{
 "id": "R6ae80d89",
 "name": "Waikato Medical Research Foundation",
 "type": "funder",
@@ -691536,6 +693808,37 @@
 "sitemap": [
 "https://wwsc.se/sitemap.xml",
 "https://wwsc.se/sitemap.rss"
+]
+},
+{
+"id": "R37b43d10",
+"name": "Walter Greiner Gesellschaft",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "https://walter-greiner-gesellschaft.de",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/02cbxwt08",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [],
+"rss": [
+"https://walter-greiner-gesellschaft.de/feed/",
+"https://walter-greiner-gesellschaft.de/comments/feed/"
+],
+"sitemap": [
+"https://walter-greiner-gesellschaft.de/sitemap_index.xml"
 ]
 },
 {
@@ -692097,6 +694400,36 @@
 ],
 "sitemap": [
 "http://www.wrc.org.za/sitemap.xml"
+]
+},
+{
+"id": "R8891ba62",
+"name": "Watercare Services Limited",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://www.watercare.co.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/00h4rwy35",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.watercare.co.nz/home/careers"
+],
+"rss": [],
+"sitemap": [
+"https://www.watercare.co.nz/sitemap.xml"
 ]
 },
 {
@@ -703918,7 +706251,7 @@
 "ror": "05wstjm18",
 "wd": "Q30266822",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.aciencias.org.bo', port=80): Max retries exceeded w",
 "quality": 0
@@ -704081,7 +706414,7 @@
 "ror": "03062bd88",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='abp.edu.qa', port=443): Max retries exceeded with url:",
 "quality": 0
@@ -704333,7 +706666,7 @@
 "ror": "02ea0g317",
 "wd": "Q414309",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -704622,7 +706955,7 @@
 "ror": "04nvnkt69",
 "wd": "Q414009",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -704902,7 +707235,7 @@
 "ror": "03q8q9685",
 "wd": "Q20262311",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.aap.gov.md', port=443): Max retries exceeded with ",
 "quality": 0
@@ -707126,7 +709459,7 @@
 "ror": "04aenby30",
 "wd": "Q4689946",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.aucc.edu.gh', port=80): Max retries exceeded with u",
 "quality": 0
@@ -707168,7 +709501,7 @@
 "ror": null,
 "wd": "Q134463324",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='uastm-univ.com', port=443): Max retries exceeded with ",
 "quality": 0
@@ -707755,7 +710088,7 @@
 "ror": "00ys4cv94",
 "wd": "Q4693576",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='aui.ac', port=443): Max retries exceeded with url: / (",
 "quality": 0
@@ -707847,7 +710180,7 @@
 "ror": null,
 "wd": "Q30255703",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.agrhymet.ne', port=80): Max retries exceeded with u",
 "quality": 0
@@ -708095,9 +710428,9 @@
 "ror": "02s2a9m37",
 "wd": "Q4057042",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
-"reason": "HTTP 500",
+"reason": "HTTPSConnectionPool(host='www.unah.edu.cu', port=443): Max retries exceeded with",
 "quality": 0
 },
 {
@@ -708466,7 +710799,7 @@
 "ror": "00c0xnf10",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -709073,7 +711406,7 @@
 "ror": "03k6gj822",
 "wd": "Q4699675",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -710720,27 +713053,6 @@
 "quality": 0
 },
 {
-"id": "Rdb0b2322",
-"name": "Akrofi-Christaller Institute of Theology, Mission and Culture",
-"type": "university",
-"country": "Ghana",
-"cc": "GH",
-"city": "Akropong",
-"url": "https://www.aci.edu.gh/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I010519",
-"ror": "03c31cf61",
-"wd": "Q55603451",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.aci.edu.gh', port=443): Max retries exceeded with ",
-"quality": 0
-},
-{
 "id": "R1d67078f",
 "name": "Akrokerri College of Education",
 "type": "university",
@@ -711164,7 +713476,7 @@
 "ror": "05wp9f048",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='alkawther-english.com', port=80): Max retries exceeded ",
 "quality": 0
@@ -711527,7 +713839,7 @@
 "ror": "040wrjh41",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -711690,7 +714002,7 @@
 "ror": "019dkd780",
 "wd": "Q4702538",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.ahu.edu.jo', port=443): Max retries exceeded with ",
 "quality": 0
@@ -711979,7 +714291,7 @@
 "ror": "04rvh3240",
 "wd": "Q5941008",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='ou.miu.ac.ir', port=80): Max retries exceeded with url:",
 "quality": 0
@@ -712187,7 +714499,7 @@
 "ror": "00e9cav63",
 "wd": "Q4703076",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -712721,7 +715033,7 @@
 "ror": "02f8a6404",
 "wd": "Q16348168",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -712920,7 +715232,7 @@
 "ror": "022qy6h97",
 "wd": "Q30257236",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='en.wsge.edu.pl', port=443): Max retries exceeded with ",
 "quality": 0
@@ -713425,7 +715737,7 @@
 "ror": "00fkbtp02",
 "wd": "Q4652368",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 520",
 "quality": 0
@@ -713488,9 +715800,9 @@
 "ror": "00zgt9663",
 "wd": "Q121743262",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
-"reason": "HTTP 500",
+"reason": "HTTPSConnectionPool(host='abu.edu.kz', port=443): Max retries exceeded with url:",
 "quality": 0
 },
 {
@@ -713729,7 +716041,7 @@
 "ror": "00cdwva22",
 "wd": "Q258200",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='anuc.edu.gh', port=443): Max retries exceeded with url",
 "quality": 0
@@ -714407,7 +716719,7 @@
 "ror": "0389pzc90",
 "wd": "Q3701429",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.en.altstu.ru', port=80): Max retries exceeded with ",
 "quality": 0
@@ -715306,7 +717618,7 @@
 "ror": "02xs6gm19",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.amapr.org', port=443): Max retries exceeded with u",
 "quality": 0
@@ -715636,7 +717948,7 @@
 "ror": "00jhpn059",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -716158,7 +718470,7 @@
 "ror": "05r9v2c42",
 "wd": "Q4750355",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='ac.suagm.edu', port=80): Max retries exceeded with url:",
 "quality": 0
@@ -719445,7 +721757,7 @@
 "ror": "037bdd431",
 "wd": "Q50379241",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.aou.edu.eg', port=80): Max retries exceeded with ur",
 "quality": 0
@@ -719466,9 +721778,9 @@
 "ror": "04dqhen73",
 "wd": "Q50379246",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
-"reason": "HTTPConnectionPool(host='www.aou.edu.om', port=80): Max retries exceeded with ur",
+"reason": "HTTPSConnectionPool(host='www.aou.edu.om', port=443): Max retries exceeded with ",
 "quality": 0
 },
 {
@@ -719487,7 +721799,7 @@
 "ror": "02yyxkw16",
 "wd": "Q50379242",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.aou.org.bh', port=80): Max retries exceeded with ur",
 "quality": 0
@@ -719663,9 +721975,9 @@
 "ror": "053wftt74",
 "wd": "Q4783794",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
-"reason": "HTTPConnectionPool(host='www.arakut.ac.ir', port=80): Max retries exceeded with ",
+"reason": "HTTP 404",
 "quality": 0
 },
 {
@@ -720171,6 +722483,29 @@
 "quality": 0
 },
 {
+"id": "R2e0912cd",
+"name": "Arkansas Audubon Society Trust",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "https://arbirds.org/Trust/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/00hrdp362",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "Ra37e2680",
 "name": "Armavir Institute of Economics and Finance",
 "type": "university",
@@ -720626,7 +722961,7 @@
 "ror": "02barjc38",
 "wd": "Q14956975",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='arni.in', port=443): Max retries exceeded with url: / ",
 "quality": 0
@@ -721769,7 +724104,7 @@
 "ror": "02nkn4852",
 "wd": "Q30266446",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.asu.edu.et', port=443): Max retries exceeded with ",
 "quality": 0
@@ -722052,7 +724387,7 @@
 "ror": "01ttrzd54",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -722201,7 +724536,7 @@
 "via": "ror",
 "ror": "https://ror.org/05wvdt748",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.vsnu.nl', port=80): Max retries exceeded with url: ",
 "quality": 0
@@ -723531,6 +725866,25 @@
 "quality": 0
 },
 {
+"id": "R28e9ee44",
+"name": "Australasian Foundation for Plastic Surgery",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "https://plasticsurgeryfoundation.org.au",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/0162vgt33",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTP 403",
+"quality": 0
+},
+{
 "id": "Rbfad9ec1",
 "name": "Australasian Society for the Study of Animal Behaviour",
 "type": "funder",
@@ -723620,6 +725974,25 @@
 "quality": 0
 },
 {
+"id": "R347d3d4e",
+"name": "Australian Carbon Innovation",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "https://www.acinnovation.com.au",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03y6ba359",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTP 404",
+"quality": 0
+},
+{
 "id": "Rc543cc19",
 "name": "Australian Catholic University",
 "type": "university",
@@ -723680,6 +726053,25 @@
 "method_used": "",
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "R8a2ad8b1",
+"name": "Australian Collaborative Education Network",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "https://acen.edu.au",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04v4r8k86",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTP 403",
 "quality": 0
 },
 {
@@ -723940,6 +726332,29 @@
 "vetted": "2026-11-28",
 "status": "unreachable",
 "reason": "HTTP 403",
+"quality": 0
+},
+{
+"id": "R6e3ab607",
+"name": "Australian Livestock Export Corporation Ltd",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "https://livecorp.com.au",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/05yb0js28",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
 },
 {
@@ -725552,6 +727967,25 @@
 "quality": 0
 },
 {
+"id": "R755e2a98",
+"name": "BHP (Australia)",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "http://www.bhpbilliton.com/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04674kj97",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTP 403",
+"quality": 0
+},
+{
 "id": "R0f23e773",
 "name": "BIENGTECH",
 "type": "university",
@@ -726239,7 +728673,7 @@
 "ror": "026dp8058",
 "wd": "Q4841812",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -726805,7 +729239,7 @@
 "ror": "01k6gm036",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='stari.bak.hr', port=80): Max retries exceeded with url:",
 "quality": 0
@@ -726897,7 +729331,7 @@
 "ror": "02r52cf76",
 "wd": "Q4076909",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -727864,7 +730298,7 @@
 "ror": "05s3ca234",
 "wd": "Q4855358",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.bou.edu.bd', port=443): Max retries exceeded with ",
 "quality": 0
@@ -728819,7 +731253,7 @@
 "ror": "03kgsv495",
 "wd": "Q1124657",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -728890,7 +731324,7 @@
 "ror": "00d5dd272",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='bgsmath.cat', port=443): Max retries exceeded with url",
 "quality": 0
@@ -729579,6 +732013,29 @@
 "quality": 0
 },
 {
+"id": "Re84d764c",
+"name": "Bavaria California Technology Center",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "https://www.bacatec.de",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/010k8ya28",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "R4e50d831",
 "name": "Baxter (Austria)",
 "type": "funder",
@@ -729895,7 +732352,7 @@
 "ror": "03e6rv013",
 "wd": "Q4876011",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.bnu.edu.pk', port=80): Max retries exceeded with ur",
 "quality": 0
@@ -732761,10 +735218,14 @@
 "via": "ror",
 "ror": "https://ror.org/02kv8z446",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.berthvonkantzowsstiftelse.se', port=443): Read tim",
-"quality": 0
+"vetted": "2026-12-18",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": ""
 },
 {
 "id": "R00885138",
@@ -733039,7 +735500,7 @@
 "ror": "047cjg072",
 "wd": "Q1810947",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.bethlehem.edu', port=443): Max retries exceeded wi",
 "quality": 0
@@ -734423,6 +736884,34 @@
 "quality": 0
 },
 {
+"id": "R9934cb4f",
+"name": "Biology Society of South Australia",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "https://www.biologysocietysa.com.au",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03ba1ck57",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": true,
+"method_used": "",
+"status": "js_required",
+"reason": "page is built with JavaScript; the browser pass found nothing extractable yet - needs a custom adapter (see adapters.py)",
+"quality": 0,
+"listing": [],
+"rss": [],
+"sitemap": [
+"https://www.biologysocietysa.com.au/sitemap.xml"
+]
+},
+{
 "id": "Rdcc0e00d",
 "name": "Biomedical Research Foundation of Northwest Louisiana",
 "type": "funder",
@@ -734728,7 +737217,7 @@
 "ror": "0256kw398",
 "wd": "Q510029",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -738059,7 +740548,7 @@
 "ror": null,
 "wd": "Q46190671",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 401",
 "quality": 0
@@ -738348,7 +740837,7 @@
 "ror": "02q3bak66",
 "wd": "Q448403",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -738419,7 +740908,7 @@
 "ror": "03w8mg215",
 "wd": "Q4984185",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.bbu.ac.lk', port=80): Max retries exceeded with url",
 "quality": 0
@@ -739960,7 +742449,7 @@
 "ror": "039hp5d87",
 "wd": "Q5148025",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 405",
 "quality": 0
@@ -740071,7 +742560,7 @@
 "ror": "04z14ny65",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -741107,7 +743596,7 @@
 "ror": "https://ror.org/03f6h9044",
 "works": 3690,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -741385,27 +743874,6 @@
 "quality": 0
 },
 {
-"id": "R232e32ee",
-"name": "Canadian Institute for Energy Training",
-"type": "university",
-"country": "Canada",
-"cc": "CA",
-"city": "Toronto",
-"url": "http://cietcanada.com/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I002541",
-"ror": "03f98n803",
-"wd": null,
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPConnectionPool(host='cietcanada.com', port=80): Max retries exceeded with ur",
-"quality": 0
-},
-{
 "id": "Re53b71b2",
 "name": "Canadian Institute for International Peace and Security",
 "type": "university",
@@ -741447,27 +743915,6 @@
 "method_used": "",
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
-"quality": 0
-},
-{
-"id": "Rdb249840",
-"name": "Canadian University of Dubai",
-"type": "university",
-"country": "United Arab Emirates",
-"cc": "AE",
-"city": "Dubai",
-"url": "http://www.cud.ac.ae/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I000015",
-"ror": "029zgsn59",
-"wd": "Q5030654",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.cud.ac.ae', port=443): Read timed out. (read timeo",
 "quality": 0
 },
 {
@@ -741830,7 +744277,7 @@
 "ror": "002mzw222",
 "wd": "Q1034369",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='cpoly.edu.gh', port=80): Max retries exceeded with url:",
 "quality": 0
@@ -742241,7 +744688,7 @@
 "via": "ror",
 "ror": "https://ror.org/040aqz944",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -742908,7 +745355,7 @@
 "ror": "0502vxg14",
 "wd": "Q1051100",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -742950,7 +745397,7 @@
 "ror": "01qgdf403",
 "wd": "Q4005885",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -744103,7 +746550,7 @@
 "ror": "03n0yd032",
 "wd": "Q1252428",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.uca.edu.ni', port=443): Max retries exceeded with ",
 "quality": 0
@@ -744357,7 +746804,7 @@
 "ror": "009nz6031",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "Failed to parse: '%%7BHTTP_HOST%7D%%7BREQUEST_URI%7Den' is not a valid host",
 "quality": 0
@@ -744840,27 +747287,6 @@
 "vetted": "2026-12-01",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='maupkirovograd.com.ua', port=443): Max retries exceede",
-"quality": 0
-},
-{
-"id": "R2f4d7342",
-"name": "Central University",
-"type": "university",
-"country": "Ghana",
-"cc": "GH",
-"city": "Accra",
-"url": "https://www.central.edu.gh",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I010505",
-"ror": "037732v94",
-"wd": "Q1054042",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.central.edu.gh', port=443): Max retries exceeded w",
 "quality": 0
 },
 {
@@ -747777,7 +750203,7 @@
 "ror": "012wtwr40",
 "wd": "Q18484135",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='newtonpaiva.br', port=443): Max retries exceeded with ",
 "quality": 0
@@ -748120,7 +750546,7 @@
 "ror": "03a5kqj07",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.faculdadecr.com.br', port=80): Max retries exceeded",
 "quality": 0
@@ -748388,7 +750814,7 @@
 "ror": "01adb4m49",
 "wd": "Q18484195",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -748409,7 +750835,7 @@
 "ror": "00arjnt84",
 "wd": "Q30293979",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='anhanguera.edu.br', port=443): Max retries exceeded wi",
 "quality": 0
@@ -749567,7 +751993,7 @@
 "ror": "https://ror.org/03faz3d81",
 "works": 2590,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='cimo.esa.ipb.pt', port=80): Max retries exceeded with u",
 "quality": 0
@@ -752810,7 +755236,7 @@
 "ror": "04enz2k98",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
 "quality": 0
@@ -754389,6 +756815,29 @@
 "quality": 0
 },
 {
+"id": "R853674c0",
+"name": "China Aerospace Science and Technology Corporation",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "http://english.spacechina.com/n16421/index.html",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01z8tr155",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "R57139fcc",
 "name": "China Agricultural University",
 "type": "university",
@@ -754897,6 +757346,29 @@
 "vetted": "2026-12-06",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.ccgc.cn', port=443): Max retries exceeded with url",
+"quality": 0
+},
+{
+"id": "Rb29f67de",
+"name": "China National Nuclear Corporation",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "https://en.cnnc.com.cn/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01d5ymp84",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
 },
 {
@@ -760542,6 +763014,25 @@
 "quality": 0
 },
 {
+"id": "R74bf0881",
+"name": "Coal Association of New Zealand",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://coal.org.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/02xfwtj05",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='coal.org.nz', port=443): Max retries exceeded with url",
+"quality": 0
+},
+{
 "id": "R75774c46",
 "name": "Coal City University",
 "type": "university",
@@ -760933,27 +763424,6 @@
 "quality": 0
 },
 {
-"id": "R5328dc52",
-"name": "Colegio Universitario de San Juan",
-"type": "university",
-"country": "PR",
-"cc": "PR",
-"city": "San Juan",
-"url": "http://www.cunisanjuan.edu/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I024949",
-"ror": "03vd86m49",
-"wd": null,
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.cunisanjuan.edu', port=443): Max retries exceeded ",
-"quality": 0
-},
-{
 "id": "R799a4553",
 "name": "Colegio de Calumpit Inc.",
 "type": "university",
@@ -761335,7 +763805,7 @@
 "ror": "03e9akr35",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -761975,7 +764445,7 @@
 "ror": "05kx58550",
 "wd": "Q5146743",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.islamic-college.ae', port=80): Max retries exceeded",
 "quality": 0
@@ -764031,7 +766501,7 @@
 "ror": "03prr3914",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.cmungo.org', port=80): Max retries exceeded with ur",
 "quality": 0
@@ -765616,30 +768086,9 @@
 "ror": "04a3htt14",
 "wd": "Q30293655",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.cifs-spazio.it', port=80): Max retries exceeded wit",
-"quality": 0
-},
-{
-"id": "Ra94d1acc",
-"name": "Constantin Brâncuși University of Targu Jiu",
-"type": "university",
-"country": "Romania",
-"cc": "RO",
-"city": "Târgu Jiu",
-"url": "http://www.utgjiu.ro",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I025365",
-"ror": "0058xhs49",
-"wd": "Q3551393",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPConnectionPool(host='www.utgjiu.ro', port=80): Max retries exceeded with url",
 "quality": 0
 },
 {
@@ -768537,7 +770986,7 @@
 "ror": "04qwasw26",
 "wd": "Q491524",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='eng.tk.ac.kr', port=80): Max retries exceeded with url:",
 "quality": 0
@@ -769871,7 +772320,7 @@
 "via": "ror",
 "ror": "https://ror.org/01pqwyc94",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -772501,6 +774950,44 @@
 "quality": 0
 },
 {
+"id": "R8bf1a9e8",
+"name": "Department of Science and Technology of Hainan Province",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "http://dost.hainan.gov.cn/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03rbw2w25",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTPConnectionPool(host='dost.hainan.gov.cn', port=80): Max retries exceeded wit",
+"quality": 0
+},
+{
+"id": "R92e54cab",
+"name": "Department of Science and Technology of Hunan Province",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "https://kjt.hunan.gov.cn",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04qgr7x96",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='kjt.hunan.gov.cn', port=443): Max retries exceeded wit",
+"quality": 0
+},
+{
 "id": "R291139a2",
 "name": "Department of Science and Technology, Ministry of Science and Technology, India",
 "type": "funder",
@@ -772660,6 +775147,25 @@
 "Wissenschaftliche Beiräte - Deutsche Dystonie Gesellschaft e.V."
 ],
 "pages": {}
+},
+{
+"id": "Rf5487a0c",
+"name": "Deutsche Herzstiftung",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "http://www.herzstiftung.de/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/02hq6wv21",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTP 403",
+"quality": 0
 },
 {
 "id": "R9f9caadb",
@@ -773153,7 +775659,7 @@
 "via": "ror",
 "ror": "https://ror.org/003h57f17",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -773195,7 +775701,7 @@
 "ror": "03sj6v857",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
 "quality": 0
@@ -773461,7 +775967,7 @@
 "ror": "03vndx142",
 "wd": "Q4120429",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -774529,10 +777035,14 @@
 "ror": "00ytmwg30",
 "wd": "Q5295800",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.duh.ac.kr', port=443): Max retries exceeded with u",
-"quality": 0
+"vetted": "2026-12-18",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html"
 },
 {
 "id": "R7a0960bb",
@@ -775378,7 +777888,7 @@
 "ror": "04bcsz239",
 "wd": "Q5304343",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.rmlnlu.ac.in', port=80): Max retries exceeded with ",
 "quality": 0
@@ -777611,6 +780121,25 @@
 "quality": 0
 },
 {
+"id": "R8c46ebde",
+"name": "East–West Center",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "http://www.eastwestcenter.org/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/008encc97",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTP 403",
+"quality": 0
+},
+{
 "id": "Rf049ed8e",
 "name": "Eben-Ezer University of Minembwe",
 "type": "university",
@@ -777873,7 +780402,7 @@
 "ror": "02yh27171",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.edexceluni.org', port=80): Max retries exceeded wit",
 "quality": 0
@@ -778072,7 +780601,7 @@
 "ror": "000t0f062",
 "wd": "Q5968342",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.eduhk.hk', port=443): Max retries exceeded with ur",
 "quality": 0
@@ -779278,7 +781807,7 @@
 "ror": "02d8tke50",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.pelastusopisto.fi', port=443): Max retries exceede",
 "quality": 0
@@ -780563,27 +783092,6 @@
 "quality": 0
 },
 {
-"id": "R125b4ec0",
-"name": "Esade",
-"type": "university",
-"country": "Spain",
-"cc": "ES",
-"city": "Barcelona",
-"url": "https://www.esade.edu",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "openalex",
-"oa": "https://openalex.org/I4387155155",
-"ror": "https://ror.org/02d9gec76",
-"works": 3666,
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTP 403",
-"quality": 0
-},
-{
 "id": "Rb0386c1d",
 "name": "Escambia County School District",
 "type": "university",
@@ -780934,7 +783442,7 @@
 "ror": "https://ror.org/03562fh87",
 "works": 2339,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.esenf.pt', port=443): Max retries exceeded with ur",
 "quality": 0
@@ -780955,7 +783463,7 @@
 "ror": "https://ror.org/03c3y8w73",
 "works": 2525,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -781424,7 +783932,7 @@
 "ror": null,
 "wd": "Q2693176",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.minculturadeportes.gob.gt', port=80): Max retries e",
 "quality": 0
@@ -781988,7 +784496,7 @@
 "ror": "011jv2x91",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 522",
 "quality": 0
@@ -782105,7 +784613,7 @@
 "ror": "040zb1w28",
 "wd": "Q5401562",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.itcollege.ee', port=80): Max retries exceeded with ",
 "quality": 0
@@ -782375,7 +784883,7 @@
 "ror": "00n1dhm50",
 "wd": "Q1238770",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -785934,27 +788442,6 @@
 "quality": 0
 },
 {
-"id": "R6df8b1a3",
-"name": "Farah University",
-"type": "university",
-"country": "Afghanistan",
-"cc": "AF",
-"city": "Farah",
-"url": "https://farau.edu.af",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I000131",
-"ror": "03b1fjv98",
-"wd": "Q18914774",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='farau.edu.af', port=443): Max retries exceeded with ur",
-"quality": 0
-},
-{
 "id": "R7cde3755",
 "name": "Faran Mehr Danesh University",
 "type": "university",
@@ -789166,7 +791653,7 @@
 "ror": null,
 "wd": "Q2680941",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -791029,7 +793516,7 @@
 "ror": null,
 "wd": "Q140956520",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.ufgse.com', port=443): Max retries exceeded with u",
 "quality": 0
@@ -793416,7 +795903,7 @@
 "ror": "04yk0nx57",
 "wd": "Q29052690",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -795225,6 +797712,25 @@
 "quality": 0
 },
 {
+"id": "R2b721176",
+"name": "Gachon University Gil Medical Center",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.gilhospital.com",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/005nteb15",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='www.gilhospital.com', port=443): Max retries exceeded ",
+"quality": 0
+},
+{
 "id": "R91c8d48d",
 "name": "Gadarif University",
 "type": "university",
@@ -796107,10 +798613,19 @@
 "ror": "003wq4h14",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPConnectionPool(host='www.gspcc.com', port=80): Max retries exceeded with url",
-"quality": 0
+"vetted": "2026-12-18",
+"status": "js_required",
+"reason": "page is built with JavaScript; the browser pass found nothing extractable yet - needs a custom adapter (see adapters.py)",
+"quality": 0,
+"pages": {},
+"outlinks": [],
+"js": true,
+"method_used": "",
+"listing": [],
+"rss": [],
+"sitemap": [
+"http://www.gspcc.com/sitemap.xml"
+]
 },
 {
 "id": "Rf8658de6",
@@ -796289,7 +798804,7 @@
 "ror": "01rwv5z20",
 "wd": "Q5522141",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='gardacollegelms.ie', port=80): Max retries exceeded wit",
 "quality": 0
@@ -796634,7 +799149,7 @@
 "ror": "01zmze177",
 "wd": "Q30257225",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -797311,7 +799826,7 @@
 "via": "ror",
 "ror": "https://ror.org/050rtva22",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.sgu.se', port=80): Max retries exceeded with url: /",
 "quality": 0
@@ -798341,6 +800856,31 @@
 "quality": 0
 },
 {
+"id": "Rbdc4c8d0",
+"name": "Gimhae High School of Life Science",
+"type": "university",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "http://kimhae-agh-h.gne.go.kr",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04brc1150",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {
+"admissions": "https://kimhae-agh-h.gne.go.kr/kimhae-agh-h/common/infoApply.do?mi=172066"
+},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "Rdc19e445",
 "name": "Gingko College of Hospitality Management",
 "type": "university",
@@ -799117,27 +801657,6 @@
 "quality": 0
 },
 {
-"id": "R5041ff5d",
-"name": "Goce Delcev University",
-"type": "university",
-"country": "North Macedonia",
-"cc": "MK",
-"city": "Shtip",
-"url": "https://www.ugd.edu.mk",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I020232",
-"ror": "058q1cn43",
-"wd": "Q2469823",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.ugd.edu.mk', port=443): Max retries exceeded with ",
-"quality": 0
-},
-{
 "id": "R4f3cd383",
 "name": "Goddard College",
 "type": "university",
@@ -799766,6 +802285,27 @@
 "method_used": "",
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "R02c2abc3",
+"name": "Govern de les Illes Balears",
+"type": "funder",
+"country": "Spain",
+"cc": "ES",
+"city": "",
+"url": "http://www.caib.es/govern",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "openalex",
+"oa": "https://openalex.org/F4320331677",
+"ror": null,
+"works": 2506,
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "blocked_robots",
+"reason": "robots.txt does not allow automated access",
 "quality": 0
 },
 {
@@ -801797,7 +804337,7 @@
 "ror": "03fbdat12",
 "wd": "Q5604896",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.greenwichuniversity.edu.pk', port=80): Max retries ",
 "quality": 0
@@ -808250,6 +810790,29 @@
 "outlinks": [],
 "js": false,
 "method_used": "adapter",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "Rdc05cadf",
+"name": "Gyeongsangbuk-do Provincial Government",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.gb.go.kr/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/014a10b86",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
@@ -816825,27 +819388,6 @@
 ]
 },
 {
-"id": "Rf80e008c",
-"name": "Herat University",
-"type": "university",
-"country": "Afghanistan",
-"cc": "AF",
-"city": "Herat",
-"url": "https://hu.edu.af",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I000133",
-"ror": "050zs3956",
-"wd": "Q2620139",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='hu.edu.af', port=443): Max retries exceeded with url: ",
-"quality": 0
-},
-{
 "id": "R0611cb28",
 "name": "Herguan University",
 "type": "university",
@@ -818084,7 +820626,7 @@
 "ror": "https://ror.org/0307h0f23",
 "works": 735,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.iscpsi.pt', port=80): Max retries exceeded with url",
 "quality": 0
@@ -818450,7 +820992,7 @@
 "ror": null,
 "wd": "Q19462316",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.udc.bi', port=80): Max retries exceeded with url: /",
 "quality": 0
@@ -825353,6 +827895,29 @@
 "quality": 0
 },
 {
+"id": "R566f4dc7",
+"name": "Hyosung Corporation (South Korea)",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.hyosung.com/en/index",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/02bwvpt98",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "R08e1bb51",
 "name": "Hypatia of Alexandria Institute for Reflexion and Studies",
 "type": "university",
@@ -827684,7 +830249,7 @@
 "ror": "02mkkqv65",
 "wd": "Q6003101",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.isu.ac.ir', port=443): Max retries exceeded with u",
 "quality": 0
@@ -828978,7 +831543,7 @@
 "ror": "00mcwq335",
 "wd": "Q6024943",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.igau.edu.in', port=80): Max retries exceeded with u",
 "quality": 0
@@ -830299,7 +832864,7 @@
 "via": "ror",
 "ror": "https://ror.org/018kpa439",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.innovatiefondszorgverzekeraars.nl', port=80): Max r",
 "quality": 0
@@ -833550,7 +836115,7 @@
 "ror": null,
 "wd": "Q30261854",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -833646,7 +836211,7 @@
 "ror": "001msrs66",
 "wd": "Q30294337",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -834327,7 +836892,7 @@
 "ror": "https://ror.org/04y3yya25",
 "works": 2264,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.iqs.edu', port=443): Max retries exceeded with url",
 "quality": 0
@@ -834651,7 +837216,7 @@
 "ror": null,
 "wd": "Q30261877",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -834714,7 +837279,7 @@
 "ror": null,
 "wd": "Q18672281",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.institut-ispa.com', port=80): Max retries exceeded ",
 "quality": 0
@@ -835008,7 +837573,7 @@
 "ror": "008snev66",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.ist-tana.mg', port=80): Max retries exceeded with u",
 "quality": 0
@@ -835184,7 +837749,7 @@
 "ror": "02tpmfk70",
 "wd": "Q109574991",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 500",
 "quality": 0
@@ -836698,7 +839263,7 @@
 "ror": null,
 "wd": "Q130470358",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.ish-mali.ml', port=443): Max retries exceeded with",
 "quality": 0
@@ -836948,7 +839513,7 @@
 "ror": null,
 "wd": "Q87483706",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.institut-morykante.org', port=443): Max retries ex",
 "quality": 0
@@ -837485,27 +840050,6 @@
 "sitemap": [
 "https://ykt.ru/sitemap.xml"
 ]
-},
-{
-"id": "R0fe3c5dc",
-"name": "Institute for Empirical Research in Political Economy",
-"type": "university",
-"country": "BJ",
-"cc": "BJ",
-"city": "Cotonou",
-"url": "https://africanschoolofeconomics.com/the-institute-for-empirical-research-in-political-economy/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I001697",
-"ror": "0301k0y09",
-"wd": null,
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='africanschoolofeconomics.com', port=443): Max retries ",
-"quality": 0
 },
 {
 "id": "R95769c1b",
@@ -839511,7 +842055,7 @@
 "ror": "054sgna66",
 "wd": "Q12730493",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -840466,7 +843010,7 @@
 "ror": "00vtb6v32",
 "wd": "Q112255433",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -841382,7 +843926,7 @@
 "ror": "02frnkp15",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='irim.md', port=80): Max retries exceeded with url: / (C",
 "quality": 0
@@ -843107,7 +845651,7 @@
 "ror": "00xr8z771",
 "wd": "Q59659626",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -843665,7 +846209,7 @@
 "ror": "05a70k539",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-18",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -858381,6 +860925,34 @@
 "quality": 0
 },
 {
+"id": "Rf75d271a",
+"name": "Jamal Mohamed College (Autonomous)",
+"type": "university",
+"country": "India",
+"cc": "IN",
+"city": "",
+"url": "https://www.jmc.edu",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/029gv0j70",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {
+"admissions": "https://www.jmc.edu/admission#general-instructions"
+},
+"outlinks": [
+"bdu.ac.in",
+"ugccare.unipune.ac.in"
+],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "Ref077a2a",
 "name": "Jamalpur Mahavidyalaya",
 "type": "university",
@@ -860899,6 +863471,25 @@
 "vetted": "2026-11-28",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.jsahvc.edu.cn', port=80): Max retries exceeded with",
+"quality": 0
+},
+{
+"id": "Ra78daabb",
+"name": "Jiangsu Agricultural Science and Technology Innovation Fund",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "http://www.jsnyzzcx.cn/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/0335n2618",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "blocked_robots",
+"reason": "robots.txt does not allow automated access",
 "quality": 0
 },
 {
@@ -866089,6 +868680,29 @@
 "quality": 0
 },
 {
+"id": "Rec4b22f2",
+"name": "Junshi Biosciences (China)",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "https://www.junshipharma.com",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/0057zjh84",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "Rfd25bb73",
 "name": "Junshin Junior College",
 "type": "university",
@@ -870529,6 +873143,29 @@
 "vetted": "2026-11-26",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.kums.ac.ir', port=80): Max retries exceeded with ur",
+"quality": 0
+},
+{
+"id": "Rf4b9ca92",
+"name": "Kerry Group Kuok Foundation",
+"type": "funder",
+"country": "Hong Kong",
+"cc": "HK",
+"city": "",
+"url": "https://www.kerrygroupkuokfoundation.org/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/00a9ahk05",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
 },
 {
@@ -875537,6 +878174,25 @@
 "quality": 0
 },
 {
+"id": "R83d04c68",
+"name": "Korea Association of Health Promotion",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.kahp.or.kr/kahp_korMain.do",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01eqqdz04",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+"quality": 0
+},
+{
 "id": "Re3a91886",
 "name": "Korea Baptist Theological University and Seminary",
 "type": "university",
@@ -875576,6 +878232,29 @@
 "vetted": "2026-11-30",
 "status": "unreachable",
 "reason": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+"quality": 0
+},
+{
+"id": "Re339c50f",
+"name": "Korea Breast Cancer Foundation",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "http://www.kbcf.or.kr/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/0299fsa36",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
 },
 {
@@ -875882,6 +878561,29 @@
 "works": 25752,
 "discovered": "2026-12-16",
 "vetted": "2026-12-16",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "R99919bb7",
+"name": "Korea Heritage Service",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.khs.go.kr/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/0435dvj48",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -876606,6 +879308,29 @@
 "quality": 0
 },
 {
+"id": "R03123dbd",
+"name": "Korea Sanhak Foundation",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.sanhakfund.or.kr",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/02q53ff32",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "R1e2a73e6",
 "name": "Korea Smart Grid Institute",
 "type": "university",
@@ -876961,6 +879686,29 @@
 "quality": 0
 },
 {
+"id": "Rd9af7a69",
+"name": "Korean Association for the Study of the Liver",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.kasl.org",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03jtbjn48",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "R53aa37df",
 "name": "Korean Association of Law Schools",
 "type": "university",
@@ -877077,6 +879825,48 @@
 ]
 },
 {
+"id": "R133978ea",
+"name": "Korean Endocrine Society",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "http://www.endocrinology.or.kr/eng/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03bc19b89",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTP 404",
+"quality": 0
+},
+{
+"id": "Rbb4cfcac",
+"name": "Korean Gastric Cancer Association",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.kgca-i.or.kr",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/00vqp4c71",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "Re15819a3",
 "name": "Korean Institute of the Christian Studies",
 "type": "university",
@@ -877120,6 +879910,25 @@
 "method_used": "",
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "R95923400",
+"name": "Korean Nurses Association",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.koreanursing.or.kr/sites/kna_ko/index.do",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04p0gv653",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "blocked_robots",
+"reason": "robots.txt does not allow automated access",
 "quality": 0
 },
 {
@@ -877261,6 +880070,29 @@
 "pages": {},
 "outlinks": [],
 "js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "R24362ea8",
+"name": "Korean Society of Gastroenterology",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.gastrokorea.org/eng/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04nw0z802",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": true,
 "method_used": "",
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
@@ -883925,6 +886757,29 @@
 "quality": 0
 },
 {
+"id": "Re5ddb1fb",
+"name": "Leukaemia Foundation of Queensland",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "http://www.leukaemiaqld.org.au/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/05kqz6183",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "R12bdc141",
 "name": "Leverhulme Trust",
 "type": "funder",
@@ -888149,6 +891004,29 @@
 "outlinks": [],
 "js": false,
 "method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "Rec04f7b3",
+"name": "Lung Foundation Australia",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "http://lungfoundation.com.au/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/022d1jx60",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
@@ -893576,6 +896454,25 @@
 "quality": 0
 },
 {
+"id": "R1bb0c5ad",
+"name": "Maritime Safety Administration of the People's Republic of China",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "https://www.msa.gov.cn/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03tgmzk59",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTP 403",
+"quality": 0
+},
+{
 "id": "Rf48f14a3",
 "name": "Maritime University of Szczecin",
 "type": "university",
@@ -893663,6 +896560,25 @@
 "vetted": "2026-11-22",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='markedsmodningsfonden.dk', port=80): Max retries exceed",
+"quality": 0
+},
+{
+"id": "R08127020",
+"name": "Markle Foundation",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "https://www.markle.org/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01hspdh68",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTP 403",
 "quality": 0
 },
 {
@@ -900316,6 +903232,29 @@
 ]
 },
 {
+"id": "R22bd0820",
+"name": "Ministry of Finance",
+"type": "funder",
+"country": "Japan",
+"cc": "JP",
+"city": "",
+"url": "https://www.mof.go.jp/english/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03x529519",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "R1eeb9ab7",
 "name": "Ministry of Food and Drug Safety",
 "type": "institute",
@@ -902068,6 +905007,29 @@
 "vetted": "2026-11-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='academy.mia.by', port=80): Max retries exceeded with ur",
+"quality": 0
+},
+{
+"id": "R294d393d",
+"name": "Ministry of the Interior and Safety",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.mois.go.kr",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/010gtx568",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
 },
 {
@@ -906822,6 +909784,25 @@
 "quality": 0
 },
 {
+"id": "R4e918287",
+"name": "Mundipharma Pte Ltd (Singapore)",
+"type": "funder",
+"country": "Singapore",
+"cc": "SG",
+"city": "",
+"url": "https://www.mundipharma.com/ouroffices/Singapore",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/02z7gqm17",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTP 403",
+"quality": 0
+},
+{
 "id": "Ra5c2aa67",
 "name": "Muni University",
 "type": "university",
@@ -907459,6 +910440,29 @@
 "vetted": "2026-11-25",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.myeikuniversity.edu.mm', port=80): Max retries exce",
+"quality": 0
+},
+{
+"id": "R40499c39",
+"name": "Myer Foundation",
+"type": "funder",
+"country": "Australia",
+"cc": "AU",
+"city": "",
+"url": "http://myerfoundation.org.au/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/044r8mj16",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
 },
 {
@@ -908657,6 +911661,29 @@
 "vetted": "2026-11-23",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.nu.edu.sa', port=443): Read timed out. (read timeo",
+"quality": 0
+},
+{
+"id": "Rdb8a7492",
+"name": "Naju National Hospital",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "http://www.najumh.go.kr/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03mz4hq51",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
 },
 {
@@ -909953,6 +912980,29 @@
 "vetted": "2026-11-27",
 "status": "unreachable",
 "reason": "HTTP 412",
+"quality": 0
+},
+{
+"id": "R9599a59c",
+"name": "Nanjing General Hospital of Nanjing Military Command",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "http://www.njzy666.com/homepage1/index",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04kmpyd03",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
 },
 {
@@ -911681,6 +914731,29 @@
 "wd": null,
 "discovered": "2026-11-28",
 "vetted": "2026-11-28",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "R8702e683",
+"name": "National Agency for Administrative City Construction",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://naacc.go.kr/ENG/main/index.do",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/00mt8kb26",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -922507,6 +925580,29 @@
 "quality": 0
 },
 {
+"id": "R59eabcf7",
+"name": "New Zealand Feijoa Growers Association",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://www.feijoa.org.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/009rkzf80",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "Rfcfacf9e",
 "name": "New Zealand Leather and Shoe Research Association",
 "type": "university",
@@ -922529,6 +925625,25 @@
 "method_used": "adapter",
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "Rff081a0d",
+"name": "New Zealand Optometric Vision Research Foundation",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://nzovrf.org.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/05qk4ks36",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTP 403",
 "quality": 0
 },
 {
@@ -930675,6 +933790,29 @@
 "vetted": "2026-12-09",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.oit.edu.cn', port=443): Max retries exceeded with ",
+"quality": 0
+},
+{
+"id": "R375ab193",
+"name": "Ordos Laboratory",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "http://8.140.63.24/enindex.html",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03ewg5j93",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
 },
 {
@@ -942796,6 +945934,25 @@
 "method_used": "",
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "R6ceae1a2",
+"name": "Powerchina Huadong Engineering Corporation (China)",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "http://www.ecidi.com/en/index.aspx",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03mcefb58",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='www.ecidi.com', port=443): Max retries exceeded with u",
 "quality": 0
 },
 {
@@ -965656,6 +968813,25 @@
 "quality": 0
 },
 {
+"id": "R41f423c0",
+"name": "Seafood Innovations Ltd (New Zealand)",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://www.seafoodinnovations.co.nz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/033ft1m93",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='www.seafoodinnovations.co.nz', port=443): Max retries ",
+"quality": 0
+},
+{
 "id": "Ref605115",
 "name": "Seattle Academy of Arts and Sciences",
 "type": "university",
@@ -966151,6 +969327,29 @@
 "vetted": "2026-11-30",
 "status": "unreachable",
 "reason": "HTTP 404",
+"quality": 0
+},
+{
+"id": "R1ee837cd",
+"name": "Sejong Technopark",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://sjtp.or.kr/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01wexhy47",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
 },
 {
@@ -984269,6 +987468,25 @@
 "quality": 0
 },
 {
+"id": "R390e713b",
+"name": "Sichuan Office of Philosophy and Social Science",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "http://www.scskl.cn",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/02yv7aa68",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTPConnectionPool(host='www.scskl.cn', port=80): Max retries exceeded with url:",
+"quality": 0
+},
+{
 "id": "R5f06c7df",
 "name": "Sichuan Open University",
 "type": "university",
@@ -993387,6 +996605,29 @@
 "quality": 0
 },
 {
+"id": "Rebfb737f",
+"name": "Starship Foundation",
+"type": "funder",
+"country": "New Zealand",
+"cc": "NZ",
+"city": "",
+"url": "https://starship.org.nz/foundation/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04f3c3f65",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "R665bb144",
 "name": "State Administration of Foreign Experts Affairs",
 "type": "funder",
@@ -993403,6 +996644,29 @@
 "vetted": "2026-12-05",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='en.safea.gov.cn', port=80): Max retries exceeded with u",
+"quality": 0
+},
+{
+"id": "R6d413814",
+"name": "State Administration of Science, Technology and Industry for National Defense",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "https://www.sastind.gov.cn",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01g7jaj47",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
 },
 {
@@ -994232,6 +997496,29 @@
 "sitemap": [
 "https://www.myflorida.gov/sitemap.xml"
 ]
+},
+{
+"id": "R337b9db8",
+"name": "State of Iowa",
+"type": "funder",
+"country": "United States",
+"cc": "US",
+"city": "",
+"url": "https://www.iowa.gov",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/00hpn2878",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
 },
 {
 "id": "R7c02f4fd",
@@ -999102,6 +1002389,29 @@
 "quality": 0
 },
 {
+"id": "R62ff80e3",
+"name": "Swiss Life Stiftung für Chancenreichtum und Zukunft",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "https://www.stiftung-chancenreichtum.de",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/00pp34z24",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "Rf0b797a8",
 "name": "Swiss Tunnelling Society",
 "type": "funder",
@@ -999948,6 +1003258,29 @@
 "tnut.edu.vn",
 "truong1bqp.edu.vn"
 ],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "Rec1bd29b",
+"name": "TURBOMOLE GmbH (Germany)",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "https://www.turbomole.org",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/024w2d075",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
 "js": false,
 "method_used": "",
 "status": "no_listing",
@@ -1006955,6 +1010288,29 @@
 "quality": 0
 },
 {
+"id": "Re347466e",
+"name": "The Japan Foundation",
+"type": "funder",
+"country": "Japan",
+"cc": "JP",
+"city": "",
+"url": "https://www.jpf.go.jp/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/0304qs123",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "R768f4174",
 "name": "The Kaavery Pharmacy College",
 "type": "university",
@@ -1007020,6 +1010376,52 @@
 "quality": 0
 },
 {
+"id": "R9af0b0b4",
+"name": "The Korean Association of International Studies",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://kaisnet.or.kr",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03pdemc78",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "R3dd66206",
+"name": "The Korean Society for Transplantation",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://mykst.org",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03b8ryw94",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "R9b93666e",
 "name": "The Korean Society for Vascular Surgery",
 "type": "university",
@@ -1007045,6 +1010447,29 @@
 "quality": 0
 },
 {
+"id": "R447dec4c",
+"name": "The Korean Society of Biology Education",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "http://bioedu.kr/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01abfdk81",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "R8d98412d",
 "name": "The Korean Society of British and American Fiction",
 "type": "university",
@@ -1007061,6 +1010486,29 @@
 "wd": null,
 "discovered": "2026-11-30",
 "vetted": "2026-11-30",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "Rb166af41",
+"name": "The Korean Society of Lipid and Atherosclerosis",
+"type": "funder",
+"country": "South Korea",
+"cc": "KR",
+"city": "",
+"url": "https://www.lipid.or.kr",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/04py26v74",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -1060752,6 +1064200,25 @@
 "quality": 0
 },
 {
+"id": "R3c3d5445",
+"name": "Wenzhou Municipal People's Government",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "https://www.wenzhou.gov.cn/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03v4qjm55",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='www.wenzhou.gov.cn', port=443): Read timed out. (read ",
+"quality": 0
+},
+{
 "id": "Ra51c276a",
 "name": "Wenzhou Polytechnic",
 "type": "university",
@@ -1061775,6 +1065242,25 @@
 "quality": 0
 },
 {
+"id": "Rdce2b390",
+"name": "Western Returned Scholars Association·Overseas-Educated Scholars Association of China",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "http://www.wrsa.net/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/046je4759",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"status": "unreachable",
+"reason": "HTTP 403",
+"quality": 0
+},
+{
 "id": "Rd8eeb05a",
 "name": "Western Serbia Academy of Applied Studies",
 "type": "university",
@@ -1062718,6 +1066204,31 @@
 "vetted": "2026-11-28",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.witc.edu', port=80): Max retries exceeded with url:",
+"quality": 0
+},
+{
+"id": "R7c48903b",
+"name": "Wissenschaftsverbund Vierländerregion Bodensee EVTZmbH",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "https://www.wissenschaftsverbund.org",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/02eqaf465",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [
+"uni-konstanz.de"
+],
+"js": false,
+"method_used": "adapter+html",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
 },
 {
@@ -1067727,6 +1071238,29 @@
 ],
 "js": false,
 "method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "Reaa32fe9",
+"name": "Xinjiang Academy of Agricultural Sciences",
+"type": "funder",
+"country": "China",
+"cc": "CN",
+"city": "",
+"url": "http://www.xaas.ac.cn/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/023cbka75",
+"discovered": "2026-12-18",
+"vetted": "2026-12-18",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
