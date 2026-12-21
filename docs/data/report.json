@@ -712,16 +712,16 @@
  "professors": {
   "total": 12000,
   "institutions_processed": 2703,
-  "with_official_page": 8536,
-  "with_public_email": 3637,
+  "with_official_page": 8532,
+  "with_public_email": 3641,
   "status": {
-   "1": 1069,
+   "1": 1076,
    "2": 170,
-   "3": 10745,
+   "3": 10738,
    "4": 16
   },
-  "with_evidence_link": 1255,
-  "from_open_positions": 923
+  "with_evidence_link": 1262,
+  "from_open_positions": 930
  },
  "note": "Status detection accuracy is NOT measured automatically. Run: python crawler/report.py --audit 40, label the CSV (ok/wrong), then --score.",
  "institutions": {
