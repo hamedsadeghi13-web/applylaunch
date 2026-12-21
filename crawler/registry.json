@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20",
+"updated": "2026-12-21",
 "sources": [
 {
 "id": "R6a44e030",
@@ -83498,6 +83498,41 @@
 ]
 },
 {
+"id": "R4fe25b94",
+"name": "Postmaster Psychologie Opleidingen",
+"type": "university",
+"country": "Netherlands",
+"cc": "NL",
+"city": "",
+"url": "https://www.ppo-opleidingen.nl/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/03naar428",
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "verified",
+"reason": "4 real position(s) extracted at vetting",
+"quality": 70,
+"listing": [
+"https://www.rug.nl/ppo/over-ppo/vacatures-en-opleidingsplaatsen/",
+"https://www.rug.nl/ppo/over-ppo/vacatures-en-opleidingsplaatsen/vacature-hoofddocent-verslaving-gz-opleiding-ppo"
+],
+"rss": [],
+"sitemap": [
+"https://www.rug.nl/sitemaps/publicSitemapIndex.xml"
+],
+"sample": [
+"Cum laude for PhD student Herib Blanco Reaño",
+"PhD position in Complex Networks and Maximum Entropy Production Principle (22029"
+]
+},
+{
 "id": "R9da0c8b8",
 "name": "Presbyterian University, Ghana",
 "type": "university",
@@ -90941,6 +90976,50 @@
 "sample": [
 "Fees & Scholarships",
 "Masters & PhD Programmes"
+]
+},
+{
+"id": "R73190974",
+"name": "The Ohio State University",
+"type": "university",
+"country": "United States",
+"cc": "US",
+"city": "Columbus",
+"url": "https://www.osu.edu/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "openalex",
+"oa": "https://openalex.org/I52357470",
+"ror": "https://ror.org/00rs6vg23",
+"works": 398489,
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"outlinks": [],
+"status": "verified",
+"reason": "4 real position(s) extracted at vetting",
+"quality": 70,
+"listing": [
+"https://hr.osu.edu/careers/",
+"https://sfa.osu.edu/",
+"https://gradsch.osu.edu/",
+"https://hr.osu.edu/"
+],
+"rss": [],
+"sitemap": [
+"https://www.osu.edu/sitemap.xml"
+],
+"pages": {
+"admissions": "https://undergrad.osu.edu/",
+"scholarship": "https://sfa.osu.edu/",
+"graduate": "https://gradsch.osu.edu/",
+"jobs": "https://hr.osu.edu/careers/"
+},
+"js": false,
+"method_used": "adapter+html",
+"sample": [
+"Scholarship Universe matching tool - Incoming Freshmen - The Ohio State Universi",
+"Scholarship Universe matching tool - Current and Campus Change Students - The Oh"
 ]
 },
 {
@@ -153057,6 +153136,55 @@
 ]
 },
 {
+"id": "Rbdd196a9",
+"name": "Pharos University in Alexandria",
+"type": "university",
+"country": "Egypt",
+"cc": "EG",
+"city": "Alexandria",
+"url": "https://www.pua.edu.eg/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I008611",
+"ror": "04cgmbd24",
+"wd": "Q7180855",
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"pages": {
+"jobs": "https://www.pua.edu.eg/pharos-university-pua/job-vacancies/",
+"admissions": "https://www.pua.edu.eg/pua-admission/enrollment-process/",
+"graduate": "https://www.pua.edu.eg/postgraduate-studies-and-research/",
+"phd": "https://www.pua.edu.eg/about-pua/facts-and-figures/doctorate-degrees-enrolled-awarded/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 60,
+"listing": [
+"https://www.pua.edu.eg/pharos-university-pua/job-vacancies/",
+"https://www.pua.edu.eg/about-pua/facts-and-figures/doctorate-degrees-enrolled-awarded/",
+"https://www.pua.edu.eg/tourism-and-hotel-management/alumni-follow-up-committee/job-opportunities/",
+"https://www.pua.edu.eg/tourism-and-hotel-management/faculty-units/career-fair-and-intership/",
+"https://www.pua.edu.eg/pharos-university-pua/job-vacancies/academic-jobs/",
+"https://www.pua.edu.eg/pharos-university-pua/job-vacancies/administrative-jobs/"
+],
+"rss": [
+"https://www.pua.edu.eg/feed/",
+"https://www.pua.edu.eg/comments/feed/"
+],
+"sitemap": [
+"https://www.pua.edu.eg/sitemap_index.xml"
+],
+"sample": [
+"Job opportunity",
+"Academic Jobs Announcement"
+]
+},
+{
 "id": "Raf896e5e",
 "name": "Philippine Carabao Center",
 "type": "university",
@@ -168355,6 +168483,44 @@
 ]
 },
 {
+"id": "Rdee243bd",
+"name": "Universidad Católica de Guinea Ecuatorial",
+"type": "university",
+"country": "GQ",
+"cc": "GQ",
+"city": "",
+"url": "https://ungecampus.com/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I010745",
+"ror": null,
+"wd": "Q140949629",
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "rss",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 60,
+"listing": [],
+"rss": [
+"https://ungecampus.com/feed/",
+"https://ungecampus.com/comments/feed/"
+],
+"sitemap": [
+"https://ungecampus.com/sitemap.xml",
+"https://ungecampus.com/sitemap.rss"
+],
+"sample": [
+"«Detrás de cada catástrofe hay vidas humanas y la prevención no puede aparecer ú",
+"Convocatoria de Movilidad Estudiantil Erasmus+ KA171 LiderAfrica: Becas para Est"
+]
+},
+{
 "id": "R8b0c5ced",
 "name": "Universidad Católica de Manizales",
 "type": "university",
@@ -175768,6 +175934,51 @@
 "sample": [
 "Doctor Of Philosophy (PhD) In Management",
 "Office of Doctoral Programmes"
+]
+},
+{
+"id": "R5c34b9b9",
+"name": "University of Rochester",
+"type": "university",
+"country": "United States",
+"cc": "US",
+"city": "Rochester",
+"url": "https://www.rochester.edu",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "openalex",
+"oa": "https://openalex.org/I5388228",
+"ror": "https://ror.org/022kthw22",
+"works": 162385,
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"outlinks": [
+"univofrochester-ss1.prd.mykronos.com"
+],
+"status": "verified",
+"reason": "3 real position(s) extracted at vetting",
+"quality": 60,
+"listing": [
+"https://www.rochester.edu/working",
+"https://www.rochester.edu/financial-aid/",
+"https://www.rochester.edu/human-resources/careers/",
+"https://www.rochester.edu/working/"
+],
+"rss": [],
+"sitemap": [
+"https://www.rochester.edu/sitemap.xml"
+],
+"pages": {
+"admissions": "https://www.rochester.edu/admissions",
+"jobs": "https://www.rochester.edu/working",
+"scholarship": "https://www.rochester.edu/financial-aid/"
+},
+"js": false,
+"method_used": "html",
+"sample": [
+"Financial Aid & Scholarships | University of Rochester",
+"Scholarships | URochester Financial Aid & Scholarships"
 ]
 },
 {
@@ -262743,6 +262954,46 @@
 ]
 },
 {
+"id": "Rf94c4df9",
+"name": "Q136907991",
+"type": "institute",
+"country": "Finland",
+"cc": "FI",
+"city": "",
+"url": "https://bios.fi/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "wikidata",
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"outlinks": [
+"dukeupress.edu",
+"researchportal.helsinki.fi"
+],
+"js": false,
+"method_used": "html+rss",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [
+"https://bios.fi/tutkija/janne-i-hukkinen-phd-emeritusprofessori/"
+],
+"rss": [
+"https://bios.fi/feed/"
+],
+"sitemap": [
+"https://bios.fi/sitemap.xml",
+"https://bios.fi/sitemap.html"
+],
+"pages": {
+"phd": "https://bios.fi/tutkija/janne-i-hukkinen-phd-emeritusprofessori/"
+},
+"sample": [
+"Janne I. Hukkinen, PhD, emeritusprofessori – BIOS"
+]
+},
+{
 "id": "R8b161a24",
 "name": "Q138583401",
 "type": "university",
@@ -266149,6 +266400,41 @@
 ],
 "sample": [
 "Teacher training scholarships"
+]
+},
+{
+"id": "Rfc54966e",
+"name": "Royal University of Bhutan",
+"type": "university",
+"country": "BT",
+"cc": "BT",
+"city": "Thimphu",
+"url": "http://www.rub.edu.bt/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I002362",
+"ror": "03hqan520",
+"wd": "Q2640138",
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"pages": {
+"admissions": "https://www.rub.edu.bt/admissions/",
+"jobs": "https://www.rub.edu.bt/a-10/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [],
+"rss": [],
+"sitemap": [],
+"wp": "https://www.rub.edu.bt",
+"sample": [
+"Vacancy announcement for Academic Position"
 ]
 },
 {
@@ -365736,6 +366022,50 @@
 ]
 },
 {
+"id": "Re28fe553",
+"name": "Pennsylvania State University",
+"type": "university",
+"country": "United States",
+"cc": "US",
+"city": "State College",
+"url": "https://www.psu.edu",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "openalex",
+"oa": "https://openalex.org/I130769515",
+"ror": "https://ror.org/04p491231",
+"works": 355965,
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"outlinks": [],
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 40,
+"listing": [
+"https://www.psu.edu/costs-aid/types-of-aid/scholarships",
+"https://hr.psu.edu/careers",
+"https://www.psu.edu/news/lehigh-valley/story/students-build-career-ready-communications-skills-through-podcast-project",
+"https://www.psu.edu/academics/undergraduate",
+"https://senate.psu.edu/students/awards-and-scholarships/"
+],
+"rss": [],
+"sitemap": [
+"https://www.psu.edu/sitemap.xml"
+],
+"pages": {
+"admissions": "https://www.psu.edu/admission",
+"graduate": "https://www.psu.edu/academics/undergraduate",
+"scholarship": "https://www.psu.edu/costs-aid/types-of-aid/scholarships",
+"jobs": "https://hr.psu.edu/careers"
+},
+"js": false,
+"method_used": "adapter+html",
+"sample": [
+"Complete Penn State"
+]
+},
+{
 "id": "Rf4632b69",
 "name": "Pennsylvania Western University",
 "type": "university",
@@ -382353,6 +382683,39 @@
 ],
 "sample": [
 "The Fr. Buckley Scholarship Fund"
+]
+},
+{
+"id": "Rb91d591b",
+"name": "Thüringer Aufbaubank",
+"type": "funder",
+"country": "Germany",
+"cc": "DE",
+"city": "",
+"url": "http://www.aufbaubank.de/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/01axmbr32",
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 40,
+"listing": [
+"https://www.aufbaubank.de/karriere"
+],
+"rss": [],
+"sitemap": [
+"https://www.aufbaubank.de/sitemap.xml"
+],
+"pages": {},
+"sample": [
+"Trainee Volljurist*in (m/w/d) für Forderungsmanagement und Vorstandsstab"
 ]
 },
 {
@@ -539579,7 +539942,7 @@
 "active": true,
 "via": "wikidata",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "",
@@ -539593,7 +539956,8 @@
 ],
 "sitemap": [
 "https://labore.fi/sitemap_index.xml"
-]
+],
+"pages": {}
 },
 {
 "id": "R008fb077",
@@ -541181,7 +541545,7 @@
 "ror": "05xamdp54",
 "wd": null,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://www.lefresnoy.net/en/school/admissions/",
 "phd": "https://www.lefresnoy.net/en/ecole/promotions"
@@ -541364,7 +541728,7 @@
 "ror": "03x9g7m54",
 "wd": "Q6510895",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://www.lgu.edu.lb/about/jobs",
 "admissions": "https://www.lgu.edu.lb/admissions",
@@ -541886,10 +542250,9 @@
 "ror": null,
 "wd": "Q141801578",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://www.leboha.org.ls/careers.html",
-"admissions": "https://www.leboha.org.ls/FMSTP.html",
 "graduate": "https://www.leboha.org.ls/FMSTP.html"
 },
 "outlinks": [],
@@ -542141,7 +542504,7 @@
 "ror": "002a29y03",
 "wd": "Q12185356",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "graduate": "https://ou.edu.ly/postgraduate/"
 },
@@ -544319,7 +544682,7 @@
 "via": "ror",
 "ror": "https://ror.org/04vmbkv36",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "adapter",
@@ -544333,7 +544696,8 @@
 ],
 "sitemap": [
 "https://lthh.de/sitemap_index.xml"
-]
+],
+"pages": {}
 },
 {
 "id": "Rc4fe874c",
@@ -544610,7 +544974,7 @@
 "ror": "03sbnrq14",
 "wd": "Q48989501",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [
 "login.research4life.org"
@@ -545768,7 +546132,7 @@
 "ror": "03jqs2n27",
 "wd": "Q847993",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://oas.must.edu.mo/admission/index.html",
 "jobs": "https://hro.must.edu.mo/page/careers.html?locale=zh_MO"
@@ -546901,7 +547265,7 @@
 "ror": "02hqm2v55",
 "wd": null,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "graduate": "https://www.mgirti.ac.mu/index.php?option=com_content&view=category&id=45&Itemid=1064",
 "admissions": "https://www.mgirti.ac.mu/index.php?option=com_content&view=article&id=202&Itemid=1193",
@@ -547447,43 +547811,6 @@
 ],
 "sample": [
 "International Students | Malawi University of Business and Applied Sciences"
-]
-},
-{
-"id": "Rdbd9fbae",
-"name": "Malawi University of Science and Technology",
-"type": "university",
-"country": "MW",
-"cc": "MW",
-"city": "Blantyre",
-"url": "https://www.must.ac.mw",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I020550",
-"ror": "027vmhf17",
-"wd": "Q25104234",
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"pages": {
-"graduate": "https://www.must.ac.mw/programs?level=postgraduate",
-"admissions": "https://www.must.ac.mw/students/apply-now",
-"jobs": "https://www.must.ac.mw/posts/vacancies"
-},
-"outlinks": [],
-"js": false,
-"method_used": "",
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [
-"https://www.must.ac.mw/posts/vacancies",
-"https://www.must.ac.mw/programs?level=postgraduate"
-],
-"rss": [],
-"sitemap": [
-"https://www.must.ac.mw/sitemap.xml"
 ]
 },
 {
@@ -549181,7 +549508,7 @@
 "active": true,
 "via": "wikidata",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "",
@@ -549196,7 +549523,8 @@
 "sitemap": [
 "https://mon-classement.com/?sitemapindex.xml",
 "https://mon-classement.com/?sitemap392.xml"
-]
+],
+"pages": {}
 },
 {
 "id": "Rc3c9cd98",
@@ -549652,9 +549980,10 @@
 "ror": "02jxk1021",
 "wd": "Q12750161",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
-"phd": "https://www.mi.sanu.ac.rs/novi_sajt/phds/phds.php"
+"phd": "https://www.mi.sanu.ac.rs/novi_sajt/phds/phds.php",
+"admissions": "https://www.mi.sanu.ac.rs/novi_sajt/seminars/programs/seminar2.dec2026.php#link4"
 },
 "outlinks": [],
 "js": false,
@@ -549986,7 +550315,7 @@
 "via": "ror",
 "ror": "https://ror.org/05tc5g775",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "",
@@ -549999,7 +550328,8 @@
 "rss": [],
 "sitemap": [
 "https://www.maxplanckfoundation.org/sitemap.xml"
-]
+],
+"pages": {}
 },
 {
 "id": "R2da49b8c",
@@ -551244,39 +551574,6 @@
 "rss": [],
 "sitemap": [
 "https://www.micost.edu.my/sitemap.xml"
-]
-},
-{
-"id": "R395bb6c6",
-"name": "Melanesia Nazarene Bible College",
-"type": "university",
-"country": "PG",
-"cc": "PG",
-"city": "",
-"url": "http://www.mnbc.asia",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I023302",
-"ror": null,
-"wd": "Q6811221",
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"pages": {},
-"outlinks": [],
-"js": false,
-"method_used": "",
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [],
-"rss": [
-"https://new.asetqq.vip/feed/",
-"https://new.asetqq.vip/comments/feed/"
-],
-"sitemap": [
-"https://new.asetqq.vip/sitemap_index.xml"
 ]
 },
 {
@@ -555366,7 +555663,7 @@
 "ror": null,
 "wd": "Q1074359",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -557359,7 +557656,7 @@
 "ror": "05prjmm12",
 "wd": "Q277872",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "scholarship": "https://mosgu.ru/im_stipend/"
 },
@@ -558002,7 +558299,7 @@
 "ror": null,
 "wd": "Q6932026",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://www.mjc.edu.bz/apply-now"
 },
@@ -561148,11 +561445,12 @@
 "ror": "00thekh91",
 "wd": "Q6959003",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://www.nucba.ac.jp/en/admission/download/?htmx=true",
 "scholarship": "https://www.nucba.ac.jp/en/support/",
-"jobs": "https://www.nucba.ac.jp/en/career/"
+"jobs": "https://www.nucba.ac.jp/en/career/",
+"graduate": "https://www.nucba.ac.jp/en/abroad/partner/north-america/united_states_of_america/entry-25588.html?htmx=true"
 },
 "outlinks": [],
 "js": false,
@@ -569675,7 +569973,7 @@
 "ror": "03d7p8g51",
 "wd": "Q2905352",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://www.netanya.ac.il/career-center/"
 },
@@ -569744,7 +570042,7 @@
 "via": "ror",
 "ror": "https://ror.org/04mx1wt49",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "graduate": "https://www.oslit.nl/category/voor-leden/",
 "phd": "https://www.oslit.nl/current-research/"
@@ -570011,7 +570309,7 @@
 "ror": "002qhr126",
 "wd": "Q370968",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "scholarship": "https://nbu.bg/bg/students/stipendii",
 "jobs": "https://nbu.bg/bg/careers"
@@ -570166,7 +570464,7 @@
 "ror": "05pc6nk51",
 "wd": "Q3547613",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "graduate": "https://neu.edu.ph/main/academics#undergrad",
 "admissions": "https://neu.edu.ph/main/admissions",
@@ -570863,7 +571161,7 @@
 "ror": "01bxyhb88",
 "wd": "Q17042706",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -576969,7 +577267,7 @@
 "ror": "04ss55z27",
 "wd": null,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -577821,7 +578119,7 @@
 "ror": "006kr7r70",
 "wd": "Q493141",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "phd": "https://ori.ub.bw/programmes/okavango-research-institute/mphilphd-natural-resources-management"
 },
@@ -578469,6 +578767,39 @@
 ]
 },
 {
+"id": "R581340c4",
+"name": "Olav Thon Stiftelsen",
+"type": "funder",
+"country": "Norway",
+"cc": "NO",
+"city": "",
+"url": "https://olavthonstiftelsen.no",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "openalex",
+"oa": "https://openalex.org/F4320331442",
+"ror": null,
+"works": 1001,
+"discovered": "2026-12-21",
+"vetted": "2026-12-21",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [],
+"rss": [
+"https://olavthonstiftelsen.no/feed/",
+"https://olavthonstiftelsen.no/comments/feed/"
+],
+"sitemap": [
+"https://olavthonstiftelsen.no/sitemap_index.xml"
+]
+},
+{
 "id": "Rf6a34249",
 "name": "Olberon (United Kingdom)",
 "type": "university",
@@ -578817,8 +579148,10 @@
 "ror": "04s4j9e43",
 "wd": "Q3551470",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"pages": {},
+"vetted": "2026-12-21",
+"pages": {
+"jobs": "https://www.educati0n.fr/comment-refuser-une-offre-d-emploi/"
+},
 "outlinks": [],
 "js": false,
 "method_used": "adapter",
@@ -578826,7 +579159,9 @@
 "reason": "listing page found but no current position could be extracted",
 "quality": 10,
 "listing": [
-"https://www.educati0n.fr/emploi/"
+"https://www.educati0n.fr/emploi/",
+"https://www.educati0n.fr/comment-refuser-une-offre-d-emploi/",
+"https://www.educati0n.fr/vacances-scolaires-angleterre/"
 ],
 "rss": [
 "https://www.educati0n.fr/feed/",
@@ -579476,10 +579811,10 @@
 "via": "ror",
 "ror": "https://ror.org/008za0b72",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
-"method_used": "html",
+"method_used": "",
 "status": "unverified",
 "reason": "listing page found but no current position could be extracted",
 "quality": 10,
@@ -579489,7 +579824,8 @@
 "rss": [],
 "sitemap": [
 "https://www.dehogeberg.nl/sitemap.xml"
-]
+],
+"pages": {}
 },
 {
 "id": "R7a3a5d38",
@@ -579633,7 +579969,7 @@
 "via": "ror",
 "ror": "https://ror.org/00xvwyc81",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -579881,7 +580217,7 @@
 "ror": "02brczk14",
 "wd": "Q25043443",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://www.orkhon.edu.mn/admission-and-aids",
 "phd": "https://www.orkhon.edu.mn/post/орхон-их-сургуулийн-15-дахь-ph-d-доктор-төрөн-гарлаа"
@@ -581351,43 +581687,6 @@
 ]
 },
 {
-"id": "R489df183",
-"name": "Otgontenger University",
-"type": "university",
-"country": "MN",
-"cc": "MN",
-"city": "Ulaanbaatar",
-"url": "https://otgontenger.edu.mn",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I020448",
-"ror": "011ydgp35",
-"wd": "Q10942544",
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"pages": {
-"scholarship": "https://www.otgontenger.edu.mn/student/scholarship"
-},
-"outlinks": [
-"elselt.otu.edu.mn",
-"library.otu.edu.mn"
-],
-"js": false,
-"method_used": "adapter",
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [
-"https://www.otgontenger.edu.mn/student/scholarship"
-],
-"rss": [],
-"sitemap": [
-"https://www.otgontenger.edu.mn/sitemap.xml"
-]
-},
-{
 "id": "Rca48a71d",
 "name": "Otis College of Art and Design",
 "type": "university",
@@ -582337,9 +582636,9 @@
 "ror": "03gjc4w37",
 "wd": null,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
-"admissions": "https://pakse-ttc.edu.la/apply/"
+"admissions": "https://www.nutec.edu.la/apply/"
 },
 "outlinks": [],
 "js": false,
@@ -582349,11 +582648,11 @@
 "quality": 10,
 "listing": [],
 "rss": [
-"https://pakse-ttc.edu.la/index.php/feed/",
-"https://pakse-ttc.edu.la/index.php/comments/feed/"
+"https://www.nutec.edu.la/index.php/feed/",
+"https://www.nutec.edu.la/index.php/comments/feed/"
 ],
 "sitemap": [
-"https://pakse-ttc.edu.la/sitemap.xml"
+"https://www.nutec.edu.la/sitemap.xml"
 ]
 },
 {
@@ -582412,7 +582711,7 @@
 "ror": "02gekya22",
 "wd": "Q16121290",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [
 "aarunews.ju.edu.jo",
@@ -582482,7 +582781,7 @@
 "ror": "03wwspn40",
 "wd": "Q2103139",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://www.ppu.edu/ar/jobs",
 "scholarship": "https://www.ppu.edu/ar/scholarships"
@@ -582885,7 +583184,7 @@
 "ror": "03c11g875",
 "wd": "Q7133170",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://www.unre.ac.pg/apply-now.html",
 "jobs": "https://www.unre.ac.pg/pages/career-opportunities.html",
@@ -583795,37 +584094,6 @@
 ]
 },
 {
-"id": "Re28fe553",
-"name": "Pennsylvania State University",
-"type": "university",
-"country": "United States",
-"cc": "US",
-"city": "State College",
-"url": "https://www.psu.edu",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "openalex",
-"oa": "https://openalex.org/I130769515",
-"ror": "https://ror.org/04p491231",
-"works": 355965,
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"outlinks": [],
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [
-"https://www.psu.edu/costs-aid/types-of-aid/scholarships",
-"https://hr.psu.edu/careers",
-"https://senate.psu.edu/students/awards-and-scholarships/"
-],
-"rss": [],
-"sitemap": [
-"https://www.psu.edu/sitemap.xml"
-]
-},
-{
 "id": "R712dedf2",
 "name": "People's Dental College and Hospital",
 "type": "university",
@@ -584161,7 +584429,7 @@
 "ror": "0440hsj80",
 "wd": null,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -584692,52 +584960,6 @@
 ]
 },
 {
-"id": "Rbdd196a9",
-"name": "Pharos University in Alexandria",
-"type": "university",
-"country": "Egypt",
-"cc": "EG",
-"city": "Alexandria",
-"url": "https://www.pua.edu.eg/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I008611",
-"ror": "04cgmbd24",
-"wd": "Q7180855",
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"pages": {
-"jobs": "https://www.pua.edu.eg/pharos-university-pua/job-vacancies/",
-"admissions": "https://www.pua.edu.eg/pua-admission/enrollment-process/",
-"graduate": "https://www.pua.edu.eg/postgraduate-studies-and-research/",
-"phd": "https://www.pua.edu.eg/about-pua/facts-and-figures/doctorate-degrees-enrolled-awarded/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html",
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [
-"https://www.pua.edu.eg/pharos-university-pua/job-vacancies/",
-"https://www.pua.edu.eg/about-pua/facts-and-figures/doctorate-degrees-enrolled-awarded/",
-"https://www.pua.edu.eg/tourism-and-hotel-management/alumni-follow-up-committee/job-opportunities/",
-"https://www.pua.edu.eg/tourism-and-hotel-management/faculty-units/career-fair-and-intership/",
-"https://www.pua.edu.eg/pharos-university-pua/job-vacancies/academic-jobs/",
-"https://www.pua.edu.eg/pharos-university-pua/job-vacancies/administrative-jobs/"
-],
-"rss": [
-"https://www.pua.edu.eg/feed/",
-"https://www.pua.edu.eg/comments/feed/"
-],
-"sitemap": [
-"https://www.pua.edu.eg/newsitemap.xml",
-"https://www.pua.edu.eg/newsitemap2.xml"
-]
-},
-{
 "id": "Raa8665ca",
 "name": "Phetchabun Rajabhat University",
 "type": "university",
@@ -585041,7 +585263,7 @@
 "via": "ror",
 "ror": "https://ror.org/00vcnds94",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://www.kloster-benediktbeuern.de/Ueber-uns/Stellenangebote"
 },
@@ -589776,41 +589998,6 @@
 ]
 },
 {
-"id": "R4fe25b94",
-"name": "Postmaster Psychologie Opleidingen",
-"type": "university",
-"country": "Netherlands",
-"cc": "NL",
-"city": "",
-"url": "https://www.ppo-opleidingen.nl/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "ror",
-"ror": "https://ror.org/03naar428",
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"pages": {
-"graduate": "https://www.ppo-opleidingen.nl/het-instituut-in-noordoost-nederland-voor-postmasteropleidingen-binnen-de-psychologie-en-orthopedagogiek"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html",
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [
-"https://www.ppo-opleidingen.nl/over-ppo/vacatures",
-"https://www.ppo-opleidingen.nl/over-ppo/vacatures/hoofddocent-verslaving-gz-opleiding-ppo",
-"https://www.ppo-opleidingen.nl/over-ppo/vacatures/plaatsvervangend-hoofdopleider-gz-02-fte",
-"https://www.ppo-opleidingen.nl/het-instituut-in-noordoost-nederland-voor-postmasteropleidingen-binnen-de-psychologie-en-orthopedagogiek"
-],
-"rss": [],
-"sitemap": [
-"https://www.ppo-opleidingen.nl/robots.txt/sitemap"
-]
-},
-{
 "id": "Rea3b82a8",
 "name": "Potomac Massage Training Institute",
 "type": "university",
@@ -592795,7 +592982,7 @@
 "active": true,
 "via": "wikidata",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://www.holzforschung.at/ueber-uns/karriere-und-gleichstellung/"
 },
@@ -592809,8 +592996,7 @@
 "quality": 10,
 "listing": [
 "https://www.holzforschung.at/ueber-uns/karriere-und-gleichstellung/",
-"https://www.holzforschung.at/ueber-uns/jobs/",
-"https://www.holzforschung.at/aktuelles/details/stellenausschreibung-46/"
+"https://www.holzforschung.at/ueber-uns/jobs/"
 ],
 "rss": [],
 "sitemap": [
@@ -592934,7 +593120,7 @@
 "active": true,
 "via": "wikidata",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://www.iim.institute/moskauer-bezirksgericht-entzieht-der-kremlkritischen-zeitung-nowaja-gaseta-die-zulassung/"
 },
@@ -592966,7 +593152,7 @@
 "active": true,
 "via": "wikidata",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "",
@@ -592979,7 +593165,10 @@
 "rss": [],
 "sitemap": [
 "https://www.cefu.dk/sitemap.xml"
-]
+],
+"pages": {
+"jobs": "https://www.cefu.dk/emner/podcast/baeredygtigt-laerlingeliv-praksischok-eller-oenskejob.aspx"
+}
 },
 {
 "id": "R22ad9eb5",
@@ -592994,7 +593183,7 @@
 "active": true,
 "via": "wikidata",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "",
@@ -593008,7 +593197,8 @@
 ],
 "sitemap": [
 "https://teatteritakomo.fi/wp-sitemap.xml"
-]
+],
+"pages": {}
 },
 {
 "id": "R50b12329",
@@ -593060,7 +593250,7 @@
 "ror": null,
 "wd": "Q119855530",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://www.inll.lu/fr/jobs/"
 },
@@ -593072,7 +593262,8 @@
 "quality": 10,
 "listing": [
 "https://www.inll.lu/fr/jobs/",
-"https://www.inll.lu/fr/recrutement-gestionnaire-examens-nationaux-m-f-d/"
+"https://www.inll.lu/fr/fermeture-vacances-de-noel-2026/",
+"https://www.inll.lu/fr/recrutement-charge-e-de-cours-m-f-d-ditalien/"
 ],
 "rss": [],
 "sitemap": [
@@ -593721,40 +593912,6 @@
 ]
 },
 {
-"id": "Rf94c4df9",
-"name": "Q136907991",
-"type": "institute",
-"country": "Finland",
-"cc": "FI",
-"city": "",
-"url": "https://bios.fi/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "wikidata",
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"outlinks": [
-"dukeupress.edu",
-"researchportal.helsinki.fi"
-],
-"js": false,
-"method_used": "adapter+html",
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [
-"https://bios.fi/tutkija/janne-i-hukkinen-phd-emeritusprofessori/"
-],
-"rss": [
-"https://bios.fi/feed/"
-],
-"sitemap": [
-"https://bios.fi/sitemap.xml",
-"https://bios.fi/sitemap.html"
-]
-},
-{
 "id": "Rae03b82a",
 "name": "Q137186715",
 "type": "university",
@@ -594189,7 +594346,7 @@
 "ror": null,
 "wd": "Q16764099",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://agriculture.public.lu/de/dienststellen/weinbauinstitut.html"
 },
@@ -594629,7 +594786,7 @@
 "active": true,
 "via": "wikidata",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "adapter",
@@ -594642,7 +594799,8 @@
 ],
 "sitemap": [
 "https://www.rytmi-instituutti.fi/sitemap_index.xml"
-]
+],
+"pages": {}
 },
 {
 "id": "R6375d7ac",
@@ -595287,7 +595445,7 @@
 "via": "ror",
 "ror": "https://ror.org/04xsjvn35",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "html+rss",
@@ -595296,14 +595454,18 @@
 "quality": 10,
 "listing": [
 "https://jobs.politik-kommunikation.de/",
-"https://jobs.humanresourcesmanager.de/"
+"https://jobs.humanresourcesmanager.de/",
+"https://www.quadriga-hochschule.com/mba-master-studium/"
 ],
 "rss": [
 "https://www.quadriga-hochschule.com/feed/"
 ],
 "sitemap": [
 "https://www.quadriga-hochschule.com/sitemap.xml"
-]
+],
+"pages": {
+"graduate": "https://www.quadriga-hochschule.com/mba-master-studium/"
+}
 },
 {
 "id": "R026d228a",
@@ -595321,7 +595483,7 @@
 "ror": "01bt5mj78",
 "wd": "Q15218213",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "graduate": "https://en.qiet.ac.ir/en/page/426/graduate-programs"
 },
@@ -595751,7 +595913,7 @@
 "ror": "https://ror.org/01sjwvz98",
 "works": 88509,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "status": "unverified",
 "reason": "listing page found but no current position could be extracted",
@@ -595765,7 +595927,12 @@
 "rss": [],
 "sitemap": [
 "https://www.riken.jp/sitemap.xml"
-]
+],
+"pages": {
+"jobs": "https://www.riken.jp/careers/"
+},
+"js": false,
+"method_used": ""
 },
 {
 "id": "R4d1f0ab9",
@@ -598004,7 +598171,7 @@
 "ror": "04crac758",
 "wd": null,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -598673,7 +598840,7 @@
 "via": "ror",
 "ror": "https://ror.org/01jcjpa26",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "graduate": "https://www.reinwardt.ahk.nl/master-applied-museum-and-heritage-studies/",
 "jobs": "https://www.reinwardt.ahk.nl/master-applied-museum-and-heritage-studies/career-opportunities/",
@@ -599064,7 +599231,7 @@
 "active": true,
 "via": "wikidata",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": true,
 "method_used": "",
@@ -599083,7 +599250,11 @@
 "sitemap": [
 "https://www.fibl.org/de/sitemap.xml",
 "https://www.fibl.org/en/sitemap.xml"
-]
+],
+"pages": {
+"jobs": "https://www.fibl.org/en/locations/switzerland/career",
+"admissions": "https://www.fibl.org/en/fibl-services-en/laboratory/analyses/application-laboratory"
+}
 },
 {
 "id": "R4e7bb3bc",
@@ -599135,7 +599306,7 @@
 "active": true,
 "via": "wikidata",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [
 "aq.ac.at",
 "plus.ac.at"
@@ -599156,7 +599327,11 @@
 ],
 "sitemap": [
 "https://www.researchstudio.at/wp-sitemap.xml"
-]
+],
+"pages": {
+"admissions": "https://www.researchstudio.at/studio/pervasive-computing-applications/",
+"jobs": "https://www.researchstudio.at/karriere/"
+}
 },
 {
 "id": "Re38733c9",
@@ -601017,7 +601192,7 @@
 "ror": "https://ror.org/0481e1q24",
 "works": 2030,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "adapter+html",
@@ -601025,13 +601200,20 @@
 "reason": "listing page found but no current position could be extracted",
 "quality": 10,
 "listing": [
-"https://www.rotterdamuas.com/about/jobs/"
+"https://www.rotterdamuas.com/about/jobs/",
+"https://www.rotterdamuas.com/newsitem/ruas-taking-part-in-masters-fair-at-jaarbeurs-utrecht/607936/",
+"https://www.rotterdamuas.com/programmes/master/"
 ],
 "rss": [],
 "sitemap": [
 "https://www.hogeschoolrotterdam.nl/sitemap.xml",
 "https://www.rotterdamuas.com/sitemap.xml"
-]
+],
+"pages": {
+"graduate": "https://www.rotterdamuas.com/programmes/master/",
+"jobs": "https://www.rotterdamuas.com/about/jobs/",
+"scholarship": "https://www.rotterdamuas.com/newsitem/ruas-taking-part-in-masters-fair-at-jaarbeurs-utrecht/607936/"
+}
 },
 {
 "id": "Rdfea8603",
@@ -601047,7 +601229,7 @@
 "via": "ror",
 "ror": "https://ror.org/01tdxw809",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -602308,46 +602490,6 @@
 ]
 },
 {
-"id": "Rfc54966e",
-"name": "Royal University of Bhutan",
-"type": "university",
-"country": "BT",
-"cc": "BT",
-"city": "Thimphu",
-"url": "http://www.rub.edu.bt/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I002362",
-"ror": "03hqan520",
-"wd": "Q2640138",
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"pages": {
-"admissions": "https://www.rub.edu.bt/admissions/",
-"jobs": "https://www.rub.edu.bt/a-10/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html",
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [
-"https://www.rub.edu.bt/a-10/",
-"https://www.rub.edu.bt/test/",
-"https://www.rub.edu.bt/a-8/"
-],
-"rss": [
-"https://www.rub.edu.bt/feed/",
-"https://www.rub.edu.bt/comments/feed/"
-],
-"sitemap": [
-"https://www.rub.edu.bt/sitemap_index.xml"
-]
-},
-{
 "id": "Reeca21ee",
 "name": "Royal University of Fine Arts",
 "type": "university",
@@ -602728,7 +602870,7 @@
 "ror": "02g97km06",
 "wd": "Q4398087",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "scholarship": "https://kazanriu.ru/sveden/stipendii-i-inye-vidy-materialnoj-podderzhki/"
 },
@@ -602912,7 +603054,7 @@
 "ror": "04dew2c51",
 "wd": "Q4398064",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://www.rshu.ru/vacancy/"
 },
@@ -609829,7 +609971,7 @@
 "ror": "0414ppq07",
 "wd": "Q7414560",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "phd": "https://www.sanjuanbautista.edu/academics/programs/medical-doctor",
 "graduate": "https://www.sanjuanbautista.edu/academics/programs/master-in-public-health",
@@ -611683,41 +611825,6 @@
 ]
 },
 {
-"id": "Rf2b495e4",
-"name": "Savannakhet University",
-"type": "university",
-"country": "LA",
-"cc": "LA",
-"city": "Savannakhet",
-"url": "https://sku.edu.la",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I019544",
-"ror": "05k1qjw25",
-"wd": null,
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"pages": {
-"admissions": "https://sku.edu.la/development",
-"scholarship": "https://sku.edu.la/development"
-},
-"outlinks": [],
-"js": false,
-"method_used": "html",
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [
-"https://sku.edu.la/development"
-],
-"rss": [],
-"sitemap": [
-"https://sku.edu.la/sitemap.xml"
-]
-},
-{
 "id": "R24d8ce6c",
 "name": "Saxion",
 "type": "university",
@@ -611987,7 +612094,7 @@
 "active": true,
 "via": "wikidata",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "adapter",
@@ -612003,7 +612110,10 @@
 ],
 "sitemap": [
 "https://www.dias.ie/sitemap.xml"
-]
+],
+"pages": {
+"jobs": "https://www.dias.ie/vacancies/"
+}
 },
 {
 "id": "R8637522e",
@@ -612447,7 +612557,7 @@
 "ror": null,
 "wd": "Q30296139",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://www.centrescientifique.mc/en/article/job-opportunities"
 },
@@ -612798,7 +612908,7 @@
 "ror": "04m1ha467",
 "wd": "Q3648100",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://sebhau.edu.ly/admissions-undergraduate/",
 "graduate": "http://sebhau.edu.ly/postgraduate/admission/"
@@ -624389,46 +624499,6 @@
 ]
 },
 {
-"id": "Ra6e82795",
-"name": "Shevchenko Transnistria State University",
-"type": "university",
-"country": "MD",
-"cc": "MD",
-"city": "Tiraspol",
-"url": "http://spsu.ru/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I020128",
-"ror": "00zyp8708",
-"wd": "Q1282309",
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"pages": {
-"graduate": "https://spsu.ru/smi/9280-kubok-dekana-i-gost-master-sporta-mezhdunarodnogo-klassa-turnir-po-volejbolu-v-pgu",
-"scholarship": "https://spsu.ru/international/granty-stipendii"
-},
-"outlinks": [],
-"js": false,
-"method_used": "html",
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [
-"https://spsu.ru/international/granty-stipendii",
-"https://spsu.ru/advert/2550-stipendialnye-programmy-daad",
-"https://spsu.ru/advert/3361-vnimanie-studentam-soiskatelyam-prezidentskikh-i-rektorskikh-gosudarstvennykh-stipendij",
-"https://spsu.ru/advert/4283-vnimaniyu-studentov-poluchayushchikh-stipendiyu",
-"https://spsu.ru/news/3288-stipendii-mera-moskvy-luchshim-studentam",
-"https://spsu.ru/news/3472-sostoyalos-pervoe-zasedanie-stipendialnoj-komissii-pgu"
-],
-"rss": [],
-"sitemap": [
-"https://spsu.ru/sitemap.xml"
-]
-},
-{
 "id": "Rdbff86bf",
 "name": "Shibata Gakuen University",
 "type": "university",
@@ -624610,7 +624680,7 @@
 "ror": "046v02698",
 "wd": "Q138844585",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "graduate": "https://shu.edu.mn/programs/masters/",
 "admissions": "https://shu.edu.mn/admissions/bachelor/",
@@ -625173,7 +625243,7 @@
 "ror": "00y611a79",
 "wd": "Q14796435",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -628387,7 +628457,7 @@
 "ror": "023tdry64",
 "wd": "Q5956466",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -628813,7 +628883,7 @@
 "via": "ror",
 "ror": "https://ror.org/0393e5v03",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -629552,7 +629622,7 @@
 "ror": "03hd23385",
 "wd": "Q17067248",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "graduate": "https://www.sou.edu.ge/content/5/49/0/0/0",
 "phd": "https://www.sou.edu.ge/content/5/50/0/0/0"
@@ -630034,7 +630104,7 @@
 "active": true,
 "via": "wikidata",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": true,
 "method_used": "adapter+playwright",
@@ -630047,7 +630117,10 @@
 "rss": [],
 "sitemap": [
 "https://sotomo.ch/sitemap.xml"
-]
+],
+"pages": {
+"jobs": "https://sotomo.ch/de/jobs/"
+}
 },
 {
 "id": "R0a28fa7f",
@@ -630614,7 +630687,7 @@
 "ror": "02w403504",
 "wd": "Q16258314",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://www.seku.ac.ke/open-job-opportunities.html",
 "admissions": "https://www.seku.ac.ke/admissions.html",
@@ -634227,7 +634300,7 @@
 "ror": "02nfjwv95",
 "wd": "Q3578244",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "graduate": "https://www.spud.edu.ph/graduate-school",
 "scholarship": "https://www.spud.edu.ph/scholarship-program"
@@ -636209,7 +636282,7 @@
 "ror": "00cyrce09",
 "wd": null,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "scholarship": "https://www.sting.cz/uchazeci/stipendia/"
 },
@@ -636217,7 +636290,7 @@
 "newton.university"
 ],
 "js": false,
-"method_used": "adapter+rss",
+"method_used": "adapter+html+rss",
 "status": "unverified",
 "reason": "listing page found but no current position could be extracted",
 "quality": 10,
@@ -637053,7 +637126,7 @@
 "ror": "04wq8zb47",
 "wd": "Q1808326",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "graduate": "https://www.squ.edu.om/About/University-Administration/Office-of-the-DVC-Postgraduate-Studies-and-Research",
 "jobs": "https://www.squ.edu.om/ccg",
@@ -637719,7 +637792,7 @@
 "ror": "03ez88s78",
 "wd": "Q3578437",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -638635,7 +638708,7 @@
 "active": true,
 "via": "wikidata",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "rss",
@@ -638648,7 +638721,8 @@
 ],
 "sitemap": [
 "https://www.swiss-biome.com/sitemap.xml"
-]
+],
+"pages": {}
 },
 {
 "id": "R79ce7b10",
@@ -638697,7 +638771,7 @@
 "ror": "https://ror.org/00zg4za48",
 "works": 505,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [
 "swissuniversities.ch"
 ],
@@ -638708,12 +638782,17 @@
 "quality": 10,
 "listing": [
 "https://www.sfuvet.swiss/international/exchange-mobility/international-job-shadowing-vocational-teachers",
-"https://www.sfuvet.swiss/sfuvet/jobs"
+"https://www.sfuvet.swiss/sfuvet/jobs",
+"https://www.sfuvet.swiss/teaching-training/bachelor-and-master-science-vocational-education-and-training"
 ],
 "rss": [],
 "sitemap": [
 "https://www.sfuvet.swiss/sitemap.xml"
-]
+],
+"pages": {
+"graduate": "https://www.sfuvet.swiss/teaching-training/bachelor-and-master-science-vocational-education-and-training",
+"jobs": "https://www.sfuvet.swiss/international/exchange-mobility/international-job-shadowing-vocational-teachers"
+}
 },
 {
 "id": "Rda6ee259",
@@ -638932,7 +639011,7 @@
 "active": true,
 "via": "wikidata",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "",
@@ -638946,7 +639025,8 @@
 ],
 "sitemap": [
 "https://sfi-davos.ch/wp-sitemap.xml"
-]
+],
+"pages": {}
 },
 {
 "id": "R3ff6e1f9",
@@ -643749,7 +643829,7 @@
 "ror": "https://ror.org/01dn09e98",
 "works": 720,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "adapter",
@@ -643762,7 +643842,8 @@
 "rss": [],
 "sitemap": [
 "https://www.dcterra.nl/sitemap.xml"
-]
+],
+"pages": {}
 },
 {
 "id": "Rf733a612",
@@ -645053,7 +645134,7 @@
 "ror": "02qpgtq92",
 "wd": "Q1492903",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://gc.edu.gm/study/admissions"
 },
@@ -646122,36 +646203,6 @@
 ]
 },
 {
-"id": "R73190974",
-"name": "The Ohio State University",
-"type": "university",
-"country": "United States",
-"cc": "US",
-"city": "Columbus",
-"url": "https://www.osu.edu/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "openalex",
-"oa": "https://openalex.org/I52357470",
-"ror": "https://ror.org/00rs6vg23",
-"works": 398489,
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"outlinks": [],
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [
-"https://hr.osu.edu/careers/",
-"https://hr.osu.edu/"
-],
-"rss": [],
-"sitemap": [
-"https://www.osu.edu/sitemap.xml"
-]
-},
-{
 "id": "R3a7f1ef5",
 "name": "The Oke-Ogun Polytechnic, Saki",
 "type": "university",
@@ -647101,7 +647152,7 @@
 "ror": "0539t2e91",
 "wd": "Q7796388",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "http://www.thorneloe.ca/admission",
 "scholarship": "http://www.thorneloe.ca/awards-and-financial-aids-for-school-of-theology-students"
@@ -647114,9 +647165,7 @@
 "quality": 10,
 "listing": [
 "http://www.thorneloe.ca/bursaries-and-scholarship-for-thorneloe-residents",
-"http://www.thorneloe.ca/awards-and-financial-aids-for-school-of-theology-students",
-"http://www.thorneloe.ca/news/job-posting-part-time-dean-of-residence-and-community-partner-liaison",
-"https://www.thorneloe.ca/awards-and-financial-aids-for-school-of-theology-students"
+"http://www.thorneloe.ca/awards-and-financial-aids-for-school-of-theology-students"
 ],
 "rss": [],
 "sitemap": [
@@ -647212,10 +647261,10 @@
 "via": "ror",
 "ror": "https://ror.org/02vbxt202",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
-"method_used": "",
+"method_used": "adapter+html",
 "status": "unverified",
 "reason": "listing page found but no current position could be extracted",
 "quality": 10,
@@ -647230,36 +647279,8 @@
 "rss": [],
 "sitemap": [
 "https://www.thyssenkrupp.com/sitemap.xml"
-]
-},
-{
-"id": "Rb91d591b",
-"name": "Thüringer Aufbaubank",
-"type": "funder",
-"country": "Germany",
-"cc": "DE",
-"city": "",
-"url": "http://www.aufbaubank.de/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "ror",
-"ror": "https://ror.org/01axmbr32",
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"outlinks": [],
-"js": false,
-"method_used": "html",
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [
-"https://www.aufbaubank.de/karriere"
 ],
-"rss": [],
-"sitemap": [
-"https://www.aufbaubank.de/sitemap.xml"
-]
+"pages": {}
 },
 {
 "id": "Rea9277b9",
@@ -647573,7 +647594,7 @@
 "ror": "017mqhz69",
 "wd": "Q102347729",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [
 "mohe.edu.ly",
@@ -647590,7 +647611,7 @@
 "https://tu.edu.ly/comments/feed/"
 ],
 "sitemap": [
-"https://tu.edu.ly/wp-sitemap.xml"
+"https://tu.edu.ly/sitemap_index.xml"
 ]
 },
 {
@@ -653104,7 +653125,7 @@
 "via": "ror",
 "ror": "https://ror.org/04ryr8437",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "adapter",
@@ -653117,7 +653138,8 @@
 "rss": [],
 "sitemap": [
 "https://www.udenscollege.nl/sitemap_index.xml"
-]
+],
+"pages": {}
 },
 {
 "id": "R5d7f5222",
@@ -653480,7 +653502,7 @@
 "via": "ror",
 "ror": "https://ror.org/02ywmkj38",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [
 "lnu.edu.ua",
 "pnu.edu.ua",
@@ -653498,7 +653520,10 @@
 "rss": [],
 "sitemap": [
 "https://ufu-muenchen.de/sitemap_index.xml"
-]
+],
+"pages": {
+"scholarship": "https://ufu-muenchen.de/navchannya/stipendii/"
+}
 },
 {
 "id": "R7dde517b",
@@ -654663,7 +654688,7 @@
 "ror": "05jnrzf43",
 "wd": "Q7893827",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://uu.edu.et/admission-registration-documents/"
 },
@@ -654908,7 +654933,7 @@
 "ror": "01r99ca40",
 "wd": "Q6156325",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -655050,7 +655075,7 @@
 "ror": "01kyn4312",
 "wd": "Q29054538",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://uafam.edu.do/formacion-para-el-empleo/"
 },
@@ -656065,7 +656090,7 @@
 "ror": "04jjna482",
 "wd": "Q662015",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [
 "alumnos.sapientia.uc.edu.py",
@@ -656080,7 +656105,9 @@
 "status": "unverified",
 "reason": "listing page found but no current position could be extracted",
 "quality": 10,
-"listing": [],
+"listing": [
+"https://universidadcatolica.edu.py/llamados-a-concurso-en-el-colegio-la-providencia/"
+],
 "rss": [
 "https://universidadcatolica.edu.py/feed/",
 "https://universidadcatolica.edu.py/comments/feed/"
@@ -656244,40 +656271,6 @@
 "rss": [],
 "sitemap": [
 "https://www.ucc.edu.ar/sitemap.xml"
-]
-},
-{
-"id": "Rdee243bd",
-"name": "Universidad Católica de Guinea Ecuatorial",
-"type": "university",
-"country": "GQ",
-"cc": "GQ",
-"city": "",
-"url": "https://ungecampus.com/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I010745",
-"ror": null,
-"wd": "Q140949629",
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"pages": {},
-"outlinks": [],
-"js": false,
-"method_used": "",
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [],
-"rss": [
-"https://ungecampus.com/feed/",
-"https://ungecampus.com/comments/feed/"
-],
-"sitemap": [
-"https://ungecampus.com/sitemap.xml",
-"https://ungecampus.com/sitemap.rss"
 ]
 },
 {
@@ -657481,7 +657474,7 @@
 "ror": "040hyy284",
 "wd": "Q7894264",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [
 "bcmc.ufhec.edu.do"
@@ -658946,7 +658939,7 @@
 "ror": "047a24r47",
 "wd": "Q7894284",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://umg.edu.gt/empleos"
 },
@@ -659554,18 +659547,24 @@
 "ror": "https://ror.org/01tmp8f25",
 "works": 267700,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "status": "unverified",
 "reason": "listing page found but no current position could be extracted",
 "quality": 10,
 "listing": [
-"https://normateca.unam.mx/concursos_seleccion_ingreso/"
+"https://normateca.unam.mx/concursos_seleccion_ingreso/",
+"https://www.unam.mx/comunidad/estudiantes/becas-y-otros-apoyos"
 ],
 "rss": [],
 "sitemap": [
 "https://www.unam.mx/sitemap.xml"
-]
+],
+"pages": {
+"scholarship": "https://www.unam.mx/comunidad/estudiantes/becas-y-otros-apoyos"
+},
+"js": false,
+"method_used": "html"
 },
 {
 "id": "R0e4ac69e",
@@ -659989,13 +659988,13 @@
 "ror": "013m3my89",
 "wd": "Q7894295",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "scholarship": "https://www.unamba.edu.pe/convenio-y-becas/"
 },
 "outlinks": [],
 "js": false,
-"method_used": "",
+"method_used": "rss",
 "status": "unverified",
 "reason": "listing page found but no current position could be extracted",
 "quality": 10,
@@ -662145,7 +662144,7 @@
 "ror": "02k5yax48",
 "wd": "Q7894310",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -662215,7 +662214,7 @@
 "ror": "0139vf833",
 "wd": "Q3728444",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://app.sangregorio.edu.ec/SSSO_USGP/modulos/academico/USGPBolsaEmpleo/paginas/index.php#/"
 },
@@ -663179,7 +663178,7 @@
 "ror": "02e698f45",
 "wd": "Q74435413",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "scholarship": "https://portal.inacap.cl/financiamiento-estudiantil"
 },
@@ -664148,7 +664147,7 @@
 "ror": "004jbx603",
 "wd": "Q24306461",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -665535,7 +665534,7 @@
 "ror": "05j8jw743",
 "wd": "Q129900",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "scholarship": "https://becas.uc.edu.mx/"
 },
@@ -665550,7 +665549,7 @@
 ],
 "rss": [],
 "sitemap": [
-"http://www.uc.edu.mx/sitemap.xml"
+"https://www.uc.edu.mx/sitemap.xml"
 ]
 },
 {
@@ -665924,7 +665923,7 @@
 "ror": "008syg534",
 "wd": "Q7894336",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://tool.unicaribe.edu.do/uniempleo/"
 },
@@ -668595,7 +668594,7 @@
 "ror": "041f1nz98",
 "wd": "Q30294228",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -675886,7 +675885,7 @@
 "ror": "01xmbf059",
 "wd": "Q7894464",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [
 "canterbury.ac.uk",
@@ -676267,7 +676266,7 @@
 "ror": "https://ror.org/056c4z730",
 "works": 2115,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "js": false,
 "method_used": "adapter",
@@ -676280,7 +676279,10 @@
 "rss": [],
 "sitemap": [
 "https://www.ucn.dk/sitemap.xml"
-]
+],
+"pages": {
+"jobs": "https://www.ucn.dk/efteruddannelse/studie-og-karrierevejledning/"
+}
 },
 {
 "id": "Re5f1c1e1",
@@ -676721,7 +676723,7 @@
 "ror": "02d439m40",
 "wd": "Q27982338",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -677485,7 +677487,7 @@
 "ror": "05qxq4371",
 "wd": "Q5939496",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://alkafeel.edu.iq/admission_un",
 "jobs": "https://alkafeel.edu.iq/career_prospects"
@@ -678044,7 +678046,7 @@
 "ror": "https://ror.org/04jsx0x49",
 "works": 1614,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [
 "fachhochschulen.ac.at",
 "nachhaltige-hochschulen.at"
@@ -678058,12 +678060,18 @@
 "https://www.technikum-wien.at/studieninformationen/bewerben/",
 "https://www.technikum-wien.at/studieninformationen/bewerbungsfristen/",
 "https://karriere.technikum-wien.at/",
+"https://www.technikum-wien.at/studieninformationen/aufnahmeverfahren/",
 "https://www.technikum-wien.at/studieninformationen/quereinstieg/"
 ],
 "rss": [],
 "sitemap": [
 "https://technikum-wien.at/sitemap.xml"
-]
+],
+"pages": {
+"jobs": "https://karriere.technikum-wien.at/",
+"graduate": "https://www.technikum-wien.at/studieninformationen/aufnahmeverfahren/",
+"admissions": "https://www.technikum-wien.at/studieninformationen/aufnahmeverfahren/"
+}
 },
 {
 "id": "R9371d1d9",
@@ -678366,7 +678374,7 @@
 "ror": "05cdyhf91",
 "wd": "Q2542715",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://www.ua.aw/application/",
 "jobs": "https://careers.portal.ua.aw/"
@@ -678734,7 +678742,7 @@
 "ror": "https://ror.org/00vs8d940",
 "works": 34059,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://bradford.ac.uk/undergraduate/your-career",
 "admissions": "https://bradford.ac.uk/undergraduate/apply",
@@ -678778,10 +678786,10 @@
 "ror": "https://ror.org/04kp2b655",
 "works": 18897,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://www.brighton.ac.uk/studying-here/applying-to-brighton/ask-a-question/index.aspx",
-"graduate": "https://www.brighton.ac.uk/studying-here/applying-to-brighton/postgraduate/index.aspx",
+"graduate": "https://www.brighton.ac.uk/studying-here/postgraduate/index.aspx",
 "jobs": "https://www.brighton.ac.uk/studying-here/choose-brighton/employability/index.aspx",
 "scholarship": "https://www.brighton.ac.uk/international/applying-here/fees-and-scholarships/index.aspx",
 "phd": "https://www.brighton.ac.uk/research/postgraduate-research-degrees/programme-areas/index.aspx"
@@ -680367,7 +680375,7 @@
 "ror": "https://ror.org/04qr3zq92",
 "works": 152362,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [],
 "status": "unverified",
 "reason": "listing page found but no current position could be extracted",
@@ -680378,7 +680386,13 @@
 "rss": [],
 "sitemap": [
 "https://www.uestc.edu.cn/sitemap.xml"
-]
+],
+"pages": {
+"admissions": "https://en.uestc.edu.cn/admission.htm",
+"jobs": "https://jiuye.uestc.edu.cn/career/"
+},
+"js": false,
+"method_used": ""
 },
 {
 "id": "R6e1f728c",
@@ -680522,7 +680536,7 @@
 "ror": "033t8gt11",
 "wd": "Q7895441",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -682002,7 +682016,7 @@
 "ror": "001nkz398",
 "wd": "Q1622169",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "scholarship": "https://www.unibit.bg/scholarships",
 "phd": "https://www.unibit.bg/about-unibit/overview/honorary-doctorate",
@@ -682910,7 +682924,7 @@
 "ror": "0491f5305",
 "wd": "Q3523254",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "admissions": "https://uom.lk/awards/vidya-jyothi-professor-dayantha-s-wijeyesekere",
 "graduate": "https://uom.lk/fgs",
@@ -683337,7 +683351,7 @@
 "ror": "01pxe3r04",
 "wd": "Q2496107",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://www.unizwa.edu.om/jobs/"
 },
@@ -683371,7 +683385,7 @@
 "ror": "https://ror.org/0130frc33",
 "works": 334018,
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "outlinks": [
 "northcarolina.edu"
 ],
@@ -683379,7 +683393,9 @@
 "reason": "listing page found but no current position could be extracted",
 "quality": 10,
 "listing": [
+"https://calendar.unc.edu/event/spring-2027-jobs-internships-career-fair",
 "https://hr.unc.edu/careers/",
+"https://www.unc.edu/school/graduate-school/",
 "https://pharmacy.unc.edu/education/phd/",
 "http://sph.unc.edu/gps/?rasp_st_level_tax%5B%5D=doctoral"
 ],
@@ -683389,7 +683405,14 @@
 ],
 "sitemap": [
 "https://www.unc.edu/sitemap_index.xml"
-]
+],
+"pages": {
+"admissions": "https://www.unc.edu/admissions-aid/",
+"graduate": "https://www.unc.edu/school/graduate-school/",
+"jobs": "https://calendar.unc.edu/event/spring-2027-jobs-internships-career-fair"
+},
+"js": false,
+"method_used": "adapter"
 },
 {
 "id": "R9344de3f",
@@ -683915,7 +683938,7 @@
 "ror": "05jxf0p38",
 "wd": "Q780975",
 "discovered": "2026-11-20",
-"vetted": "2026-11-20",
+"vetted": "2026-12-21",
 "pages": {
 "jobs": "https://www.upng.ac.pg/about-upng/career-opportunities",
 "graduate": "https://www.upng.ac.pg/admissions/undergraduate-admissions",
@@ -684459,40 +684482,6 @@
 "rss": [],
 "sitemap": [
 "https://www.reading.edu.my/sitemap.xml"
-]
-},
-{
-"id": "R5c34b9b9",
-"name": "University of Rochester",
-"type": "university",
-"country": "United States",
-"cc": "US",
-"city": "Rochester",
-"url": "https://www.rochester.edu",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "openalex",
-"oa": "https://openalex.org/I5388228",
-"ror": "https://ror.org/022kthw22",
-"works": 162385,
-"discovered": "2026-11-20",
-"vetted": "2026-11-20",
-"outlinks": [
-"univofrochester-ss1.prd.mykronos.com"
-],
-"status": "unverified",
-"reason": "listing page found but no current position could be extracted",
-"quality": 10,
-"listing": [
-"https://www.rochester.edu/working",
-"https://www.rochester.edu/newscenter/coursework-reporting-writing-the-news-journalism-class-733502/",
-"https://www.rochester.edu/human-resources/careers/",
-"https://www.rochester.edu/working/"
-],
-"rss": [],
-"sitemap": [
-"https://www.rochester.edu/sitemap.xml"
 ]
 },
 {
@@ -709664,6 +709653,29 @@
 "outlinks": [],
 "js": false,
 "method_used": "html",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
+"id": "R55c9958e",
+"name": "Academy of Sciences of the Republic of Sakha",
+"type": "university",
+"country": "Russia",
+"cc": "RU",
+"city": "",
+"url": "https://www.asyakutia.ru/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/015yt8m86",
+"discovered": "2026-12-21",
+"vetted": "2026-12-21",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
@@ -898315,6 +898327,43 @@
 "quality": 0
 },
 {
+"id": "Rdbd9fbae",
+"name": "Malawi University of Science and Technology",
+"type": "university",
+"country": "MW",
+"cc": "MW",
+"city": "Blantyre",
+"url": "https://www.must.ac.mw",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I020550",
+"ror": "027vmhf17",
+"wd": "Q25104234",
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"pages": {
+"graduate": "https://www.must.ac.mw/programs?level=postgraduate",
+"admissions": "https://www.must.ac.mw/students/apply-now",
+"jobs": "https://www.must.ac.mw/posts/vacancies"
+},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='www.must.ac.mw', port=443): Max retries exceeded with ",
+"quality": 0,
+"listing": [
+"https://www.must.ac.mw/posts/vacancies",
+"https://www.must.ac.mw/programs?level=postgraduate"
+],
+"rss": [],
+"sitemap": [
+"https://www.must.ac.mw/sitemap.xml"
+]
+},
+{
 "id": "R41f62785",
 "name": "Malayer University",
 "type": "university",
@@ -902403,6 +902452,39 @@
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
+},
+{
+"id": "R395bb6c6",
+"name": "Melanesia Nazarene Bible College",
+"type": "university",
+"country": "PG",
+"cc": "PG",
+"city": "",
+"url": "http://www.mnbc.asia",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I023302",
+"ror": null,
+"wd": "Q6811221",
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='bokepq.art', port=443): Max retries exceeded with url:",
+"quality": 0,
+"listing": [],
+"rss": [
+"https://new.asetqq.vip/feed/",
+"https://new.asetqq.vip/comments/feed/"
+],
+"sitemap": [
+"https://new.asetqq.vip/sitemap_index.xml"
+]
 },
 {
 "id": "R8c628d67",
@@ -933656,6 +933738,29 @@
 "quality": 0
 },
 {
+"id": "Rd3580d8c",
+"name": "Northwest Open Technical University",
+"type": "university",
+"country": "Russia",
+"cc": "RU",
+"city": "",
+"url": "https://nwotu.com/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/0438jm029",
+"discovered": "2026-12-21",
+"vetted": "2026-12-21",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0
+},
+{
 "id": "R2bc9442e",
 "name": "Northwest University of Politics and Law",
 "type": "university",
@@ -938666,6 +938771,38 @@
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.ojc.edu', port=80): Max retries exceeded with url: ",
 "quality": 0
+},
+{
+"id": "R489df183",
+"name": "Otgontenger University",
+"type": "university",
+"country": "MN",
+"cc": "MN",
+"city": "Ulaanbaatar",
+"url": "https://otgontenger.edu.mn",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I020448",
+"ror": "011ydgp35",
+"wd": "Q10942544",
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"pages": {},
+"outlinks": [],
+"js": true,
+"method_used": "adapter",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"listing": [
+"https://www.otgontenger.edu.mn/student/scholarship"
+],
+"rss": [],
+"sitemap": [
+"https://www.otgontenger.edu.mn/sitemap.xml"
+]
 },
 {
 "id": "R6cf72eea",
@@ -971489,6 +971626,41 @@
 "quality": 0
 },
 {
+"id": "Rf2b495e4",
+"name": "Savannakhet University",
+"type": "university",
+"country": "LA",
+"cc": "LA",
+"city": "Savannakhet",
+"url": "https://sku.edu.la",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I019544",
+"ror": "05k1qjw25",
+"wd": null,
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"pages": {
+"admissions": "https://sku.edu.la/development",
+"scholarship": "https://sku.edu.la/development"
+},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='sku.edu.la', port=443): Max retries exceeded with url:",
+"quality": 0,
+"listing": [
+"https://sku.edu.la/development"
+],
+"rss": [],
+"sitemap": [
+"https://sku.edu.la/sitemap.xml"
+]
+},
+{
 "id": "R18ce866c",
 "name": "Saveh University of Medical Sciences",
 "type": "university",
@@ -988073,6 +988245,46 @@
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
+},
+{
+"id": "Ra6e82795",
+"name": "Shevchenko Transnistria State University",
+"type": "university",
+"country": "MD",
+"cc": "MD",
+"city": "Tiraspol",
+"url": "http://spsu.ru/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I020128",
+"ror": "00zyp8708",
+"wd": "Q1282309",
+"discovered": "2026-11-20",
+"vetted": "2026-12-21",
+"pages": {
+"graduate": "https://spsu.ru/smi/9280-kubok-dekana-i-gost-master-sporta-mezhdunarodnogo-klassa-turnir-po-volejbolu-v-pgu",
+"scholarship": "https://spsu.ru/international/granty-stipendii"
+},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unreachable",
+"reason": "HTTPConnectionPool(host='spsu.ru', port=80): Max retries exceeded with url: / (C",
+"quality": 0,
+"listing": [
+"https://spsu.ru/international/granty-stipendii",
+"https://spsu.ru/advert/2550-stipendialnye-programmy-daad",
+"https://spsu.ru/advert/3361-vnimanie-studentam-soiskatelyam-prezidentskikh-i-rektorskikh-gosudarstvennykh-stipendij",
+"https://spsu.ru/advert/4283-vnimaniyu-studentov-poluchayushchikh-stipendiyu",
+"https://spsu.ru/news/3288-stipendii-mera-moskvy-luchshim-studentam",
+"https://spsu.ru/news/3472-sostoyalos-pervoe-zasedanie-stipendialnoj-komissii-pgu"
+],
+"rss": [],
+"sitemap": [
+"https://spsu.ru/sitemap.xml"
+]
 },
 {
 "id": "Rf315cf38",

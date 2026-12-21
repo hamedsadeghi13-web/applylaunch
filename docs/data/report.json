@@ -238,9 +238,9 @@
   "failed_sources": 495,
   "new_positions_first_seen_today": 0,
   "discovery_by_method": {
-   "ror": 3575,
+   "ror": 3577,
    "institutions-db": 26663,
-   "openalex": 3727,
+   "openalex": 3728,
    "wikidata": 282,
    "hub-seed": 11
   },
@@ -453,7 +453,7 @@
    "IN": 2322,
    "ID": 2234,
    "JP": 1378,
-   "RU": 888,
+   "RU": 890,
    "PH": 746,
    "GB": 715,
    "DE": 668,
@@ -491,7 +491,7 @@
    "EG": 178,
    "PE": 167,
    "GH": 159,
-   "NO": 158,
+   "NO": 159,
    "CL": 157,
    "SG": 157,
    "CZ": 156,
@@ -616,9 +616,9 @@
    "BB": 5,
    "LC": 5,
    "GY": 5,
+   "GQ": 5,
    "SL": 5,
    "TD": 5,
-   "GQ": 5,
    "KP": 5,
    "TT": 4,
    "FJ": 4,
@@ -680,19 +680,19 @@
  },
  "sources": {
   "curated": 886,
-  "discovered": 34258,
+  "discovered": 34261,
   "discovered_by_status": {
-   "verified": 9512,
-   "unverified": 8296,
-   "unreachable": 8863,
-   "no_listing": 6712,
+   "verified": 9521,
+   "unverified": 8283,
+   "unreachable": 8867,
+   "no_listing": 6715,
    "js_required": 543,
    "blocked_robots": 332
   },
   "curated_reachable": 601,
   "curated_with_real_positions": 438,
-  "discovered_verified": 9512,
-  "really_extractable_total": 9950
+  "discovered_verified": 9521,
+  "really_extractable_total": 9959
  },
  "positions": {
   "total": 75410,
@@ -739,13 +739,13 @@
    "wikidata": 9310
   },
   "checked_for_opportunities": 29372,
-  "with_verified_source": 8769,
+  "with_verified_source": 8777,
   "pages_identified": {
-   "jobs": 8309,
-   "admissions": 9566,
-   "scholarship": 7200,
-   "phd": 3129,
-   "graduate": 5668
+   "jobs": 8325,
+   "admissions": 9574,
+   "scholarship": 7205,
+   "phd": 3130,
+   "graduate": 5675
   },
   "directory_tasks_done": {
    "ror": 224,
