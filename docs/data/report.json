@@ -226,7 +226,7 @@
    "R5fae595b"
   ],
   "needs_adapter_count": 567,
-  "registry_js_required": 544,
+  "registry_js_required": 545,
   "browser": {
    "rendered": 0,
    "failed": 0,
@@ -238,9 +238,9 @@
   "failed_sources": 495,
   "new_positions_first_seen_today": 0,
   "discovery_by_method": {
-   "ror": 3587,
+   "ror": 3604,
    "institutions-db": 26663,
-   "openalex": 3728,
+   "openalex": 3729,
    "wikidata": 282,
    "hub-seed": 11
   },
@@ -452,7 +452,7 @@
    "CN": 2854,
    "IN": 2327,
    "ID": 2235,
-   "JP": 1378,
+   "JP": 1392,
    "RU": 890,
    "PH": 746,
    "GB": 715,
@@ -478,10 +478,10 @@
    "PT": 275,
    "TH": 268,
    "VN": 261,
-   "TR": 255,
+   "TR": 256,
    "AT": 235,
+   "AR": 232,
    "TW": 232,
-   "AR": 229,
    "SE": 227,
    "BE": 224,
    "FI": 221,
@@ -680,19 +680,19 @@
  },
  "sources": {
   "curated": 886,
-  "discovered": 34271,
+  "discovered": 34289,
   "discovered_by_status": {
-   "verified": 9528,
-   "unverified": 8252,
-   "unreachable": 8883,
-   "no_listing": 6732,
-   "js_required": 544,
+   "verified": 9541,
+   "unverified": 8243,
+   "unreachable": 8890,
+   "no_listing": 6738,
+   "js_required": 545,
    "blocked_robots": 332
   },
   "curated_reachable": 601,
   "curated_with_real_positions": 436,
-  "discovered_verified": 9528,
-  "really_extractable_total": 9964
+  "discovered_verified": 9541,
+  "really_extractable_total": 9977
  },
  "positions": {
   "total": 73939,
@@ -739,12 +739,12 @@
    "wikidata": 9310
   },
   "checked_for_opportunities": 29372,
-  "with_verified_source": 8782,
+  "with_verified_source": 8792,
   "pages_identified": {
-   "jobs": 8328,
-   "admissions": 9576,
-   "scholarship": 7207,
-   "phd": 3130,
+   "jobs": 8329,
+   "admissions": 9577,
+   "scholarship": 7210,
+   "phd": 3131,
    "graduate": 5676
   },
   "directory_tasks_done": {
