@@ -234,7 +234,7 @@
    "available": false
   },
   "duplicates_dropped_last_run": 7300,
-  "stale_or_expired_dropped_last_run": 518,
+  "stale_or_expired_dropped_last_run": 0,
   "failed_sources": 495,
   "new_positions_first_seen_today": 0,
   "discovery_by_method": {
