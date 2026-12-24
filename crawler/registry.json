@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23",
+"updated": "2026-12-24",
 "sources": [
 {
 "id": "R6a44e030",
@@ -4766,7 +4766,7 @@
 "ror": "https://ror.org/020dggs04",
 "works": 17250,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-24",
 "pages": {
 "jobs": "https://www.hunimed.eu/work-with-us/",
 "graduate": "https://www.hunimed.eu/course/masters-degree-in-biotechnologies-for-human-health/",
@@ -4937,7 +4937,7 @@
 "ror": "05jhvw838",
 "wd": "Q6006497",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-24",
 "pages": {
 "admissions": "https://apply.imperial.edu.pk",
 "graduate": "https://imperial.edu.pk/master-of-business-administration-mba/",
@@ -92874,6 +92874,41 @@
 ]
 },
 {
+"id": "R4d52a18b",
+"name": "Universidad Católica Santo Toribio de Mogrovejo",
+"type": "university",
+"country": "Peru",
+"cc": "PE",
+"city": "Chiclayo",
+"url": "http://www.usat.edu.pe/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I023108",
+"ror": "01h558915",
+"wd": "Q5792136",
+"discovered": "2026-11-21",
+"vetted": "2026-12-24",
+"status": "verified",
+"reason": "4 real position(s) extracted at vetting",
+"quality": 70,
+"pages": {
+"scholarship": "https://www.usat.edu.pe/noticias/orgullo-usat-egresada-de-derecho-gana-beca-integral-del-osiptel/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"listing": [],
+"rss": [],
+"sitemap": [],
+"wp": "https://www.usat.edu.pe:443",
+"sample": [
+"Representante de la USAT destaca en el Parlamento Mujer 2026 de Lambayeque",
+"Contabilidad en la era digital: estudiantes USAT conocen los nuevos retos de su "
+]
+},
+{
 "id": "R1f60045c",
 "name": "Universidad Católica de Costa Rica",
 "type": "university",
@@ -94111,6 +94146,47 @@
 ]
 },
 {
+"id": "Rc71251ce",
+"name": "Universidad Técnica \"Luis Vargas Torres\"",
+"type": "university",
+"country": "Ecuador",
+"cc": "EC",
+"city": "Esmeraldas",
+"url": "http://utelvt.edu.ec",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I008394",
+"ror": "010w4rs44",
+"wd": "Q6156721",
+"discovered": "2026-11-21",
+"vetted": "2026-12-24",
+"status": "verified",
+"reason": "3 real position(s) extracted at vetting",
+"quality": 70,
+"pages": {
+"jobs": "http://vinculacionconlasociedad.utelvt.edu.ec/b_e/"
+},
+"outlinks": [],
+"js": true,
+"method_used": "html+rss",
+"listing": [
+"http://vinculacionconlasociedad.utelvt.edu.ec/b_e/"
+],
+"rss": [
+"https://www.utelvt.edu.ec/site/feed/",
+"https://www.utelvt.edu.ec/site/comments/feed/"
+],
+"sitemap": [
+"https://www.utelvt.edu.ec/sitemap.xml"
+],
+"sample": [
+"Rector de la UTLVTE participa en acto que recordó la memoria del líder Jaime Hur",
+"Apoyo del rector motiva a selección universitaria de fútbol que se prepara para "
+]
+},
+{
 "id": "R75627828",
 "name": "Universidad de Concepción del Uruguay",
 "type": "university",
@@ -94191,6 +94267,47 @@
 "sample": [
 "Imposición de Bata Blanca a estudiantes de Doctorado en Medicina. - UNIVO",
 "UNIVO presenta las oportunidades de formación doctoral para profesionales - UNIV"
+]
+},
+{
+"id": "Rfe72ab15",
+"name": "Universidad de Oriente",
+"type": "university",
+"country": "Cuba",
+"cc": "CU",
+"city": "Santiago de Cuba",
+"url": "https://www.uo.edu.cu/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I007191",
+"ror": "03kqap970",
+"wd": "Q839919",
+"discovered": "2026-11-21",
+"vetted": "2026-12-24",
+"status": "verified",
+"reason": "3 real position(s) extracted at vetting",
+"quality": 70,
+"pages": {
+"scholarship": "https://www.uo.edu.cu/becas/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html+rss",
+"listing": [
+"https://www.uo.edu.cu/becas/"
+],
+"rss": [
+"https://www.uo.edu.cu/feed/",
+"https://www.uo.edu.cu/comments/feed/"
+],
+"sitemap": [
+"https://www.uo.edu.cu/wp-sitemap.xml"
+],
+"sample": [
+"Convocatoria de Ingreso al Doctorado en Ciencias Linguísticas y Literarias en la",
+"Nuestra Casa de Altos Estudios desarrolló el Acto de Graduación de los Doctores "
 ]
 },
 {
@@ -170031,6 +170148,51 @@
 ]
 },
 {
+"id": "Rcb5ad0f5",
+"name": "Universidad Yachay Tech",
+"type": "university",
+"country": "Ecuador",
+"cc": "EC",
+"city": "Urcuquí",
+"url": "https://www.yachaytech.edu.ec/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I008377",
+"ror": "04jjswc10",
+"wd": "Q16320182",
+"discovered": "2026-11-21",
+"vetted": "2026-12-24",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 60,
+"pages": {
+"scholarship": "https://yachaytech.edu.ec/becas/",
+"jobs": "https://yachaytech.edu.ec/bolsa-de-empleo-yachay-tech/"
+},
+"outlinks": [
+"eera2026.cedia.edu.ec"
+],
+"js": true,
+"method_used": "adapter+html",
+"listing": [
+"https://yachaytech.edu.ec/becas/",
+"https://yachaytech.edu.ec/bolsa-de-empleo-yachay-tech/"
+],
+"rss": [
+"https://yachaytech.edu.ec/feed/",
+"https://yachaytech.edu.ec/comments/feed/"
+],
+"sitemap": [
+"https://yachaytech.edu.ec/wp-sitemap.xml"
+],
+"sample": [
+"DOCTORADO EN MATEMÁTICAS",
+"DOCTORADO EN CIENCIA DE LOS MATERIALES"
+]
+},
+{
 "id": "R6428f8f9",
 "name": "Universidad de Boyacá",
 "type": "university",
@@ -180349,6 +180511,53 @@
 "sample": [
 "Master Kultura i komunikacije – VISOKA ŠKOLA ZA KOMUNIKACIJE",
 "Konkurs za upis u 2026/27 – VISOKA ŠKOLA ZA KOMUNIKACIJE"
+]
+},
+{
+"id": "Reee00d05",
+"name": "Vitebsk State Medical University",
+"type": "university",
+"country": "Belarus",
+"cc": "BY",
+"city": "Vitebsk",
+"url": "https://www.vsmu.by/en/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I002411",
+"ror": "02d8ecr17",
+"wd": "Q3919286",
+"discovered": "2026-11-21",
+"vetted": "2026-12-24",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 60,
+"pages": {
+"admissions": "https://www.vsmu.by/en/fpig-en.html",
+"graduate": "https://www.vsmu.by/en/fpig-en/fpig-en-postgraduate-training.html",
+"jobs": "https://www.vsmu.by/en/vsmu-engl/news/16340-more-than-30-healthcare-institutions-present-job-vacancies-to-vsmu-students.html"
+},
+"outlinks": [
+"institutemvd.by"
+],
+"js": false,
+"method_used": "adapter+html+rss",
+"listing": [
+"https://www.vsmu.by/en/vsmu-engl/news/16340-more-than-30-healthcare-institutions-present-job-vacancies-to-vsmu-students.html",
+"https://www.vsmu.by/en/vsmu-engl/news/16338-career-guidance-meetings-with-secondary-school-students-3.html",
+"https://www.vsmu.by/en/fpig-en/fpig-en-postgraduate-training.html"
+],
+"rss": [
+"https://www.vsmu.by/en/?do=390&format=feed&type=rss",
+"https://www.vsmu.by/en/?do=390&format=feed&type=atom"
+],
+"sitemap": [
+"https://www.vsmu.by/sitemap.xml"
+],
+"sample": [
+"Friendship without borders: future doctors from Astana completed an internship a",
+"Master's Degree Program - Vitebsk State Order of Peoples' Friendship Medical Uni"
 ]
 },
 {
@@ -287001,6 +287210,49 @@
 ]
 },
 {
+"id": "R50ad5e47",
+"name": "Universidad Autónoma Juan Misael Saracho",
+"type": "university",
+"country": "Bolivia",
+"cc": "BO",
+"city": "Tarija",
+"url": "https://www.uajms.edu.bo",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I001777",
+"ror": "02r7t0d73",
+"wd": "Q34174766",
+"discovered": "2026-11-21",
+"vetted": "2026-12-24",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 50,
+"pages": {
+"scholarship": "https://www.uajms.edu.bo/blog/convocatoria-beca-comedor-2027/"
+},
+"outlinks": [],
+"js": true,
+"method_used": "adapter+html+rss",
+"listing": [
+"https://sicam.uajms.edu.bo/convocatorias/convocatoriasPublic.zul",
+"https://www.uajms.edu.bo/blog/convocatoria-beca-comedor-2027/",
+"https://tariquia.uajms.edu.bo/convocatorias/"
+],
+"rss": [
+"https://www.uajms.edu.bo/feed/",
+"https://www.uajms.edu.bo/comments/feed/"
+],
+"sitemap": [
+"https://www.uajms.edu.bo/sitemap.xml",
+"https://www.uajms.edu.bo/news-sitemap.xml"
+],
+"sample": [
+"CONVOCATORIA BECA COMEDOR 2027 - UAJMS » Universidad Autónoma Juan Misael Sarach"
+]
+},
+{
 "id": "R83d1ac99",
 "name": "Universidad Autónoma de La Laguna",
 "type": "university",
@@ -308094,6 +308346,51 @@
 "sample": [
 "Post-graduate Fellowships",
 "Pre-Health Careers"
+]
+},
+{
+"id": "R18a34118",
+"name": "Woldia University",
+"type": "university",
+"country": "Ethiopia",
+"cc": "ET",
+"city": "Weldiya",
+"url": "https://www.wldu.edu.et/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I009045",
+"ror": "05a7f9k79",
+"wd": "Q75022460",
+"discovered": "2026-11-21",
+"vetted": "2026-12-24",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 50,
+"pages": {
+"graduate": "https://wldu.edu.et/postgraduate/",
+"phd": "https://wldu.edu.et/phd/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"listing": [
+"https://wldu.edu.et/phd/",
+"https://wldu.edu.et/presidents-message/",
+"https://wldu.edu.et/academic-research-and-technology-transfer-vice-president/",
+"https://wldu.edu.et/administrative-and-business-development-vice-president/",
+"https://wldu.edu.et/postgraduate/"
+],
+"rss": [
+"https://wldu.edu.et/feed/",
+"https://wldu.edu.et/comments/feed/"
+],
+"sitemap": [
+"https://wldu.edu.et/wp-sitemap.xml"
+],
+"sample": [
+"Phd – Woldia University"
 ]
 },
 {
@@ -394567,6 +394864,50 @@
 ],
 "sample": [
 "Faculté de FASE: Défense de thèse de Doctorat | UPC"
+]
+},
+{
+"id": "Rc4f8ebfe",
+"name": "Université Sultan Moulay Slimane",
+"type": "university",
+"country": "Morocco",
+"cc": "MA",
+"city": "Beni Mellal",
+"url": "https://www.usms.ac.ma",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I020057",
+"ror": "02m8tb249",
+"wd": "Q3551494",
+"discovered": "2026-11-21",
+"vetted": "2026-12-24",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 40,
+"pages": {
+"phd": "https://www.usms.ac.ma/en/node/139",
+"graduate": "https://www.usms.ac.ma/en/node/207",
+"scholarship": "https://www.usms.ac.ma/en/node/166",
+"admissions": "https://www.usms.ac.ma/node/1240"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"listing": [
+"https://www.usms.ac.ma/en/node/139",
+"https://www.usms.ac.ma/en/node/215",
+"https://www.usms.ac.ma/node/1242",
+"https://www.usms.ac.ma/en/node/166",
+"https://www.usms.ac.ma/en/node/207"
+],
+"rss": [],
+"sitemap": [
+"https://www.usms.ac.ma/sitemap.xml"
+],
+"sample": [
+"Masters professionnels d’Université"
 ]
 },
 {
@@ -659995,6 +660336,49 @@
 ]
 },
 {
+"id": "Rb3991d52",
+"name": "Universidad Nacional de Huancavelica",
+"type": "university",
+"country": "Peru",
+"cc": "PE",
+"city": "Huancavelica",
+"url": "http://www.unh.edu.pe",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I023113",
+"ror": "03hefp680",
+"wd": "Q5845222",
+"discovered": "2026-11-21",
+"vetted": "2026-12-24",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"pages": {},
+"outlinks": [
+"admisionunh.edu.pe",
+"cepreunh.edu.pe"
+],
+"js": false,
+"method_used": "adapter+html",
+"listing": [
+"https://www.unh.edu.pe/concurso-publico-de-meritos-d-l-276/",
+"https://www.unh.edu.pe/convocatorias-cas/",
+"https://www.unh.edu.pe/concurso-interno-de-ascenso-276/",
+"https://www.unh.edu.pe/convocatoria-practicas-profesionales/",
+"https://www.unh.edu.pe/convocatorias/innovacion-y-patentabilidad/",
+"https://www.unh.edu.pe/convocatorias/dgei/"
+],
+"rss": [
+"https://www.unh.edu.pe/feed/",
+"https://www.unh.edu.pe/comments/feed/"
+],
+"sitemap": [
+"https://www.unh.edu.pe/sitemap.xml"
+]
+},
+{
 "id": "Rf63388ca",
 "name": "Universidad Nacional de Juliaca",
 "type": "university",
@@ -675208,6 +675592,54 @@
 ]
 },
 {
+"id": "R43ebdb8a",
+"name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+"type": "university",
+"country": "Malaysia",
+"cc": "MY",
+"city": "Pekan",
+"url": "https://www.umpsa.edu.my",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I021354",
+"ror": "01704wp68",
+"wd": "Q2496084",
+"discovered": "2026-11-21",
+"vetted": "2026-12-24",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"pages": {
+"admissions": "http://admission.umpsa.edu.my",
+"scholarship": "https://research.umpsa.edu.my/index.php/research",
+"graduate": "https://ips.umpsa.edu.my/index.php/en/admission-ips",
+"phd": "https://ips.umpsa.edu.my/index.php/en/admission-ips"
+},
+"outlinks": [
+"apps.ump.edu.my",
+"aqua.ump.edu.my",
+"community.ump.edu.my",
+"directory.ump.edu.my",
+"ecomm.ump.edu.my",
+"ilmu.umpadvanced.edu.my",
+"umpadvanced.edu.my",
+"umpsaadvanced.edu.my"
+],
+"js": false,
+"method_used": "html",
+"listing": [
+"https://ips.umpsa.edu.my/index.php/en/admission-ips",
+"https://research.umpsa.edu.my/index.php/research",
+"https://careercentre.umpsa.edu.my/"
+],
+"rss": [],
+"sitemap": [
+"https://www.umpsa.edu.my/sitemap.xml"
+]
+},
+{
 "id": "Rbdb5ff9a",
 "name": "Universiti Malaysia Perlis",
 "type": "university",
@@ -678727,6 +679159,39 @@
 "rss": [],
 "sitemap": [
 "http://ucc-caloocan.edu.ph/sitemap.xml"
+]
+},
+{
+"id": "R05ffed80",
+"name": "University of Camagüey",
+"type": "university",
+"country": "Cuba",
+"cc": "CU",
+"city": "Camagüey",
+"url": "https://www.reduc.edu.cu/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I007190",
+"ror": "040qyzk67",
+"wd": "Q7895206",
+"discovered": "2026-11-21",
+"vetted": "2026-12-24",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"listing": [],
+"rss": [
+"https://www.reduc.edu.cu/feed/",
+"https://www.reduc.edu.cu/comments/feed/"
+],
+"sitemap": [
+"https://www.reduc.edu.cu/wp-sitemap.xml"
 ]
 },
 {
@@ -693839,6 +694304,48 @@
 ]
 },
 {
+"id": "Re22ac0d1",
+"name": "Vitebsk State Academy of Veterinary Medicine",
+"type": "university",
+"country": "Belarus",
+"cc": "BY",
+"city": "Vitebsk",
+"url": "https://www.vsavm.by",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I002426",
+"ror": "027t90e82",
+"wd": "Q4112332",
+"discovered": "2026-11-21",
+"vetted": "2026-12-24",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"pages": {
+"scholarship": "https://www.vsavm.by/abiturientu/razmery-stipendii/",
+"graduate": "https://www.vsavm.by/2026/12/11/master-klass-kukla-obereg-na-schaste/"
+},
+"outlinks": [
+"institutemvd.by"
+],
+"js": false,
+"method_used": "html+rss",
+"listing": [
+"https://www.vsavm.by/abiturientu/razmery-stipendii/",
+"https://www.vsavm.by/2026/12/24/studenty-akademii-stipendiaty-prezidenta-respubliki-belarus/",
+"https://www.vsavm.by/2026/12/11/master-klass-kukla-obereg-na-schaste/"
+],
+"rss": [
+"https://www.vsavm.by/feed/",
+"https://www.vsavm.by/feed/"
+],
+"sitemap": [
+"https://www.vsavm.by/sitemap.xml"
+]
+},
+{
 "id": "Rc2eb2e99",
 "name": "Vitebsk State University named after P.M. Masherov",
 "type": "university",
@@ -700523,6 +701030,39 @@
 ],
 "sitemap": [
 "https://ismyanmar.com/sitemap.xml"
+]
+},
+{
+"id": "R4167d3df",
+"name": "Yangon University Of Distance Education",
+"type": "university",
+"country": "MM",
+"cc": "MM",
+"city": "Yangon",
+"url": "http://www.yude.edu.mm/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I020308",
+"ror": "034k66c68",
+"wd": "Q7895342",
+"discovered": "2026-11-21",
+"vetted": "2026-12-24",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"listing": [],
+"rss": [
+"https://www.yude.edu.mm/feed/",
+"https://www.yude.edu.mm/comments/feed/"
+],
+"sitemap": [
+"https://www.yude.edu.mm/wp-sitemap.xml"
 ]
 },
 {
@@ -931924,6 +932464,27 @@
 "quality": 0
 },
 {
+"id": "Ra2612306",
+"name": "Nokia",
+"type": "funder",
+"country": "Finland",
+"cc": "FI",
+"city": "",
+"url": "http://www.nokia.com/fi_fi",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "openalex",
+"oa": "https://openalex.org/F4320307798",
+"ror": null,
+"works": 1010,
+"discovered": "2026-12-24",
+"vetted": "2026-12-24",
+"status": "unreachable",
+"reason": "HTTP 403",
+"quality": 0
+},
+{
 "id": "Rcbeb47f2",
 "name": "Nongo Conakry University",
 "type": "university",
@@ -1019236,7 +1019797,7 @@
 "ror": "036k6sw03",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.toneliseakademiet.no', port=80): Max retries exceed",
 "quality": 0
@@ -1023671,7 +1024232,7 @@
 "ror": "04q5v8a44",
 "wd": "Q30294777",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.ulaanbaatar.edu.mn', port=80): Max retries exceeded",
 "quality": 0
@@ -1025326,7 +1025887,7 @@
 "ror": "05a9wb080",
 "wd": "Q30293804",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.unadenic.edu.ni', port=443): Max retries exceeded ",
 "quality": 0
@@ -1025552,27 +1026113,6 @@
 "vetted": "2026-11-28",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='web.uaim.edu.mx', port=443): Max retries exceeded with",
-"quality": 0
-},
-{
-"id": "R50ad5e47",
-"name": "Universidad Autónoma Juan Misael Saracho",
-"type": "university",
-"country": "Bolivia",
-"cc": "BO",
-"city": "Tarija",
-"url": "https://www.uajms.edu.bo",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I001777",
-"ror": "02r7t0d73",
-"wd": "Q34174766",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.uajms.edu.bo', port=443): Max retries exceeded wit",
 "quality": 0
 },
 {
@@ -1026215,27 +1026755,6 @@
 "quality": 0
 },
 {
-"id": "R4d52a18b",
-"name": "Universidad Católica Santo Toribio de Mogrovejo",
-"type": "university",
-"country": "Peru",
-"cc": "PE",
-"city": "Chiclayo",
-"url": "http://www.usat.edu.pe/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I023108",
-"ror": "01h558915",
-"wd": "Q5792136",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTP 500",
-"quality": 0
-},
-{
 "id": "Rd5bb6608",
 "name": "Universidad Católica Silva Henríquez",
 "type": "university",
@@ -1026785,7 +1027304,7 @@
 "ror": "03q8g2x76",
 "wd": "Q30293798",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='ucan.edu.ni', port=80): Max retries exceeded with url: ",
 "quality": 0
@@ -1026827,7 +1027346,7 @@
 "ror": "02c4wkv71",
 "wd": "Q7894258",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.educacion.ac.cr', port=80): Max retries exceeded wi",
 "quality": 0
@@ -1027849,10 +1028368,14 @@
 "ror": "03g6mxw58",
 "wd": "Q30293985",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTP 403",
-"quality": 0
+"vetted": "2026-12-24",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html"
 },
 {
 "id": "R9836da70",
@@ -1028171,7 +1028694,7 @@
 "ror": "https://ror.org/029gnnp81",
 "works": 14674,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1028360,7 +1028883,7 @@
 "ror": "028w3g135",
 "wd": "Q30294035",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1028598,7 +1029121,7 @@
 "ror": "01m8gvd94",
 "wd": "Q19627405",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1029263,7 +1029786,7 @@
 "ror": "05g0pkp12",
 "wd": "Q108737566",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 503",
 "quality": 0
@@ -1029539,7 +1030062,7 @@
 "ror": "03ad1cn37",
 "wd": "Q7894297",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1029674,27 +1030197,6 @@
 "method_used": "html",
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
-"quality": 0
-},
-{
-"id": "Rb3991d52",
-"name": "Universidad Nacional de Huancavelica",
-"type": "university",
-"country": "Peru",
-"cc": "PE",
-"city": "Huancavelica",
-"url": "http://www.unh.edu.pe",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I023113",
-"ror": "03hefp680",
-"wd": "Q5845222",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPConnectionPool(host='www.unh.edu.pe', port=80): Max retries exceeded with ur",
 "quality": 0
 },
 {
@@ -1030361,7 +1030863,7 @@
 "ror": "022sn3k05",
 "wd": "Q5396521",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='portal.upci.edu.pe', port=80): Max retries exceeded wit",
 "quality": 0
@@ -1031405,7 +1031907,7 @@
 "ror": "056az9397",
 "wd": "Q30293797",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.ustom.org', port=80): Max retries exceeded with url",
 "quality": 0
@@ -1031965,9 +1032467,9 @@
 "ror": "030ve2c48",
 "wd": "Q3034637",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
-"reason": "HTTPConnectionPool(host='www.utp.ac.pa', port=80): Max retries exceeded with url",
+"reason": "HTTP 522",
 "quality": 0
 },
 {
@@ -1032327,27 +1032829,6 @@
 "quality": 0
 },
 {
-"id": "Rc71251ce",
-"name": "Universidad Técnica \"Luis Vargas Torres\"",
-"type": "university",
-"country": "Ecuador",
-"cc": "EC",
-"city": "Esmeraldas",
-"url": "http://utelvt.edu.ec",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I008394",
-"ror": "010w4rs44",
-"wd": "Q6156721",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-"quality": 0
-},
-{
 "id": "R6454a6bb",
 "name": "Universidad Técnica Estatal de Quevedo",
 "type": "university",
@@ -1032397,7 +1032878,7 @@
 "ror": "02zbepj77",
 "wd": "Q30266537",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.usm.edu.ec', port=80): Max retries exceeded with ur",
 "quality": 0
@@ -1032764,27 +1033245,6 @@
 "quality": 0
 },
 {
-"id": "Rcb5ad0f5",
-"name": "Universidad Yachay Tech",
-"type": "university",
-"country": "Ecuador",
-"cc": "EC",
-"city": "Urcuquí",
-"url": "https://www.yachaytech.edu.ec/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I008377",
-"ror": "04jjswc10",
-"wd": "Q16320182",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.yachaytech.edu.ec', port=443): Max retries exceede",
-"quality": 0
-},
-{
 "id": "Rae010327",
 "name": "Universidad de América",
 "type": "university",
@@ -1033022,7 +1033482,7 @@
 "ror": "033fgr632",
 "wd": "Q7894323",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1033064,7 +1033524,7 @@
 "ror": "044avja84",
 "wd": "Q30293826",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.ucpejv.edu.cu', port=80): Max retries exceeded with",
 "quality": 0
@@ -1033221,7 +1033681,7 @@
 "ror": "https://ror.org/00ne6sr39",
 "works": 10881,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1033288,7 +1033748,7 @@
 "ror": "https://ror.org/0174shg90",
 "works": 36974,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1033372,7 +1033832,7 @@
 "ror": "https://ror.org/03a1kt624",
 "works": 17281,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.uhu.es', port=443): Max retries exceeded with url:",
 "quality": 0
@@ -1033393,7 +1033853,7 @@
 "ror": "04pzf5g91",
 "wd": "Q6156770",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.unibague.edu.co', port=443): Max retries exceeded ",
 "quality": 0
@@ -1033435,7 +1033895,7 @@
 "ror": "https://ror.org/0553yr311",
 "works": 12784,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 429",
 "quality": 0
@@ -1033477,7 +1033937,7 @@
 "ror": "https://ror.org/01teme464",
 "works": 25941,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1033766,27 +1034226,6 @@
 "method_used": "",
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
-"quality": 0
-},
-{
-"id": "Rfe72ab15",
-"name": "Universidad de Oriente",
-"type": "university",
-"country": "Cuba",
-"cc": "CU",
-"city": "Santiago de Cuba",
-"url": "https://www.uo.edu.cu/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I007191",
-"ror": "03kqap970",
-"wd": "Q839919",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.uo.edu.cu', port=443): Read timed out. (read timeo",
 "quality": 0
 },
 {
@@ -1034555,7 +1034994,7 @@
 "ror": "04dndfk38",
 "wd": "Q38779",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.ubiobio.cl', port=443): Max retries exceeded with ",
 "quality": 0
@@ -1034647,7 +1035086,7 @@
 "ror": "04vbnwv73",
 "wd": "Q6156847",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.sedena.gob.mx', port=80): Max retries exceeded with",
 "quality": 0
@@ -1034831,10 +1035270,14 @@
 "ror": "04ft55h12",
 "wd": "Q30293791",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTP 522",
-"quality": 0
+"vetted": "2026-12-24",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": ""
 },
 {
 "id": "R62a38b98",
@@ -1035655,7 +1036098,7 @@
 "ror": "04m21mw32",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.ueap.edu.br', port=80): Max retries exceeded with u",
 "quality": 0
@@ -1036780,7 +1037223,7 @@
 "ror": "https://ror.org/03w6kry90",
 "works": 6405,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.ipvc.pt', port=443): Max retries exceeded with url",
 "quality": 0
@@ -1036801,7 +1037244,7 @@
 "ror": "https://ror.org/0448qsq10",
 "works": 3563,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='ipca.pt', port=443): Max retries exceeded with url: / ",
 "quality": 0
@@ -1037177,7 +1037620,7 @@
 "ror": "https://ror.org/04988re48",
 "works": 17642,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.utporto.pt', port=443): Max retries exceeded with ",
 "quality": 0
@@ -1037311,10 +1037754,17 @@
 "ror": "https://ror.org/01qckj285",
 "works": 33891,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.udc.gal', port=443): Max retries exceeded with url",
-"quality": 0
+"vetted": "2026-12-24",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"pages": {},
+"outlinks": [
+"universia.es",
+"universidadesemfronteiras.eu"
+],
+"js": false,
+"method_used": "html"
 },
 {
 "id": "Rba4ad1be",
@@ -1037439,7 +1037889,7 @@
 "ror": "01yztcr70",
 "wd": "Q18467869",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1039089,7 +1039539,7 @@
 "ror": "00e26jr92",
 "wd": "Q19749132",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1043349,7 +1043799,7 @@
 "ror": "03zf73d71",
 "wd": "Q12523389",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1044157,7 +1044607,7 @@
 "ror": "05v4xtv52",
 "wd": "Q12523414",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.pasim.ac.id', port=443): Max retries exceeded with",
 "quality": 0
@@ -1047972,27 +1048422,6 @@
 "quality": 0
 },
 {
-"id": "R43ebdb8a",
-"name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
-"type": "university",
-"country": "Malaysia",
-"cc": "MY",
-"city": "Pekan",
-"url": "https://www.umpsa.edu.my",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I021354",
-"ror": "01704wp68",
-"wd": "Q2496084",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.umpsa.edu.my', port=443): Max retries exceeded wit",
-"quality": 0
-},
-{
 "id": "R2599d318",
 "name": "Universiti Malaysia Sarawak",
 "type": "university",
@@ -1048123,7 +1048552,7 @@
 "ror": "040v70252",
 "wd": "Q1142275",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='ums.edu.my', port=443): Max retries exceeded with url:",
 "quality": 0
@@ -1048190,7 +1048619,7 @@
 "ror": "04rdq3258",
 "wd": "Q12742860",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -1048547,7 +1048976,7 @@
 "ror": "01eajxh73",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -1048614,9 +1049043,9 @@
 "ror": "00f72x493",
 "wd": "Q7894646",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
-"reason": "HTTP 404",
+"reason": "HTTP 520",
 "quality": 0
 },
 {
@@ -1048844,7 +1049273,7 @@
 "ror": "05wt6nv93",
 "wd": "Q30294315",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.uctbuea.cm', port=80): Max retries exceeded with ur",
 "quality": 0
@@ -1049072,7 +1049501,7 @@
 "ror": "036tvvp06",
 "wd": "Q7894702",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 500",
 "quality": 0
@@ -1049222,7 +1049651,7 @@
 "ror": null,
 "wd": "Q30294304",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='iubformations.org', port=80): Max retries exceeded with",
 "quality": 0
@@ -1049243,7 +1049672,7 @@
 "ror": "01vzsje31",
 "wd": "Q7894313",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.universidadsanjuan.ac.cr', port=80): Max retries ex",
 "quality": 0
@@ -1049910,7 +1050339,7 @@
 "ror": "https://ror.org/003d3xx08",
 "works": 25378,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.ual.es', port=443): Max retries exceeded with url:",
 "quality": 0
@@ -1050251,7 +1050680,7 @@
 "ror": "0170edc15",
 "wd": "Q7895102",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.uobabylon.edu.iq', port=443): Max retries exceeded",
 "quality": 0
@@ -1050381,7 +1050810,7 @@
 "ror": "0033tr965",
 "wd": "Q3551565",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.uniband.org', port=80): Max retries exceeded with u",
 "quality": 0
@@ -1051048,27 +1051477,6 @@
 "quality": 0
 },
 {
-"id": "R05ffed80",
-"name": "University of Camagüey",
-"type": "university",
-"country": "Cuba",
-"cc": "CU",
-"city": "Camagüey",
-"url": "https://www.reduc.edu.cu/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I007190",
-"ror": "040qyzk67",
-"wd": "Q7895206",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.reduc.edu.cu', port=443): Read timed out. (read ti",
-"quality": 0
-},
-{
 "id": "R53b88b23",
 "name": "University of Camarines Norte",
 "type": "university",
@@ -1051669,7 +1052077,7 @@
 "ror": "00d7rqp94",
 "wd": "Q2880081",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.ucp.edu.ar', port=443): Max retries exceeded with ",
 "quality": 0
@@ -1051767,7 +1052175,7 @@
 "ror": "04mmq3h75",
 "wd": "Q4475847",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "Exceeded 30 redirects.",
 "quality": 0
@@ -1052003,7 +1052411,7 @@
 "ror": "00e2rng16",
 "wd": "Q662087",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.ueab.ac.ke', port=443): Max retries exceeded with ",
 "quality": 0
@@ -1053472,7 +1053880,7 @@
 "ror": "0300ws552",
 "wd": "Q25632487",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -1053493,7 +1053901,7 @@
 "ror": "01rvqzw67",
 "wd": "Q2495843",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='uib.kz', port=80): Max retries exceeded with url: /en/ ",
 "quality": 0
@@ -1053564,7 +1053972,7 @@
 "ror": "00n55wf36",
 "wd": "Q5959631",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.iiuac.ir', port=80): Max retries exceeded with url:",
 "quality": 0
@@ -1053989,7 +1054397,7 @@
 "ror": "0149e7294",
 "wd": "Q3551607",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.universite-kikwit.com', port=443): Max retries exc",
 "quality": 0
@@ -1054273,7 +1054681,7 @@
 "ror": "https://ror.org/01j9p1r26",
 "works": 44664,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
 "quality": 0
@@ -1055031,7 +1055439,7 @@
 "ror": "03gz88214",
 "wd": "Q10532898",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 500",
 "quality": 0
@@ -1055291,7 +1055699,7 @@
 "ror": "00v89p354",
 "wd": "Q2303102",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1056007,7 +1056415,7 @@
 "ror": "025h79t26",
 "wd": "Q3083280",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 400",
 "quality": 0
@@ -1056597,7 +1057005,7 @@
 "ror": "05fheeb41",
 "wd": "Q59342764",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.uniss.edu.cu', port=80): Max retries exceeded with ",
 "quality": 0
@@ -1057532,7 +1057940,7 @@
 "ror": "0568ttb16",
 "wd": "Q30260311",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.act.edu.om', port=80): Max retries exceeded with ur",
 "quality": 0
@@ -1057574,7 +1057982,7 @@
 "ror": "010d98035",
 "wd": "Q16414944",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='uteca.edu.az', port=80): Max retries exceeded with url:",
 "quality": 0
@@ -1057701,7 +1058109,7 @@
 "ror": "03cxxnd48",
 "wd": "Q7894348",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -1057722,7 +1058130,7 @@
 "ror": null,
 "wd": "Q20669872",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='uti.refer.ne', port=80): Max retries exceeded with url:",
 "quality": 0
@@ -1058091,7 +1058499,7 @@
 "ror": null,
 "wd": "Q100452189",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 500",
 "quality": 0
@@ -1058383,9 +1058791,9 @@
 "ror": "00t89vb53",
 "wd": "Q2496233",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.unizd.hr', port=443): Read timed out. (read timeou",
+"reason": "HTTPSConnectionPool(host='www.unizd.hr', port=443): Max retries exceeded with ur",
 "quality": 0
 },
 {
@@ -1058505,7 +1058913,7 @@
 "ror": "0343jym73",
 "wd": "Q378014",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 500",
 "quality": 0
@@ -1058933,7 +1059341,7 @@
 "ror": "030s54078",
 "wd": "Q3550116",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1059316,7 +1059724,7 @@
 "ror": "0282sdt33",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.uadc-aucd.org', port=80): Max retries exceeded with",
 "quality": 0
@@ -1059483,7 +1059891,7 @@
 "ror": null,
 "wd": "Q3551522",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1059564,7 +1059972,7 @@
 "ror": "00wbbfv86",
 "wd": "Q3551526",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.ucgraben.org', port=80): Max retries exceeded with ",
 "quality": 0
@@ -1059829,7 +1060237,7 @@
 "ror": "03q1wc761",
 "wd": "Q18922746",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.ujlog.ci', port=80): Max retries exceeded with url:",
 "quality": 0
@@ -1059850,7 +1060258,7 @@
 "ror": "03r0qzh12",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='ujpm-hinche.org', port=80): Max retries exceeded with u",
 "quality": 0
@@ -1060053,7 +1060461,7 @@
 "ror": null,
 "wd": "Q100523638",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='umlk.net', port=443): Max retries exceeded with url: /",
 "quality": 0
@@ -1060222,7 +1060630,7 @@
 "ror": "02pad2v09",
 "wd": "Q3551813",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='univofbukavu.net', port=80): Max retries exceeded with ",
 "quality": 0
@@ -1060549,7 +1060957,7 @@
 "ror": "02k7y2v57",
 "wd": "Q3551479",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.upl-univ.ac', port=443): Max retries exceeded with",
 "quality": 0
@@ -1060570,7 +1060978,7 @@
 "ror": "01cabt515",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='upsej.org', port=80): Max retries exceeded with url: / ",
 "quality": 0
@@ -1060633,7 +1061041,7 @@
 "ror": "0346q5236",
 "wd": "Q30266544",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -1060657,27 +1061065,6 @@
 "vetted": "2026-11-22",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='universitesk.org', port=443): Max retries exceeded wit",
-"quality": 0
-},
-{
-"id": "Rc4f8ebfe",
-"name": "Université Sultan Moulay Slimane",
-"type": "university",
-"country": "Morocco",
-"cc": "MA",
-"city": "Beni Mellal",
-"url": "https://www.usms.ac.ma",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I020057",
-"ror": "02m8tb249",
-"wd": "Q3551494",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.usms.ac.ma', port=443): Read timed out. (read time",
 "quality": 0
 },
 {
@@ -1061156,7 +1061543,7 @@
 "ror": null,
 "wd": "Q3551641",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.universitemwaro.org', port=80): Max retries exceede",
 "quality": 0
@@ -1061670,7 +1062057,7 @@
 "ror": "00pd4qq98",
 "wd": "Q3551462",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='test.univ-antsiranana.edu.mg', port=80): Max retries ex",
 "quality": 0
@@ -1061691,10 +1062078,14 @@
 "ror": "03w2gk930",
 "wd": "Q114388486",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTP 503",
-"quality": 0
+"vetted": "2026-12-24",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": ""
 },
 {
 "id": "Rfbb91c00",
@@ -1061712,7 +1062103,7 @@
 "ror": null,
 "wd": "Q3551793",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='ulmaradi.org', port=80): Max retries exceeded with url:",
 "quality": 0
@@ -1061779,7 +1062170,7 @@
 "ror": null,
 "wd": "Q16964850",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.upniamey.com', port=80): Max retries exceeded with ",
 "quality": 0
@@ -1062965,7 +1063356,7 @@
 "ror": "00tnby758",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 503",
 "quality": 0
@@ -1064201,7 +1064592,7 @@
 "via": "ror",
 "ror": "https://ror.org/01vctnd13",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -1064535,7 +1064926,7 @@
 "ror": "01zxwpb57",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.viu.edu.pa', port=80): Max retries exceeded with ur",
 "quality": 0
@@ -1065264,7 +1065655,7 @@
 "ror": "0219t5m94",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -1065342,7 +1065733,7 @@
 "ror": "02hy76n39",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -1066036,48 +1066427,6 @@
 "quality": 0
 },
 {
-"id": "Re22ac0d1",
-"name": "Vitebsk State Academy of Veterinary Medicine",
-"type": "university",
-"country": "Belarus",
-"cc": "BY",
-"city": "Vitebsk",
-"url": "https://www.vsavm.by",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I002426",
-"ror": "027t90e82",
-"wd": "Q4112332",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.vsavm.by', port=443): Read timed out. (read timeou",
-"quality": 0
-},
-{
-"id": "Reee00d05",
-"name": "Vitebsk State Medical University",
-"type": "university",
-"country": "Belarus",
-"cc": "BY",
-"city": "Vitebsk",
-"url": "https://www.vsmu.by/en/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I002411",
-"ror": "02d8ecr17",
-"wd": "Q3919286",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.vsmu.by', port=443): Read timed out. (read timeout",
-"quality": 0
-},
-{
 "id": "R8310f8f6",
 "name": "Vitebsk State Technological University",
 "type": "university",
@@ -1066430,9 +1066779,9 @@
 "ror": "01nxjpd08",
 "wd": "Q4113277",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
-"reason": "HTTP 404",
+"reason": "HTTPSConnectionPool(host='www.vlsu.ru', port=443): Max retries exceeded with url",
 "quality": 0
 },
 {
@@ -1067040,10 +1067389,16 @@
 "ror": "02m4a5582",
 "wd": "Q4125410",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTPConnectionPool(host='www.vspu.ac.ru', port=80): Max retries exceeded with ur",
-"quality": 0
+"vetted": "2026-12-24",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"pages": {},
+"outlinks": [
+"pushkininstitute.ru"
+],
+"js": false,
+"method_used": ""
 },
 {
 "id": "R33482b61",
@@ -1067317,7 +1067672,7 @@
 "ror": "01k5x5w08",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.vkhk.ee', port=80): Max retries exceeded with url: ",
 "quality": 0
@@ -1067704,7 +1068059,7 @@
 "ror": "030g4zt91",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1067853,7 +1068208,7 @@
 "ror": "01amn0803",
 "wd": "Q7961980",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.waljatcollege.edu.om', port=443): Max retries exce",
 "quality": 0
@@ -1069709,7 +1070064,7 @@
 "ror": "01enszw84",
 "wd": "Q17104498",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.westcoastuniversity.edu.pa', port=80): Max retries ",
 "quality": 0
@@ -1070193,7 +1070548,7 @@
 "ror": "00ajd9b21",
 "wd": "Q3334689",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1070993,7 +1071348,7 @@
 "via": "ror",
 "ror": "https://ror.org/05fqypv61",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.hetwkz.nl', port=443): Max retries exceeded with u",
 "quality": 0
@@ -1071467,27 +1071822,6 @@
 "quality": 0
 },
 {
-"id": "R18a34118",
-"name": "Woldia University",
-"type": "university",
-"country": "Ethiopia",
-"cc": "ET",
-"city": "Weldiya",
-"url": "https://www.wldu.edu.et/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I009045",
-"ror": "05a7f9k79",
-"wd": "Q75022460",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-"quality": 0
-},
-{
 "id": "R4808c970",
 "name": "Wolford College",
 "type": "university",
@@ -1071524,9 +1071858,9 @@
 "ror": "009msm672",
 "wd": "Q30266555",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
-"reason": "HTTPSConnectionPool(host='www.wku.edu.et', port=443): Max retries exceeded with ",
+"reason": "HTTPConnectionPool(host='www.wku.edu.et', port=80): Max retries exceeded with ur",
 "quality": 0
 },
 {
@@ -1073715,9 +1074049,9 @@
 "ror": "046y60k23",
 "wd": "Q9380721",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
-"reason": "HTTPConnectionPool(host='www.wsbif.pl', port=80): Max retries exceeded with url:",
+"reason": "HTTPSConnectionPool(host='www.wsbif.pl', port=443): Max retries exceeded with ur",
 "quality": 0
 },
 {
@@ -1073786,7 +1074120,7 @@
 "ror": "004cg6a95",
 "wd": "Q9380738",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
@@ -1074079,7 +1074413,7 @@
 "ror": "040skpd26",
 "wd": "Q9380859",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.wsu.kielce.pl', port=80): Max retries exceeded with",
 "quality": 0
@@ -1079005,27 +1079339,6 @@
 "quality": 0
 },
 {
-"id": "R4167d3df",
-"name": "Yangon University Of Distance Education",
-"type": "university",
-"country": "MM",
-"cc": "MM",
-"city": "Yangon",
-"url": "http://www.yude.edu.mm/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I020308",
-"ror": "034k66c68",
-"wd": "Q7895342",
-"discovered": "2026-11-21",
-"vetted": "2026-11-21",
-"status": "unreachable",
-"reason": "HTTP 522",
-"quality": 0
-},
-{
 "id": "R30c37d17",
 "name": "Yangon University of Economics",
 "type": "university",
@@ -1082863,7 +1083176,7 @@
 "ror": "03jn6k846",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.vpsz.hr', port=80): Max retries exceeded with url: ",
 "quality": 0
@@ -1083299,7 +1083612,7 @@
 "ror": "01rhp6n73",
 "wd": "Q24912126",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='zibat.dk', port=80): Max retries exceeded with url: / (",
 "quality": 0
@@ -1087652,7 +1087965,7 @@
 "ror": "035a99w03",
 "wd": "Q25396762",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
@@ -1087770,9 +1088083,9 @@
 "ror": "01dp7jr64",
 "wd": "Q97041886",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
-"reason": "HTTP 403",
+"reason": "HTTPSConnectionPool(host='ens.edu.bi', port=443): Max retries exceeded with url:",
 "quality": 0
 },
 {
@@ -1087862,7 +1088175,7 @@
 "ror": "04xtpyw05",
 "wd": "Q3578282",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='www.ensabidjan.ci', port=80): Max retries exceeded with",
 "quality": 0
@@ -1087904,7 +1088217,7 @@
 "ror": "035gpvf24",
 "wd": "Q3551490",
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='ens.usmba.ac.ma', port=443): Max retries exceeded with",
 "quality": 0
@@ -1088132,7 +1088445,7 @@
 "ror": "04tnv7w23",
 "wd": null,
 "discovered": "2026-11-21",
-"vetted": "2026-11-21",
+"vetted": "2026-12-24",
 "status": "unreachable",
 "reason": "HTTPSConnectionPool(host='www.esp-antsiranana.mg', port=443): Max retries exceed",
 "quality": 0
