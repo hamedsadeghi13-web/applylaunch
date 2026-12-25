@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "sources": [
 {
 "id": "R6a44e030",
@@ -622,6 +622,47 @@
 "sample": [
 "Doctor of Philosophy (PhD) (Theology)",
 "PhD Thesis List"
+]
+},
+{
+"id": "Rde83a9d5",
+"name": "Aleksandër Moisiu University",
+"type": "university",
+"country": "Albania",
+"cc": "AL",
+"city": "Durrës",
+"url": "https://uamd.edu.al",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I000217",
+"ror": "023p15505",
+"wd": "Q3302123",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"graduate": "https://uamd.edu.al/hapet-aplikimi-per-bursa-shkembimi-erasmus-international-credit-mobility-ne-universitetin-kutahya-dumlupinar-turqi-per-studente-te-nivelit-te-pare-dhe-te-dyte-te-studimeve-bachelor-master/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html+rss",
+"status": "verified",
+"reason": "5 real position(s) extracted at vetting",
+"quality": 90,
+"listing": [
+"https://uamd.edu.al/hapet-aplikimi-per-bursa-shkembimi-erasmus-international-credit-mobility-ne-universitetin-kutahya-dumlupinar-turqi-per-studente-te-nivelit-te-pare-dhe-te-dyte-te-studimeve-bachelor-master/"
+],
+"rss": [
+"https://uamd.edu.al/feed/",
+"https://uamd.edu.al/comments/feed/"
+],
+"sitemap": [
+"https://uamd.edu.al/sitemap_index.xml"
+],
+"sample": [
+"Scholarship Summer Research Program - UAMD",
+"Government Analytics Fellowship 2026 - UAMD"
 ]
 },
 {
@@ -6632,26 +6673,24 @@
 "ror": "017wwgg26",
 "wd": "Q3551790",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "phd": "https://ulk.ac.rw/phd-programmes/",
 "graduate": "https://ulk.ac.rw/masters/",
-"admissions": "https://ulk.ac.rw/admission-requirements/",
-"jobs": "https://ulk.ac.rw/vacancy-announcement/"
+"admissions": "https://ulk.ac.rw/admission-requirements/"
 },
 "outlinks": [
 "researchgate.net",
 "ulkpolytechnic.ac.rw"
 ],
 "js": false,
-"method_used": "html",
+"method_used": "html+rss",
 "status": "verified",
 "reason": "5 real position(s) extracted at vetting",
 "quality": 90,
 "listing": [
 "https://ulk.ac.rw/phd-programmes/",
 "https://ulk.ac.rw/call-for-application-for-phd-in-business-administration/",
-"https://ulk.ac.rw/vacancy-announcement/",
 "https://ulk.ac.rw/masters/"
 ],
 "rss": [
@@ -6824,7 +6863,7 @@
 "ror": "03jjt5g98",
 "wd": null,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "scholarship": "https://www.kolpingokolegija.lt/steigejo-stipendija-studijoms/"
 },
@@ -6868,7 +6907,7 @@
 "ror": "019cy2194",
 "wd": "Q6450965",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -7478,7 +7517,7 @@
 "ror": "00a686c80",
 "wd": "Q14714528",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://www.mbu.edu/development/pastors-masters-alabama/",
 "admissions": "http://mbu.edu/admissions-apply-to-maranatha/",
@@ -7623,7 +7662,7 @@
 "ror": "https://ror.org/02t4ekc95",
 "works": 33213,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -8024,43 +8063,6 @@
 "sample": [
 "Call for postdoctoral researcher(s) at naXys – 2020 (Closed) – Namur Institute F",
 "Full-time Phd position – 2020 (Closed) – Namur Institute For Complex Systems"
-]
-},
-{
-"id": "R17ab4336",
-"name": "National Academy of Fine Art and Architecture",
-"type": "university",
-"country": "Ukraine",
-"cc": "UA",
-"city": "Kyiv",
-"url": "http://naoma.edu.ua/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I028041",
-"ror": "02nh5kj96",
-"wd": "Q30257547",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html+rss",
-"status": "verified",
-"reason": "6 real position(s) extracted at vetting",
-"quality": 90,
-"listing": [],
-"rss": [
-"https://naoma.edu.ua/feed/",
-"https://naoma.edu.ua/comments/feed/"
-],
-"sitemap": [
-"https://naoma.edu.ua/wp-sitemap.xml"
-],
-"sample": [
-"Запрошуємо взяти участь у соціальній програмі Scholarship",
-"Грант для студентів Національної академії образотворчого мистецтва і архітектури"
 ]
 },
 {
@@ -8892,7 +8894,7 @@
 "ror": "009vyzb24",
 "wd": "Q30294736",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "phd": "https://oshtu.kg/en/2025/11/20/departments-of-postgraduate-and-doctoral-studies-2/",
 "graduate": "https://oshtu.kg/en/2025/11/20/departments-of-postgraduate-and-doctoral-studies-2/",
@@ -8908,7 +8910,6 @@
 "quality": 90,
 "listing": [
 "https://oshtu.kg/en/2025/11/20/departments-of-postgraduate-and-doctoral-studies-2/",
-"https://oshtu.kg/en/2026/11/20/scientific-and-methodological-seminar-for-phd-doctoral-students-and-postgraduate-students-held-at-oshtu/",
 "https://oshtu.kg/en/2026/10/13/scholarships-in-kyrgyzstan-to-increase-starting-september-1-2027/",
 "https://oshtu.kg/en/2026/11/10/dear-esteemed-scholars-faculty-members-research-staff-young-researchers-and-doctoral-students-of-osh-technological-university/",
 "https://oshtu.kg/2022/06/06/1908/"
@@ -10586,7 +10587,7 @@
 "ror": "04xnmy337",
 "wd": "Q136755817",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://www.ecnz.ac.nz/undergraduate-programmes",
 "admissions": "https://www.ecnz.ac.nz/how-to-apply",
@@ -10654,97 +10655,6 @@
 "sample": [
 "EGRESADO DEL DOCTORADO EN CIENCIAS DE LA INGENIERIA DEL TECNM EN CELAYA, OBTIENE",
 "ESTUDIANTE DE INGENIERÍA EN GESTIÓN EMPRESARIAL, ES SELECCIONADO A NIVEL NACIONA"
-]
-},
-{
-"id": "R1cd67a1d",
-"name": "Termez branch of Tashkent State Medical University",
-"type": "university",
-"country": "Uzbekistan",
-"cc": "UZ",
-"city": "Termez",
-"url": "https://tashmedunitf.uz",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I032955",
-"ror": "03ga2gz64",
-"wd": null,
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"scholarship": "https://tashmedunitf.uz/stipendiyalar-2/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html+rss",
-"status": "verified",
-"reason": "6 real position(s) extracted at vetting",
-"quality": 90,
-"listing": [
-"https://tashmedunitf.uz/stipendiyalar-2/"
-],
-"rss": [
-"https://tashmedunitf.uz/feed/",
-"https://tashmedunitf.uz/comments/feed/"
-],
-"sitemap": [
-"https://tashmedunitf.uz/wp-sitemap.xml"
-],
-"sample": [
-"Falsafa doktori (PhD) ilmiy darajasini olish uchun yozilgan dissertatsiya ishi m",
-"Toshkent tibbiyot akdemiyasi Termiz filialida Tayanch Doktarantura (PhD) ga qabu"
-]
-},
-{
-"id": "R9068fdff",
-"name": "Texila American University Zambia",
-"type": "university",
-"country": "ZM",
-"cc": "ZM",
-"city": "Lusaka",
-"url": "https://tau.edu.zm",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I033553",
-"ror": "01rttah24",
-"wd": "Q29026751",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://tau.edu.zm/tau-application-form/",
-"graduate": "https://tau.edu.zm/undergraduate-admission-procedures/",
-"scholarship": "https://tau.edu.zm/scholarship/",
-"phd": "https://tau.edu.zm/phd-in-public-health/",
-"jobs": "https://tau.edu.zm/employment-opportunities/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "html",
-"status": "verified",
-"reason": "6 real position(s) extracted at vetting",
-"quality": 90,
-"listing": [
-"https://tau.edu.zm/scholarship/",
-"https://tau.edu.zm/phd-in-public-health/",
-"https://tau.edu.zm/phd-in-management/",
-"https://tau.edu.zm/blog/texila-zambia-scholarship-chingola-student/",
-"https://tau.edu.zm/employment-opportunities/",
-"https://tau.edu.zm/undergraduate-admission-procedures/"
-],
-"rss": [
-"https://tau.edu.zm/feed/",
-"https://tau.edu.zm/comments/feed/"
-],
-"sitemap": [
-"https://tau.edu.zm/sitemap.xml"
-],
-"sample": [
-"PhD in Public Health",
-"MBA in Zambia Online & Part-Time Master of Business Administration"
 ]
 },
 {
@@ -11077,6 +10987,55 @@
 ]
 },
 {
+"id": "R9bd057aa",
+"name": "Transport and Telecommunication Institute",
+"type": "university",
+"country": "Latvia",
+"cc": "LV",
+"city": "Riga",
+"url": "http://www.tsi.lv/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I019824",
+"ror": "01628w679",
+"wd": "Q4201765",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"admissions": "https://tsi.lv/future-students/admission/",
+"scholarship": "https://tsi.lv/future-students/loyalty-grants/",
+"jobs": "https://tsi.lv/campus-life/career/",
+"phd": "https://tsi.lv/research/phd/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "verified",
+"reason": "5 real position(s) extracted at vetting",
+"quality": 90,
+"listing": [
+"https://tsi.lv/campus-life/career/",
+"https://tsi.lv/research/phd/",
+"https://tsi.lv/business/career-day/",
+"https://tsi.lv/about-us/vacancies/",
+"https://tsi.lv/from-logistics-student-to-team-leader-at-msc-the-career-of-tsi-alumnus-konstantins-denisovs/",
+"https://tsi.lv/future-students/loyalty-grants/"
+],
+"rss": [
+"https://tsi.lv/feed/",
+"https://tsi.lv/comments/feed/"
+],
+"sitemap": [
+"https://tsi.lv/sitemap_index.xml"
+],
+"sample": [
+"Amatu konkurss",
+"Scholarships & Discounts"
+]
+},
+{
 "id": "R409ace6d",
 "name": "Triagon Academy",
 "type": "university",
@@ -11353,7 +11312,7 @@
 "ror": "0036b6n81",
 "wd": "Q6156393",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "scholarship": "https://www.ucacue.edu.ec/becas/",
 "jobs": "https://www.ucacue.edu.ec/bolsa-de-empleo/"
@@ -11362,11 +11321,14 @@
 "innovainstitutional.consulting"
 ],
 "js": false,
-"method_used": "adapter+html+rss",
+"method_used": "adapter+html",
 "status": "verified",
 "reason": "5 real position(s) extracted at vetting",
 "quality": 90,
 "listing": [
+"https://documentacion.ucacue.edu.ec/items/show/5266",
+"https://documentacion.ucacue.edu.ec/items/show/5264",
+"https://www.ucacue.edu.ec/ix-convocatoria-investigacion-con-impacto/",
 "https://www.ucacue.edu.ec/becas/",
 "https://www.ucacue.edu.ec/bolsa-de-empleo/"
 ],
@@ -12893,9 +12855,10 @@
 "ror": "037gxjh03",
 "wd": "Q4146801",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
-"phd": "https://dsmi.uz/xaydarov-xolbek-xaydar-oglining-pedagogika-fanlari-boyicha-falsafa-doktori-phd-dissertatsiya-ishi-himoyasi-togrisida/"
+"graduate": "https://dsmi.uz/ozdsmi-gitis-master-klass-festivalida-vatan-muhabbat-va-xotira-haqida-spektakl-namoyish-etdi/",
+"phd": "https://dsmi.uz/abdunazarova-nodira-rustamovnaning-san%ca%bcatsunoslik-fanlari-boyica-falsafa-doktori-phd-dissertatsiya-isi-himoyasi-togrisida/"
 },
 "outlinks": [],
 "js": false,
@@ -12904,12 +12867,12 @@
 "reason": "6 real position(s) extracted at vetting",
 "quality": 90,
 "listing": [
+"https://dsmi.uz/abdunazarova-nodira-rustamovnaning-san%ca%bcatsunoslik-fanlari-boyica-falsafa-doktori-phd-dissertatsiya-isi-himoyasi-togrisida/",
+"https://dsmi.uz/kabilov-xabibullo-nasrullayevicning-san%ca%bcatsunoslik-fanlari-boyica-falsafa-doktori-phd-dissertatsiya-isi-himoyasi-togrisida/",
+"https://dsmi.uz/pirmatov-muzaffar-serzodovicning-san%ca%bcatsunoslik-fanlari-boyica-falsafa-doktori-phd-dissertatsiya-isi-himoyasi-togrisida/",
+"https://dsmi.uz/shobilalova-ozoda-shoxobitdinovnaning-sanatshunoslik-fanlari-boyicha-falsafa-doktori-phd-dissertatsiya-ishi-himoyasi-togrisida/",
 "https://dsmi.uz/xaydarov-xolbek-xaydar-oglining-pedagogika-fanlari-boyicha-falsafa-doktori-phd-dissertatsiya-ishi-himoyasi-togrisida/",
-"https://dsmi.uz/xudaybergenova-malika-oybekovnaning-pedagogika-fanlari-boyicha-falsafa-doktori-phd-dissertatsiya-ishi-himoyasi-togrisida/",
-"https://dsmi.uz/ikramova-dilnoza-djurakulovnaning-san%ca%bcatsunoslik-fanlari-boyica-falsafa-doktori-phd-dissertatsiya-isi-himoyasi-togrisida/",
-"https://dsmi.uz/todjidinov-umid-todjidinovichning-sanatshunoslik-fanlari-boyicha-falsafa-doktori-phd-dissertatsiya-ishi-himoyasi-togrisida/",
-"https://dsmi.uz/abdullayeva-xafiza-olimxojayevnaning-sanatshunoslik-fanlari-bo%ca%bbyicha-falsafa-doktori-phd-dissertatsiya-ishi-himoyasi-togrisida/",
-"https://dsmi.uz/nazarov-fozil-rahmiddin-oglining-sanatshunoslik-fanlari-boyicha-falsafa-doktori-phd-dissertatsiya-ishi-himoyasi-togrisida/"
+"https://dsmi.uz/xudaybergenova-malika-oybekovnaning-pedagogika-fanlari-boyicha-falsafa-doktori-phd-dissertatsiya-ishi-himoyasi-togrisida/"
 ],
 "rss": [
 "https://dsmi.uz/feed/",
@@ -13351,7 +13314,7 @@
 "ror": "02brqpg75",
 "wd": "Q114658267",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "admissions": "https://zust.edu.so/admissions-records/",
 "scholarship": "https://zust.edu.so/zust-financial-aid-program/",
@@ -13398,7 +13361,7 @@
 "ror": "05eq5hr59",
 "wd": "Q13415076",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "phd": "https://zhetysu.edu.kz/kk/phd-жолсілтемесі/"
 },
@@ -13439,7 +13402,7 @@
 "ror": null,
 "wd": "Q140947683",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://esct.ml/master-professionnel/",
 "admissions": "https://esct.ml/licence-developpement-dapplication-et-systeme/"
@@ -14043,39 +14006,6 @@
 ]
 },
 {
-"id": "R21ac7609",
-"name": "Agribusiness Teaching Center",
-"type": "university",
-"country": "Armenia",
-"cc": "AM",
-"city": "",
-"url": "https://icare.am/atc/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I000261",
-"ror": null,
-"wd": "Q3648598",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {},
-"outlinks": [],
-"js": false,
-"method_used": "adapter",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [],
-"rss": [],
-"sitemap": [],
-"wp": "https://icare.am",
-"sample": [
-"Operations Management Using Solver – ICARE",
-"Quantitative Tools for Marketing Professionals – ICARE"
-]
-},
-{
 "id": "R0918010d",
 "name": "Ahmed Draia University",
 "type": "university",
@@ -14479,91 +14409,6 @@
 "sample": [
 "Johns Hopkins University-AIAR Undergraduate Archaeological Fellowship -",
 "In Third Year, Johns Hopkins University-AIAR Undergraduate Archaeological Fellow"
-]
-},
-{
-"id": "Rde83a9d5",
-"name": "Aleksandër Moisiu University",
-"type": "university",
-"country": "Albania",
-"cc": "AL",
-"city": "Durrës",
-"url": "https://uamd.edu.al",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I000217",
-"ror": "023p15505",
-"wd": "Q3302123",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html+rss",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [],
-"rss": [
-"https://uamd.edu.al/feed/",
-"https://uamd.edu.al/comments/feed/"
-],
-"sitemap": [
-"https://uamd.edu.al/sitemap_index.xml"
-],
-"sample": [
-"Scholarship Summer Research Program - UAMD",
-"Government Analytics Fellowship 2026 - UAMD"
-]
-},
-{
-"id": "R3e8fae72",
-"name": "Alfa University College",
-"type": "university",
-"country": "Malaysia",
-"cc": "MY",
-"city": "Subang Jaya",
-"url": "https://alfa.edu.my",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I021383",
-"ror": "01qz28660",
-"wd": "Q16250609",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://alfa.edu.my/apply-now/",
-"jobs": "https://alfa.edu.my/career/",
-"graduate": "https://alfa.edu.my/programmes/#masters",
-"phd": "https://alfa.edu.my/programmes/#phd"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [
-"https://alfa.edu.my/career/",
-"https://alfa.edu.my/can-you-really-build-a-career-out-of-good-taste-study-interior-design-at-alfa-university-college/",
-"https://alfa.edu.my/programmes/#phd",
-"https://alfa.edu.my/programmes/#masters",
-"https://alfa.edu.my/doctor-of-philosophy-phd-in-social-sciences/"
-],
-"rss": [
-"https://alfa.edu.my/feed/",
-"https://alfa.edu.my/comments/feed/"
-],
-"sitemap": [
-"https://alfa.edu.my/wp-sitemap.xml"
-],
-"sample": [
-"Doctor Of Philosophy (PhD) in Education – ALFA University College (AUC)",
-"Doctor Of Philosophy (PhD) in Management – ALFA University College (AUC)"
 ]
 },
 {
@@ -21533,12 +21378,11 @@
 "ror": "01spg6m39",
 "wd": "Q5327737",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "admissions": "https://www.east.edu.sg/admissions/",
 "scholarship": "https://www.east.edu.sg/admissions/financial-aid/",
-"graduate": "https://www.east.edu.sg/academicprograms/mpp/",
-"phd": "https://www.east.edu.sg/category/promotions/"
+"graduate": "https://www.east.edu.sg/academicprograms/mpp/"
 },
 "outlinks": [],
 "js": false,
@@ -21547,7 +21391,6 @@
 "reason": "4 real position(s) extracted at vetting",
 "quality": 80,
 "listing": [
-"https://www.east.edu.sg/category/promotions/",
 "https://www.east.edu.sg/admissions/financial-aid/",
 "https://www.east.edu.sg/academicprograms/mpp/"
 ],
@@ -21787,51 +21630,6 @@
 "sample": [
 "Aid Information & Policies - Financial Aid & Scholarships - Apply - EWU - The Re",
 "Scholarships - Types of Aid - Financial Aid & Scholarships - Apply - EWU - The R"
-]
-},
-{
-"id": "R1ef07b0a",
-"name": "Eastern and Southern African Management Institute",
-"type": "university",
-"country": "TZ",
-"cc": "TZ",
-"city": "Arusha",
-"url": "http://www.esami-africa.org/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I027980",
-"ror": "0276bwh55",
-"wd": "Q5330584",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"phd": "https://esami-africa.org/esami-ghu-doctoral-programme/",
-"graduate": "https://esami-africa.org/masters-programmes/",
-"jobs": "https://esami-africa.org/procurement",
-"admissions": "https://esami-africa.org/executive-education/cyber-security-essentials-certificate-program/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html+rss",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [
-"https://esami-africa.org/esami-ghu-doctoral-programme/",
-"https://esami-africa.org/procurement",
-"https://esami-africa.org/masters-programmes/"
-],
-"rss": [
-"https://esami-africa.org/feed/"
-],
-"sitemap": [
-"https://esami-africa.org/sitemap_index.xml"
-],
-"sample": [
-"ESAMI – GHU Doctoral Programme",
-"Masters Programmes"
 ]
 },
 {
@@ -25272,7 +25070,7 @@
 "ror": "01hxe3g21",
 "wd": "Q30294812",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [],
 "js": true,
@@ -26548,7 +26346,7 @@
 "ror": "https://ror.org/04pp4xq32",
 "works": 1799,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://www.iulm.it/it/iulm/riconoscimenti/master-ad-honorem",
 "jobs": "https://www.iulm.it/it/vivere-in-iulm/career-service"
@@ -27071,50 +26869,6 @@
 ]
 },
 {
-"id": "R6df0aae2",
-"name": "Information and Communications University",
-"type": "university",
-"country": "ZM",
-"cc": "ZM",
-"city": "Lusaka",
-"url": "https://icuzambia.net",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I033542",
-"ror": "0011vmg97",
-"wd": null,
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://admission.icu.ac.zm",
-"graduate": "https://icu.ac.zm/academics/postgraduate",
-"jobs": "https://workspace.icu.ac.zm"
-},
-"outlinks": [
-"kaist.ac.kr",
-"multiresearch.net"
-],
-"js": true,
-"method_used": "html",
-"status": "verified",
-"reason": "6 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [
-"https://workspace.icu.ac.zm",
-"https://icu.ac.zm/academics/postgraduate"
-],
-"rss": [],
-"sitemap": [
-"https://icu.ac.zm/sitemap.xml"
-],
-"sample": [
-"Master of Development Studies - ICU Zambia",
-"Master of Educational Management Administration - ICU Zambia"
-]
-},
-{
 "id": "R6e7c2e0f",
 "name": "Institut Mines-Télécom Business School",
 "type": "university",
@@ -27196,48 +26950,6 @@
 "sample": [
 "Conférence : Comprendre les risques zoonotiques associés aux rongeurs urbains à ",
 "Conférence à l’IPM : une approche « One Health » pour mieux comprendre les schis"
-]
-},
-{
-"id": "Rbd2654cc",
-"name": "Institut Privé de Gestion Institut Supérieur de Technologie Industrielle",
-"type": "university",
-"country": "SN",
-"cc": "SN",
-"city": "Dakar",
-"url": "http://www.ipg-isti.com/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I027114",
-"ror": "01px61q40",
-"wd": "Q30294413",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"graduate": "https://ipg-isti.com/formations.php",
-"scholarship": "https://ipg-isti.com/habilitation.php",
-"admissions": "https://ipg-isti.com/inscription.php"
-},
-"outlinks": [],
-"js": false,
-"method_used": "html",
-"status": "verified",
-"reason": "5 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [
-"https://ipg-isti.com/recruteurs",
-"https://ipg-isti.com/habilitation.php",
-"https://ipg-isti.com/formations.php"
-],
-"rss": [],
-"sitemap": [
-"https://ipg-isti.com/sitemap.xml"
-],
-"sample": [
-"Master Administration des Affaires",
-"Master Banque & Ingénierie Financière"
 ]
 },
 {
@@ -27712,7 +27424,7 @@
 "ror": "05bga9v72",
 "wd": null,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://icepe.eu/university/",
 "jobs": "https://icepe.eu/work-with-us/",
@@ -28031,7 +27743,7 @@
 "ror": "0498fb204",
 "wd": "Q30294139",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "scholarship": "https://inaes.edu.py/estudiantes/desarrollo-estudiantil/becas-sociales/"
 },
@@ -28111,7 +27823,7 @@
 "ror": "02e8s3123",
 "wd": "Q9008770",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "phd": "https://www.iunir.edu.ar/postgrado/postdoctorado/"
 },
@@ -28912,10 +28624,10 @@
 "ror": "https://ror.org/0290wsh42",
 "works": 4350,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://www.iusspavia.it:443/it/formazione/master-di-alta-formazione",
-"jobs": "https://www.iusspavia.it:443/it/notizie/iuss-pavia-joborienta-2026-veronafiere-25-28-novembre-2026"
+"phd": "https://www.iusspavia.it:443/it/notizie/erasmus-traineeship-nuove-opportunita-di-mobilita-internazionale-la-comunita-phd"
 },
 "outlinks": [],
 "js": false,
@@ -28924,7 +28636,7 @@
 "reason": "5 real position(s) extracted at vetting",
 "quality": 80,
 "listing": [
-"https://www.iusspavia.it:443/it/notizie/iuss-pavia-joborienta-2026-veronafiere-25-28-novembre-2026",
+"https://www.iusspavia.it:443/it/notizie/erasmus-traineeship-nuove-opportunita-di-mobilita-internazionale-la-comunita-phd",
 "https://www.iusspavia.it:443/it/formazione/master-di-alta-formazione"
 ],
 "rss": [],
@@ -29097,7 +28809,7 @@
 "ror": "05brr5h08",
 "wd": "Q17064749",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "jobs": "https://www.just.edu.so/jobs",
 "graduate": "https://www.just.edu.so/academics/postgraduate",
@@ -29446,7 +29158,7 @@
 "ror": "057p0ez44",
 "wd": "Q4475794",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "scholarship": "https://ujmd.edu.sv/becas/"
 },
@@ -31634,10 +31346,11 @@
 "ror": "https://ror.org/01q8b6q23",
 "works": 7403,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://www.luiss.it/it/corsi-e-master/undergraduate-school",
-"phd": "https://www.luiss.it/it/corsi-e-master/phd-school"
+"phd": "https://www.luiss.it/it/corsi-e-master/phd-school",
+"jobs": "https://www.luiss.it/it/ateneo/news-media/news/best-employer-award-2026-luiss-premia-le-organizzazioni-piu-apprezzate-da-studentesse-e-studenti-durante-i-career-day"
 },
 "outlinks": [],
 "js": false,
@@ -31646,6 +31359,7 @@
 "reason": "5 real position(s) extracted at vetting",
 "quality": 80,
 "listing": [
+"https://www.luiss.it/it/ateneo/news-media/news/best-employer-award-2026-luiss-premia-le-organizzazioni-piu-apprezzate-da-studentesse-e-studenti-durante-i-career-day",
 "https://www.luiss.it/it/corsi-e-master/phd-school",
 "https://www.luiss.it/it/corsi-e-master/undergraduate-school"
 ],
@@ -34126,7 +33840,7 @@
 "ror": "01pjme364",
 "wd": "Q6964460",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "admissions": "https://www.nafa.edu.sg/apply-now",
 "scholarship": "https://www.nafa.edu.sg/admissions/scholarships-and-financial-aid-schemes",
@@ -34291,6 +34005,40 @@
 "sample": [
 "Ph.D Programs | Doctoral Research Degrees at NMIMS",
 "Ph.D Programs | Doctoral Research Degrees at NMIMS"
+]
+},
+{
+"id": "R17ab4336",
+"name": "National Academy of Fine Art and Architecture",
+"type": "university",
+"country": "Ukraine",
+"cc": "UA",
+"city": "Kyiv",
+"url": "http://naoma.edu.ua/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I028041",
+"ror": "02nh5kj96",
+"wd": "Q30257547",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "verified",
+"reason": "6 real position(s) extracted at vetting",
+"quality": 80,
+"listing": [],
+"rss": [],
+"sitemap": [
+"https://naoma.edu.ua/sitemaps.xml"
+],
+"sample": [
+"ДЕКАН ФАКУЛЬТЕТУ АРХІТЕКТУРИ НАОМА, PhD, МАРІЯ ГНІЛОСКУРЕНКО",
+"Інформаційна онлайн зустріч щодо участі НАОМА в роботі Платформи UAx ELIA та сти"
 ]
 },
 {
@@ -35976,54 +35724,6 @@
 ]
 },
 {
-"id": "R2a15e68a",
-"name": "Nāgānanda International Institute for Buddhist Studies",
-"type": "university",
-"country": "Sri Lanka",
-"cc": "LK",
-"city": "Kelaniya",
-"url": "https://niibs.lk",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I019626",
-"ror": "05qv3p611",
-"wd": null,
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"scholarship": "https://niibs.lk/bursar/",
-"graduate": "https://fgs.niibs.lk/",
-"jobs": "https://niibs.lk/careers/",
-"admissions": "https://niibs.lk/apply-to-niibs/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [
-"https://niibs.lk/careers/",
-"https://niibs.lk/scholarships/",
-"https://niibs.lk/bursar/",
-"https://fgs.niibs.lk/",
-"https://fgs.niibs.lk/mphil-phd/"
-],
-"rss": [
-"https://niibs.lk/feed/",
-"https://niibs.lk/comments/feed/"
-],
-"sitemap": [
-"https://niibs.lk/sitemap_index.xml"
-],
-"sample": [
-"Applications are calling for MPhil. in Buddhist Studies and PhD. in Buddhist Stu",
-"Fully Funded Buddhist Nuns Scholarship Program, Nāgānanda International Institut"
-]
-},
-{
 "id": "R937e14f1",
 "name": "Oakland University",
 "type": "university",
@@ -36359,9 +36059,9 @@
 "via": "ror",
 "ror": "https://ror.org/0543h9a62",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
-"graduate": "https://khio.no/studieprogrammer/made"
+"graduate": "https://khio.no/studieprogrammer/makr"
 },
 "outlinks": [],
 "js": false,
@@ -36370,7 +36070,7 @@
 "reason": "5 real position(s) extracted at vetting",
 "quality": 80,
 "listing": [
-"https://khio.no/studieprogrammer/made"
+"https://khio.no/studieprogrammer/makr"
 ],
 "rss": [],
 "sitemap": [
@@ -37017,11 +36717,11 @@
 "ror": "02cbftw37",
 "wd": "Q939175",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [],
 "js": false,
-"method_used": "adapter+html",
+"method_used": "adapter",
 "status": "verified",
 "reason": "5 real position(s) extracted at vetting",
 "quality": 80,
@@ -37137,50 +36837,6 @@
 "sample": [
 "PRF postgraduate research scholarships in protein for animal nutrition",
 "Postgraduate scholarship"
-]
-},
-{
-"id": "Rc7f344e0",
-"name": "Protestant Theological Institute of Cluj-Napoca",
-"type": "university",
-"country": "Romania",
-"cc": "RO",
-"city": "Cluj-Napoca",
-"url": "http://www.proteo.cj.edu.ro/en",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I025377",
-"ror": "01hb90y08",
-"wd": "Q532460",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"jobs": "https://www.proteo.cj.edu.ro/en/news/jobs",
-"admissions": "https://www.proteo.cj.edu.ro/en/application",
-"phd": "https://www.proteo.cj.edu.ro/en/application/phd"
-},
-"outlinks": [],
-"js": false,
-"method_used": "html+rss",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [
-"https://www.proteo.cj.edu.ro/en/news/jobs",
-"https://www.proteo.cj.edu.ro/en/application/phd",
-"https://www.proteo.cj.edu.ro/en/news/16009"
-],
-"rss": [
-"https://www.proteo.cj.edu.ro/en/rss.xml"
-],
-"sitemap": [
-"https://www.proteo.cj.edu.ro/sitemap.xml"
-],
-"sample": [
-"Protestant Theological Institute of Cluj-Napoca",
-"Protestant Theological Institute of Cluj-Napoca"
 ]
 },
 {
@@ -38629,7 +38285,7 @@
 "ror": "https://ror.org/032cph770",
 "works": 14237,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -38872,50 +38528,6 @@
 ]
 },
 {
-"id": "Rc3845d8e",
-"name": "Salaam University",
-"type": "university",
-"country": "SO",
-"cc": "SO",
-"city": "Mogadishu",
-"url": "http://salaam.edu.so",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I027150",
-"ror": "05g7ez988",
-"wd": null,
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://salaam.edu.so/admissions/apply",
-"scholarship": "https://salaam.edu.so/admissions/scholarships"
-},
-"outlinks": [
-"aaru.edu.jo",
-"bahri.edu.sd",
-"just.edu.so",
-"uskudar.edu.tr"
-],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "6 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [
-"https://salaam.edu.so/admissions/scholarships"
-],
-"rss": [],
-"sitemap": [
-"https://salaam.edu.so/sitemap.xml"
-],
-"sample": [
-"Scholarships & Financial Aid",
-"Doctor of Philosophy in Management and Administration"
-]
-},
-{
 "id": "R7e877073",
 "name": "Sam Ratulangi University",
 "type": "university",
@@ -39042,7 +38654,7 @@
 "ror": "https://ror.org/02rwycx38",
 "works": 3056,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://www.uniroma5.it/master-1-livello",
 "jobs": "https://www.uniroma5.it/google-career-certificates"
@@ -41645,7 +41257,7 @@
 "ror": "00bqgmr50",
 "wd": "Q1488843",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "scholarship": "https://www.sia.gr/en/articles.php?cid=19",
 "admissions": "https://www.sia.gr/en/articles.php?cid=13"
@@ -41658,11 +41270,11 @@
 "quality": 80,
 "listing": [
 "https://www.sia.gr/en/articles.php?cid=19",
+"https://www.sia.gr/en/articles.php?tid=1420",
 "https://www.sia.gr/en/articles.php?tid=1342",
 "https://www.sia.gr/en/articles.php?tid=1273",
-"https://www.sia.gr/en/articles.php?tid=1270",
 "https://www.sia.gr/en/about.php?agid=1&aboutid=4",
-"https://www.sia.gr/en/articles.php?tid=1001"
+"https://www.sia.gr/en/articles.php?tid=1420&page=1"
 ],
 "rss": [],
 "sitemap": [
@@ -41670,7 +41282,7 @@
 ],
 "sample": [
 "Scholarships",
-"Kulturstipendier för konstnärligt utövande"
+"Scholarships Fall Term 2027 / Spring Term 2028 at the Swedish Institute at Athen"
 ]
 },
 {
@@ -42303,6 +41915,43 @@
 "sample": [
 "Athletic Scholarships",
 "Academic Scholarships"
+]
+},
+{
+"id": "R1cd67a1d",
+"name": "Termez branch of Tashkent State Medical University",
+"type": "university",
+"country": "Uzbekistan",
+"cc": "UZ",
+"city": "Termez",
+"url": "https://tashmedunitf.uz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I032955",
+"ror": "03ga2gz64",
+"wd": null,
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+rss",
+"status": "verified",
+"reason": "4 real position(s) extracted at vetting",
+"quality": 80,
+"listing": [],
+"rss": [
+"https://tashmedunitf.uz/feed/",
+"https://tashmedunitf.uz/comments/feed/"
+],
+"sitemap": [
+"https://tashmedunitf.uz/wp-sitemap.xml"
+],
+"sample": [
+"Falsafa doktori (PhD) ilmiy darajasini olish uchun yozilgan dissertatsiya ishi m",
+"Toshkent tibbiyot akdemiyasi Termiz filialida Tayanch Doktarantura (PhD) ga qabu"
 ]
 },
 {
@@ -43172,7 +42821,7 @@
 "ror": "05a66nm37",
 "wd": null,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "admissions": "https://www.unicafuniversity.ac.zm/ready-to-apply/",
 "scholarship": "https://www.unicafuniversity.ac.zm/scholarships/"
@@ -43506,50 +43155,6 @@
 "sample": [
 "Doctorado en Arquitectura y Urbanismo | Universidad Abierta Interamericana",
 "Infraestructura | Universidad Abierta Interamericana"
-]
-},
-{
-"id": "R2dc2a4b3",
-"name": "Universidad Adventista Dominicana",
-"type": "university",
-"country": "DO",
-"cc": "DO",
-"city": "Bonao",
-"url": "https://www.unad.edu.do",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I008196",
-"ror": "03h800j91",
-"wd": "Q5290724",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"jobs": "https://www.unad.edu.do/trabajos/"
-},
-"outlinks": [
-"cad.edu.do",
-"cam.edu.do"
-],
-"js": false,
-"method_used": "adapter+rss",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [
-"https://www.unad.edu.do/trabajos/"
-],
-"rss": [
-"https://www.unad.edu.do/feed/",
-"https://www.unad.edu.do/comments/feed/"
-],
-"sitemap": [
-"https://www.unad.edu.do/wp-sitemap.xml"
-],
-"sample": [
-"Ministro de Educación Superior propone a la UNAD crear programas de doctorado – ",
-"Doctorado en Educación"
 ]
 },
 {
@@ -43972,7 +43577,7 @@
 "ror": "03x653m21",
 "wd": "Q30294142",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [
 "carver.university"
@@ -44691,7 +44296,7 @@
 "ror": "03758j340",
 "wd": "Q6155045",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -44705,8 +44310,8 @@
 "https://www.upb.edu/sitemap.xml"
 ],
 "sample": [
-"UPB | Doctorados - Postgrado y Formación Continua",
-"UPB | Doctorado en Economía y Administración de Empresas con énfasis en Administ"
+"Doctorados",
+"Doctorado en Economía y Administración de Empresas con énfasis en Administración"
 ]
 },
 {
@@ -44829,6 +44434,48 @@
 "sample": [
 "Doctorados con visión internacional e impacto científico",
 "Doctorados para transformar tu liderazgo académico"
+]
+},
+{
+"id": "Rde809e17",
+"name": "Universidad Tecnológica Empresarial de Guayaquil",
+"type": "university",
+"country": "Ecuador",
+"cc": "EC",
+"city": "Guayaquil",
+"url": "https://www.uteg.edu.ec",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I008419",
+"ror": "056srs126",
+"wd": "Q6156695",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"jobs": "https://www.uteg.edu.ec/bolsa-de-empleo/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html+rss",
+"status": "verified",
+"reason": "4 real position(s) extracted at vetting",
+"quality": 80,
+"listing": [
+"https://www.uteg.edu.ec/convocatoriaproyectosinvestigacion/",
+"https://www.uteg.edu.ec/bolsa-de-empleo/"
+],
+"rss": [
+"https://www.uteg.edu.ec/feed/",
+"https://www.uteg.edu.ec/comments/feed/"
+],
+"sitemap": [
+"https://www.uteg.edu.ec/sitemap_index.xml"
+],
+"sample": [
+"Oportunidades de Becas para Maestrías y Doctorados en Alemania",
+"Requisitos de Admisión de Doctorado | Universidad Tecnológica Empresarial de Gua"
 ]
 },
 {
@@ -45005,7 +44652,7 @@
 "ror": "022yres73",
 "wd": "Q7895095",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "jobs": "https://uda.cl/chile-una-economia-que-intenta-recuperarse-pero-enfrenta-dificultades-para-generar-empleo/"
 },
@@ -48009,50 +47656,6 @@
 ]
 },
 {
-"id": "Rf29758e0",
-"name": "University of Sannio",
-"type": "university",
-"country": "Italy",
-"cc": "IT",
-"city": "Benevento",
-"url": "https://unisannio.it",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "openalex",
-"oa": "https://openalex.org/I16337185",
-"ror": "https://ror.org/04vc81p87",
-"works": 10987,
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"graduate": "https://www.unisannio.it/it/articoli/master-2026/2027",
-"scholarship": "https://www.unisannio.it/it/ateneo/crowdfunding/5x1000"
-},
-"outlinks": [],
-"js": false,
-"method_used": "html+rss",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [
-"https://www.unisannio.it/it/ateneo/crowdfunding/5x1000",
-"https://www.unisannio.it/it/articoli/master-2026/2027",
-"https://www.unisannio.it/it/articoli/career-day-2026"
-],
-"rss": [
-"https://www.unisannio.it/it/rss.xml",
-"https://www.unisannio.it/it/bacheca/generale/rss.xml"
-],
-"sitemap": [
-"https://www.unisannio.it/sitemap.xml"
-],
-"sample": [
-"Dottorati di ricerca",
-"Master 2026/2027"
-]
-},
-{
 "id": "Reaea950e",
 "name": "University of Science and Technology of Togo",
 "type": "university",
@@ -48068,7 +47671,7 @@
 "ror": "0454rb348",
 "wd": "Q3011796",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://iaec-university.tg/academic-programs/undergraduate/",
 "admissions": "https://iaec-university.tg/admissions/",
@@ -48099,44 +47702,6 @@
 "sample": [
 "SPECIALLY FOR AFRICAN STUDENTS 50% SCHOLARSHIP FOR 2019/2020 ACADEMIC SESSION",
 "IAEC University gives out 5000 Students Social Entrepreneurship Scholarship"
-]
-},
-{
-"id": "R597db7fc",
-"name": "University of Security Management in Košice",
-"type": "university",
-"country": "Slovakia",
-"cc": "SK",
-"city": "Košice",
-"url": "https://vsbm.sk",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I027076",
-"ror": "054ygw858",
-"wd": "Q29054632",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"graduate": "https://vsbm.sk/MBA.html"
-},
-"outlinks": [],
-"js": false,
-"method_used": "html",
-"status": "verified",
-"reason": "5 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [
-"https://vsbm.sk/MBA.html"
-],
-"rss": [],
-"sitemap": [
-"https://vsbm.sk/sitemap.xml"
-],
-"sample": [
-"VŠBM v Košiciach - Master of Business Administration (MBA)",
-"VŠBM v Košiciach - Master of Laws (LL.M.)"
 ]
 },
 {
@@ -48242,7 +47807,7 @@
 "ror": "01sfz7q36",
 "wd": "Q7896314",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://usa.edu.pk/m-phil-masters-degree-programs/",
 "phd": "https://usa.edu.pk/doctorate-degree-programs/",
@@ -49305,10 +48870,11 @@
 "ror": "03a0zrg31",
 "wd": "Q3551783",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://univ-internationale.com/fr/Master/Droit",
-"phd": "https://univ-internationale.com/fr/content/promotions"
+"phd": "https://univ-internationale.com/fr/content/promotions",
+"jobs": "https://univ-internationale.com/fr/job-fair-pfe-2026"
 },
 "outlinks": [
 "universite-virtuelle.net"
@@ -49320,6 +48886,7 @@
 "quality": 80,
 "listing": [
 "https://univ-internationale.com/fr/content/promotions",
+"https://univ-internationale.com/fr/job-fair-pfe-2026",
 "https://univ-internationale.com/fr/Executive-DBA",
 "https://univ-internationale.com/fr/Master/Droit"
 ],
@@ -50519,50 +50086,6 @@
 ]
 },
 {
-"id": "Rffb33df8",
-"name": "Western Delta University",
-"type": "university",
-"country": "Nigeria",
-"cc": "NG",
-"city": "Asaba",
-"url": "http://www.wdu.edu.ng/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I021958",
-"ror": "05pvbk494",
-"wd": "Q7987775",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://wdu.edu.ng/page/admissions",
-"graduate": "https://wdu.edu.ng/page/undergraduate",
-"scholarship": "https://wdu.edu.ng/page/fees"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html+rss",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [
-"https://wdu.edu.ng/page/fees",
-"https://wdu.edu.ng/page/undergraduate",
-"https://wdu.edu.ng/programmes/PHD-BAD"
-],
-"rss": [
-"https://wdu.edu.ng/feed.xml"
-],
-"sitemap": [
-"https://wdu.edu.ng/sitemap.xml"
-],
-"sample": [
-"Scholarship Opportunities.",
-"Master of Business Administration (MBA)"
-]
-},
-{
 "id": "Rbf6f9b50",
 "name": "Western Governors University",
 "type": "university",
@@ -51342,48 +50865,6 @@
 ]
 },
 {
-"id": "Rd1815ac7",
-"name": "Zambia Catholic University",
-"type": "university",
-"country": "ZM",
-"cc": "ZM",
-"city": "Kalulushi",
-"url": "https://www.zcuniversity.edu.zm/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I033538",
-"ror": "054gnsn02",
-"wd": "Q8065671",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://www.zcuniversity.edu.zm/admissions.html",
-"graduate": "https://www.zcuniversity.edu.zm/PostgraduateStudies.html"
-},
-"outlinks": [
-"elearning.zcuni.edu.zm",
-"zcuni.edu.zm"
-],
-"js": false,
-"method_used": "html",
-"status": "verified",
-"reason": "6 real position(s) extracted at vetting",
-"quality": 80,
-"listing": [
-"https://www.zcuniversity.edu.zm/PostgraduateStudies.html"
-],
-"rss": [],
-"sitemap": [
-"https://www.zcuniversity.edu.zm/sitemap.xml"
-],
-"sample": [
-"Postgraduate Programs",
-"Postgraduate Programs"
-]
-},
-{
 "id": "R4616826b",
 "name": "Zamorano Pan-American Agricultural School",
 "type": "university",
@@ -51483,7 +50964,7 @@
 "ror": "01xprs690",
 "wd": "Q3551694",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "phd": "https://edesh.uasz.sn",
 "graduate": "https://uasz.sn/masters-internationaux/",
@@ -51501,8 +50982,8 @@
 "reason": "4 real position(s) extracted at vetting",
 "quality": 80,
 "listing": [
-"https://uasz.sn/recrutement-chef-du-service-pedagogique-ufr-lashu/",
 "https://uasz.sn/annonce-de-unesco-vacance-dun-poste-de-specialiste-de-programme-sciences-naturelles-base-a-paris-france/",
+"https://uasz.sn/recrutement-chef-du-service-pedagogique-ufr-lashu/",
 "https://uasz.sn/offre-de-stage-assistant-suivi-evaluation-du-cdp-de-luasz/",
 "https://edesh.uasz.sn",
 "https://uasz.sn/appel-a-candidatures-doctorat-2026-2027-ed-esh-uasz/",
@@ -51919,7 +51400,7 @@
 "ror": "0395pak08",
 "wd": "Q4649771",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "jobs": "https://aab-edu.net/qendra-e-karrieres-aab/"
 },
@@ -51932,8 +51413,8 @@
 "reason": "4 real position(s) extracted at vetting",
 "quality": 70,
 "listing": [
-"https://aab-edu.net/fshk-linkplus-tech-career-connect/",
-"https://aab-edu.net/qendra-e-karrieres-aab/"
+"https://aab-edu.net/qendra-e-karrieres-aab/",
+"https://aab-edu.net/qendra-per-karriere-organizon-diskutimin-bankat-2030-duke-formesuar-te-ardhmen-e-financave/"
 ],
 "rss": [],
 "sitemap": [
@@ -52073,42 +51554,6 @@
 "sample": [
 "ASEA-UNINET PhD Summer School in Danang, Vietnam on December 2nd – 3rd, 2016 – A",
 "Renewal of Indonesia-Austria Scholarship Programme – ASEA-UNINET"
-]
-},
-{
-"id": "R85cd6076",
-"name": "AVA – Academy of Visual Arts",
-"type": "university",
-"country": "Slovenia",
-"cc": "SI",
-"city": "Ljubljana",
-"url": "https://www.ava.si",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I027009",
-"ror": "01vnc0w82",
-"wd": "Q12783893",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"graduate": "https://www.ava.si/?page_id=16&lang=en#post-course",
-"admissions": "https://www.ava.si/en/apply/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter",
-"status": "verified",
-"reason": "3 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [],
-"rss": [],
-"sitemap": [],
-"wp": "https://www.ava.si",
-"sample": [
-"Visiting Artist: Sezgin Boynik - AVA",
-"Visiting Artist: Apolonija Šušteršič - AVA"
 ]
 },
 {
@@ -52408,7 +51853,7 @@
 "ror": "024ckfb15",
 "wd": "Q30257232",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "scholarship": "https://www.akademiapz.sk/sk/studium/student/stipendia-pozicky"
 },
@@ -52704,7 +52149,7 @@
 "ror": "023fkcg80",
 "wd": "Q16250182",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "admissions": "https://application.aiu.ac.ke/",
 "scholarship": "https://www.aiu.ac.ke/scholarship/",
@@ -52802,7 +52247,7 @@
 "ror": "02q58a426",
 "wd": "Q4689844",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "jobs": "https://www.africanleadershipacademy.org/careers/",
 "admissions": "https://www.africanleadershipacademy.org/apply"
@@ -53520,49 +52965,6 @@
 "phd": "https://almamater.at/phdphysio/",
 "admissions": "https://almamater.at/application-form-en/"
 }
-},
-{
-"id": "R67b216ba",
-"name": "Almaty Technological University",
-"type": "university",
-"country": "Kazakhstan",
-"cc": "KZ",
-"city": "Almaty",
-"url": "https://atu.edu.kz",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I019415",
-"ror": "01xeb1c73",
-"wd": "Q2399553",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"graduate": "https://atu.edu.kz/kk/welcome/masters-program/",
-"phd": "https://atu.edu.kz/kk/welcome/phd/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://atu.edu.kz/kk/news/atu-da-phd-doktorlaryna-diplomdardy-saltanatty-trde-tabystau-rsimi-tti_1129.html",
-"https://atu.edu.kz/kk/welcome/phd/",
-"https://atu.edu.kz/kk/training/doctorate/",
-"https://atu.edu.kz/kk/degree-programs-phds/",
-"https://atu.edu.kz/kk/welcome/masters-program/"
-],
-"rss": [],
-"sitemap": [
-"https://atu.edu.kz/sitemap.xml"
-],
-"sample": [
-"Докторантура",
-"Докторантура"
-]
 },
 {
 "id": "R1611e4ae",
@@ -55616,7 +55018,7 @@
 "ror": "0297mhz17",
 "wd": "Q10829018",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -57208,7 +56610,7 @@
 "ror": "https://ror.org/049eq0c58",
 "works": 10727,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [
 "intra.utp.edu.pl"
@@ -57923,19 +57325,24 @@
 "ror": "https://ror.org/05sdyjv16",
 "works": 15008,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [
 "krup.edu.pl"
 ],
 "js": false,
-"method_used": "adapter+html",
+"method_used": "adapter+html+rss",
 "status": "verified",
 "reason": "3 real position(s) extracted at vetting",
 "quality": 70,
 "listing": [],
-"rss": [],
-"sitemap": [],
+"rss": [
+"https://uksw.edu.pl/feed/",
+"https://uksw.edu.pl/comments/feed/"
+],
+"sitemap": [
+"https://uksw.edu.pl"
+],
 "wp": "https://uksw.edu.pl",
 "sample": [
 "Wykłady z cyklu Muzea Świata",
@@ -58433,42 +57840,6 @@
 "sample": [
 "Doctoral Studies",
 "Doctoral leave"
-]
-},
-{
-"id": "Rfa46c28a",
-"name": "Center for the Advancement of Natural Discoveries using Light Emission",
-"type": "university",
-"country": "Armenia",
-"cc": "AM",
-"city": "",
-"url": "http://candle.am/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I000262",
-"ror": null,
-"wd": "Q4035562",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"jobs": "https://candle.am/job/",
-"phd": "https://candle.am/defense-of-candidate-phd-dissertations/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [],
-"rss": [],
-"sitemap": [],
-"wp": "https://candle.am",
-"sample": [
-"C enter for the A dvancement of N atural D iscoveries using L ight E mission",
-"C enter for the A dvancement of N atural D iscoveries using L ight E mission"
 ]
 },
 {
@@ -60813,7 +60184,7 @@
 "ror": "01qxhf360",
 "wd": "Q5159001",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "admissions": "https://www.csp.edu/admissions/visit-concordia/",
 "graduate": "https://www.csp.edu/admissions/undergraduate-admissions/meet-your-admissions-counselor/",
@@ -61579,52 +60950,6 @@
 ]
 },
 {
-"id": "R9088eced",
-"name": "DMI St. Eugene University",
-"type": "university",
-"country": "ZM",
-"cc": "ZM",
-"city": "Lusaka",
-"url": "https://www.dmiseu.edu.zm/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I033528",
-"ror": "01z6f4063",
-"wd": "Q25043205",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"phd": "https://www.dmiseu.edu.zm/pg-programmes-fee-structure-zambia.php",
-"graduate": "https://www.dmiseu.edu.zm/civil.php",
-"admissions": "https://www.dmiseu.edu.zm/",
-"jobs": "https://www.dmiseu.edu.zm/career-events-opportunities-zambia.php"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://www.dmiseu.edu.zm/pg-programmes-fee-structure-zambia.php",
-"https://www.dmiseu.edu.zm/career-events-opportunities-zambia.php",
-"https://www.dmiseu.edu.zm/civil.php",
-"https://www.dmiseu.edu.zm/phd-computer-science-zambia.php",
-"https://www.dmiseu.edu.zm/phd-social-work-zambia.php",
-"https://www.dmiseu.edu.zm/phd-commerce-course-in-zambia.php"
-],
-"rss": [],
-"sitemap": [
-"https://www.dmiseu.edu.zm/sitemap.xml"
-],
-"sample": [
-"PhD in Computer Science in Zambia | DMISEU",
-"PhD Social Work Programme in Zambia | DMISEU"
-]
-},
-{
 "id": "R3906b7c7",
 "name": "DSW Ideis University",
 "type": "university",
@@ -61972,7 +61297,7 @@
 "ror": "01g0jya04",
 "wd": "Q5221862",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://www.dah.edu.sa/en/about/Pages/Graduate-Studies-Research-and-Business-Division.aspx",
 "admissions": "https://www.dah.edu.sa/en/admission/Pages/default.aspx",
@@ -62830,52 +62155,6 @@
 "sample": [
 "PhD. Supervisors for Batch 2023 – Dr Bhimrao Ambedkar University, Agra",
 "Research Fellowship Students – Dr Bhimrao Ambedkar University, Agra"
-]
-},
-{
-"id": "R60fea883",
-"name": "Dr. Rajendra Prasad Central Agriculture University",
-"type": "university",
-"country": "India",
-"cc": "IN",
-"city": "Samāstipur",
-"url": "https://www.rpcau.ac.in/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I013803",
-"ror": "0056jkv70",
-"wd": "Q7285978",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://rpcau.ac.in/admission/degree-programme-2019-20/",
-"jobs": "https://rpcau.ac.in/job-opportunities/"
-},
-"outlinks": [
-"irrpcau.inflibnet.ac.in",
-"ugc.ac.in"
-],
-"js": false,
-"method_used": "adapter+html+rss",
-"status": "verified",
-"reason": "3 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://rpcau.ac.in/job-opportunities/",
-"https://rpcau.ac.in/career/"
-],
-"rss": [
-"https://rpcau.ac.in/feed/",
-"https://rpcau.ac.in/comments/feed/"
-],
-"sitemap": [
-"https://rpcau.ac.in/sitemap_index.xml"
-],
-"sample": [
-"Scholarships",
-"PhD Study Material"
 ]
 },
 {
@@ -65607,45 +64886,6 @@
 ]
 },
 {
-"id": "Ra3c80154",
-"name": "Fo Guang University",
-"type": "university",
-"country": "Taiwan",
-"cc": "TW",
-"city": "Yilan",
-"url": "http://website.fgu.edu.tw/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I027816",
-"ror": "046wjy580",
-"wd": "Q5463783",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"graduate": "https://mhydh.fgu.edu.tw/zh_tw/new/news/-%E2%80%9CVenerable-Master-Hsing-Yun-Digital-Humanities%E2%80%9D-Platform-Officially-Launched-%C2%A0-92342352",
-"jobs": "https://website.fgu.edu.tw/zh_tw/announcement/FGU_Job?category%5B%5D=55858f1174700054f300003b&tags%5B%5D=all",
-"admissions": "https://selcourse2.fgu.edu.tw/doc_apply/st_doc_apply_login.aspx"
-},
-"outlinks": [
-"cloud.ncl.edu.tw"
-],
-"js": false,
-"method_used": "html",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [],
-"rss": [],
-"sitemap": [],
-"wp": "https://website.fgu.edu.tw",
-"sample": [
-"Brief Biography of Venerable Master Hsing Yun | Fo Guang University",
-"2026 FGU Overseas Internships | Fo Guang University"
-]
-},
-{
 "id": "R9f9f4098",
 "name": "Fondation Mathématiques Jacques Hadamard",
 "type": "funder",
@@ -65801,44 +65041,6 @@
 "sample": [
 "Forsyth Technical Community Faculty and Staff in First Cohort of Community Colle",
 "Students Prepare for Future Jobs with Tool Kits"
-]
-},
-{
-"id": "Ra90f8ce6",
-"name": "Foundation Blanceflor",
-"type": "funder",
-"country": "Sweden",
-"cc": "SE",
-"city": "",
-"url": "http://blanceflor.se/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "ror",
-"ror": "https://ror.org/0440znq24",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+rss",
-"status": "verified",
-"reason": "3 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://blanceflor.org/scholarship/",
-"https://blanceflor.org/stipendiet/"
-],
-"rss": [
-"https://blanceflor.org/feed/",
-"https://blanceflor.org/comments/feed/"
-],
-"sitemap": [
-"https://blanceflor.org/wp-sitemap.xml"
-],
-"sample": [
-"Scholarship – The Foundation Blanceflor",
-"APPLICATION WINDOW OPEN! – The Foundation Blanceflor"
 ]
 },
 {
@@ -67595,7 +66797,7 @@
 "ror": "04arj7s97",
 "wd": "Q30294356",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "jobs": "https://supdeco.sn/notre-career-center/",
 "graduate": "https://supdeco.sn/nos-centres-de-recherches/",
@@ -68053,7 +67255,7 @@
 "ror": "0033b8372",
 "wd": "Q5643024",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "admissions": "https://hallmark.edu/admissions/",
 "scholarship": "https://hallmark.edu/financial-planning/",
@@ -68063,12 +67265,13 @@
 "hallmarkuniversity.edu"
 ],
 "js": false,
-"method_used": "adapter+html+rss",
+"method_used": "adapter+html",
 "status": "verified",
 "reason": "3 real position(s) extracted at vetting",
 "quality": 70,
 "listing": [
 "https://hallmark.edu/scholarship/",
+"https://hallmark.edu/employer-speaker-series-connecting-students-employers/",
 "http://careers.hallmark.edu/",
 "https://hallmark.edu/financial-planning/"
 ],
@@ -69968,53 +69171,6 @@
 "sample": [
 "Ph.D. (Doctor of Philosophy) (Law)",
 "Ph.D. (Doctor of Philosophy) (Management)"
-]
-},
-{
-"id": "Rbb555458",
-"name": "IMU University",
-"type": "university",
-"country": "Malaysia",
-"cc": "MY",
-"city": "Kuala Lumpur",
-"url": "https://imu.edu.my",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I021374",
-"ror": "04d4wjw61",
-"wd": "Q12712164",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://imu.edu.my/online-admissions-application/",
-"graduate": "https://imu.edu.my/schools/postgraduate-studies/",
-"scholarship": "https://imu.edu.my/admissions/scholarship-bursary/",
-"phd": "https://imu.edu.my/academics/postgraduates/behavioural-and-social-science-phd/",
-"jobs": "https://imu.edu.my/campus-life/career-development/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "html",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://imu.edu.my/admissions/scholarship-bursary/",
-"https://imu.edu.my/academics/postgraduates/behavioural-and-social-science-phd/",
-"https://imu.edu.my/academics/postgraduates/business-and-management-phd/",
-"https://imu.edu.my/academics/postgraduates/health-professions-education-phd/",
-"https://imu.edu.my/academics/postgraduates/medical-and-health-sciences-msc-phd/",
-"https://imu.edu.my/campus-life/career-development/"
-],
-"rss": [],
-"sitemap": [
-"https://imu.edu.my/sitemap.xml"
-],
-"sample": [
-"Scholarship and Bursary",
-"Acupuncture"
 ]
 },
 {
@@ -72676,7 +71832,7 @@
 "ror": "02kwk6c15",
 "wd": null,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "admissions": "http://www.timi.edu/admissions.html",
 "graduate": "http://www.timi.edu/post-graduate-degree-in-management.html",
@@ -74322,7 +73478,7 @@
 "ror": "00xw9d516",
 "wd": "Q6365497",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "jobs": "https://kec.edu.np/career/",
 "admissions": "https://kec.edu.np/admission-introduction/"
@@ -75006,56 +74162,6 @@
 "sample": [
 "Programmes de Masters",
 "Programmes de Masters"
-]
-},
-{
-"id": "R7fd7cffd",
-"name": "Kolegji Dardania",
-"type": "university",
-"country": "XK",
-"cc": "XK",
-"city": "Pristina",
-"url": "http://www.kolegjidardania.com/en",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I033390",
-"ror": "012tyys59",
-"wd": null,
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"graduate": "https://kolegjidardania.com/en/academics/study-programs/",
-"scholarship": "https://kolegjidardania.com/en/academics/scholarships/",
-"admissions": "https://kolegjidardania.com/en/students/how-to-apply/",
-"jobs": "https://kolegjidardania.com/en/students/student-services/career-office/",
-"phd": "https://kolegjidardania.com/en/research-and-collaboration/promotions/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "3 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://kolegjidardania.com/en/academics/scholarships/",
-"https://kolegjidardania.com/en/students/student-services/career-office/",
-"https://kolegjidardania.com/en/research-and-collaboration/promotions/",
-"https://kolegjidardania.com/en/scholarships/",
-"https://kolegjidardania.com/en/career-office/",
-"https://kolegjidardania.com/en/academics/study-programs/"
-],
-"rss": [
-"https://kolegjidardania.com/en/feed/",
-"https://kolegjidardania.com/en/comments/feed/"
-],
-"sitemap": [
-"https://kolegjidardania.com/sitemap.xml"
-],
-"sample": [
-"Bachelor & Master Study Programs",
-"Master of Public Administration"
 ]
 },
 {
@@ -76672,22 +75778,31 @@
 "ror": "04xvp2z22",
 "wd": "Q17008942",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {},
-"outlinks": [],
-"js": true,
-"method_used": "adapter",
+"vetted": "2026-12-25",
+"pages": {
+"admissions": "https://apply.lbef.org/",
+"scholarship": "https://www.lbef.org/blogs/scholarships-in-nepal",
+"graduate": "https://www.lbef.org/mba"
+},
+"outlinks": [
+"apu.edu.my"
+],
+"js": false,
+"method_used": "adapter+html",
 "status": "verified",
 "reason": "4 real position(s) extracted at vetting",
 "quality": 70,
-"listing": [],
+"listing": [
+"https://www.lbef.org/blogs/scholarships-in-nepal",
+"https://www.lbef.org/mba"
+],
 "rss": [],
 "sitemap": [
 "https://www.lbef.org/sitemap.xml"
 ],
 "sample": [
-"Student Scholarship | LBEF College Nepal",
-"Gyandeep Scholarship | LBEF College Nepal"
+"Student Scholarship",
+"Gyandeep Scholarship"
 ]
 },
 {
@@ -77274,7 +76389,7 @@
 "ror": "0352wb750",
 "wd": "Q7055764",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "phd": "https://ku.edu.kz/page/view?id=160"
 },
@@ -77286,8 +76401,7 @@
 "quality": 70,
 "listing": [
 "https://ku.edu.kz/page/view?id=160",
-"https://ku.edu.kz/page/view?id=1213",
-"https://ku.edu.kz/kk/news/13583"
+"https://ku.edu.kz/page/view?id=1213"
 ],
 "rss": [],
 "sitemap": [
@@ -77314,20 +76428,22 @@
 "ror": "01pxptg16",
 "wd": "Q19787384",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "scholarship": "https://minds-africa.org/scholarship-program-for-leadership-development/",
+"phd": "https://minds-africa.org/from-minds-scholar-to-phd-graduate-a-journey-shaped-by-purpose/",
 "jobs": "https://minds-africa.org/?page_id=4378",
 "admissions": "https://scholarship.minds-africa.org/login.php"
 },
 "outlinks": [],
 "js": false,
-"method_used": "adapter+html+rss",
+"method_used": "adapter+html",
 "status": "verified",
 "reason": "3 real position(s) extracted at vetting",
 "quality": 70,
 "listing": [
 "https://minds-africa.org/scholarship-program-for-leadership-development/",
+"https://minds-africa.org/from-minds-scholar-to-phd-graduate-a-journey-shaped-by-purpose/",
 "https://minds-africa.org/scholarship-programme/",
 "https://minds-africa.org/?page_id=4378"
 ],
@@ -81025,45 +80141,6 @@
 ]
 },
 {
-"id": "R3e40c140",
-"name": "Nicolaus Copernicus University",
-"type": "university",
-"country": "Poland",
-"cc": "PL",
-"city": "Torun",
-"url": "https://www.umk.pl",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "openalex",
-"oa": "https://openalex.org/I3019271933",
-"ror": "https://ror.org/0102mm775",
-"works": 50571,
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"scholarship": "https://portal.umk.pl/pl/event/nabory-visegrad-fellowship-krotkoterminowe-stypendia-zagraniczne"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://portal.umk.pl/pl/event/nabory-visegrad-fellowship-krotkoterminowe-stypendia-zagraniczne"
-],
-"rss": [],
-"sitemap": [
-"https://www.umk.pl/sitemap.xml",
-"https://www.umk.pl/en/sitemap.xml"
-],
-"sample": [
-"Directors of the Doctoral Schools",
-"Doctoral Schools"
-]
-},
-{
 "id": "Rc4a0fcbf",
 "name": "Nong Lam University Ho Chi Minh City",
 "type": "university",
@@ -82460,7 +81537,7 @@
 "ror": "00tngcb91",
 "wd": "Q7101371",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "admissions": "https://osucascades.edu/admissions"
 },
@@ -82690,10 +81767,9 @@
 "ror": "03g873n36",
 "wd": "Q7122755",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "admissions": "https://www.pacificu.edu/admissions",
-"scholarship": "https://www.pacificu.edu/magazine/thayer-family-foundation-establishes-veterans-scholarship-pacific",
 "jobs": "https://www.pacificu.edu/directory/finance-administration/human-resources/jobs-pacific"
 },
 "outlinks": [],
@@ -82703,10 +81779,9 @@
 "reason": "4 real position(s) extracted at vetting",
 "quality": 70,
 "listing": [
-"https://www.pacificu.edu/magazine/thayer-family-foundation-establishes-veterans-scholarship-pacific",
 "https://www.pacificu.edu/directory/finance-administration/human-resources/jobs-pacific",
-"https://www.pacificu.edu/announcements/staff-senate-door-decorating-contest-senado-universitario-concurso-de-decoracion-de-puertas",
-"https://www.pacificu.edu/calendar/senior-preview-scholarship-day-person-4"
+"https://www.pacificu.edu/directory/human-resources/jobs-pacific",
+"https://www.pacificu.edu/directory/provost-academic-affairs/scholarship-and-sponsored-projects"
 ],
 "rss": [],
 "sitemap": [
@@ -83309,7 +82384,7 @@
 "ror": "https://ror.org/01v542j61",
 "works": 2097,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [
 "abk.pjwstk.edu.pl",
@@ -86284,7 +85359,7 @@
 "ror": "01y7t5s25",
 "wd": "Q30294794",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "admissions": "https://sdtu.uz/application-process",
 "scholarship": "https://sdtu.uz/tuition-scholarships"
@@ -86750,20 +85825,21 @@
 "ror": "https://ror.org/04swxte59",
 "works": 2046,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "phd": "https://www.ssmeridionale.it/law-and-organizational-studies-for-people-with-disabilty/"
 },
 "outlinks": [],
 "js": false,
-"method_used": "adapter+html+rss",
+"method_used": "adapter+html",
 "status": "verified",
 "reason": "3 real position(s) extracted at vetting",
 "quality": 70,
 "listing": [
 "https://www.ssmeridionale.it/law-and-organizational-studies-for-promotion-of-diversity-and-inclusion-lospd-2/",
 "https://www.ssmeridionale.it/law-and-organizational-studies-for-promotion-of-diversity-and-inlcusion-lospd-assistenti-di-ricerca/",
-"https://www.ssmeridionale.it/law-and-organizational-studies-for-people-with-disabilty/"
+"https://www.ssmeridionale.it/law-and-organizational-studies-for-people-with-disabilty/",
+"https://www.ssmeridionale.it/avcp/42129/"
 ],
 "rss": [
 "https://www.ssmeridionale.it/feed/"
@@ -86792,7 +85868,7 @@
 "ror": "https://ror.org/025602r80",
 "works": 20582,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "phd": "https://www.santannapisa.it/it/formazione/phd",
 "graduate": "https://www.santannapisa.it/it/formazione/master-universitari",
@@ -89075,7 +88151,7 @@
 "ror": "04mvbr723",
 "wd": "Q16900557",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://www.sjuit.ac.tz/postgraduate.php",
 "admissions": "https://www.sjuit.ac.tz/list_of_programes.php"
@@ -89739,7 +88815,7 @@
 "ror": "05ervsk64",
 "wd": null,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://supershineuniversity.net/undergraduate-programs/",
 "phd": "https://supershineuniversity.net/masters-phd-programs/",
@@ -90204,7 +89280,7 @@
 "ror": "015dapv07",
 "wd": "Q2617399",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://www.tgpu.tj/index.php?option=com_content&view=article&id=25&Itemid=39&lang=en",
 "phd": "https://www.tgpu.tj/index.php?option=com_content&view=article&id=1326&Itemid=374&lang=en"
@@ -90606,6 +89682,53 @@
 "sample": [
 "We are Hiring",
 "We are Hiring"
+]
+},
+{
+"id": "R9068fdff",
+"name": "Texila American University Zambia",
+"type": "university",
+"country": "ZM",
+"cc": "ZM",
+"city": "Lusaka",
+"url": "https://tau.edu.zm",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I033553",
+"ror": "01rttah24",
+"wd": "Q29026751",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"admissions": "https://tau.edu.zm/admissions/",
+"scholarship": "https://tau.edu.zm/scholarships/",
+"graduate": "https://tau.edu.zm/pg-program/master-of-public-health-course/",
+"phd": "https://tau.edu.zm/phd-in-public-health/",
+"jobs": "https://tau.edu.zm/employment-opportunities/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "verified",
+"reason": "4 real position(s) extracted at vetting",
+"quality": 70,
+"listing": [
+"https://tau.edu.zm/scholarships/",
+"https://tau.edu.zm/phd-in-public-health/",
+"https://tau.edu.zm/phd-in-management/",
+"https://tau.edu.zm/blog/scholarships-and-bursaries-in-zambia/",
+"https://tau.edu.zm/employment-opportunities/",
+"https://tau.edu.zm/blog/salary-for-a-public-health-workers-in-zambia/"
+],
+"rss": [],
+"sitemap": [
+"https://tau.edu.zm/sitemap_index.xml"
+],
+"sample": [
+"Scholarships and bursaries",
+"PhD in Public Health"
 ]
 },
 {
@@ -91018,58 +90141,6 @@
 "sample": [
 "Scholarships Office Bukas Loan",
 "Scholarship Program"
-]
-},
-{
-"id": "Rf3c126c0",
-"name": "The National University of Malaysia-Qatar",
-"type": "university",
-"country": "Qatar",
-"cc": "QA",
-"city": "Lusail",
-"url": "https://www.ukm.qa",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I025325",
-"ror": "028pwn228",
-"wd": null,
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://ukm.edu.qa/apply-now/",
-"jobs": "https://ukm.edu.qa/career/",
-"graduate": "https://ukm.edu.qa/undergraduate-programmes/",
-"phd": "https://ukm.edu.qa/masters-phd-programmes/",
-"scholarship": "https://ukm.edu.qa/fees-scholarships/"
-},
-"outlinks": [
-"univet.rstheme.com"
-],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "3 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://ukm.edu.qa/career/",
-"https://ukm.edu.qa/masters-phd-programmes/",
-"https://ukm.edu.qa/fees-scholarships/",
-"https://ukm.edu.qa/programs/faculty-of-law-phd/",
-"https://ukm.edu.qa/programs/faculty-of-information-science-and-technology-phd/",
-"https://ukm.edu.qa/programs/faculty-of-engineering-and-built-environment-phd/"
-],
-"rss": [
-"https://ukm.edu.qa/feed/",
-"https://ukm.edu.qa/comments/feed/"
-],
-"sitemap": [
-"https://ukm.edu.qa/wp-sitemap.xml"
-],
-"sample": [
-"Fees & Scholarships",
-"Masters & PhD Programmes"
 ]
 },
 {
@@ -91768,58 +90839,6 @@
 ]
 },
 {
-"id": "R9bd057aa",
-"name": "Transport and Telecommunication Institute",
-"type": "university",
-"country": "Latvia",
-"cc": "LV",
-"city": "Riga",
-"url": "http://www.tsi.lv/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I019824",
-"ror": "01628w679",
-"wd": "Q4201765",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://tsi.lv/future-students/admission/",
-"scholarship": "https://tsi.lv/future-students/loyalty-grants/",
-"jobs": "https://tsi.lv/campus-life/career/",
-"phd": "https://tsi.lv/research/phd/"
-},
-"outlinks": [
-"eng.yuntech.edu.tw",
-"uni-miskolc.hu"
-],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "3 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://tsi.lv/campus-life/career/",
-"https://tsi.lv/research/phd/",
-"https://tsi.lv/business/career-day/",
-"https://tsi.lv/about-us/vacancies/",
-"https://tsi.lv/career-day-2026-overview/",
-"https://tsi.lv/events/will-ai-take-your-job-or-transform-your-career/"
-],
-"rss": [
-"https://tsi.lv/feed/",
-"https://tsi.lv/comments/feed/"
-],
-"sitemap": [
-"https://tsi.lv/sitemap_index.xml"
-],
-"sample": [
-"Amatu konkurss",
-"Scholarships & Discounts"
-]
-},
-{
 "id": "R53ce365d",
 "name": "Transylvania University",
 "type": "university",
@@ -92098,7 +91117,7 @@
 "ror": "042xrxv40",
 "wd": null,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "jobs": "https://turin.uz/career-center/",
 "admissions": "https://qabul.turin.uz/",
@@ -92240,53 +91259,6 @@
 "sample": [
 "Science Intern – Global Innovation Index (GII) | UNCST",
 "ICGEB Fellowship Programme 2027 | UNCST"
-]
-},
-{
-"id": "R7b385960",
-"name": "Ukrainian-American Concordia University",
-"type": "university",
-"country": "Ukraine",
-"cc": "UA",
-"city": "Kyiv",
-"url": "https://www.concordia.edu.ua/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I028042",
-"ror": "03w9qt084",
-"wd": "Q8027214",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://www.concordia.edu.ua/admissions-department/",
-"graduate": "https://www.concordia.edu.ua/admission-for-master-degrees/",
-"phd": "https://www.concordia.edu.ua/admission-for-ph-d-degree/",
-"scholarship": "https://www.concordia.edu.ua/scholarships/",
-"jobs": "https://www.concordia.edu.ua/center-advanced-training/power-in-your-hands-building-a-career/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://www.concordia.edu.ua/scholarships/",
-"https://www.concordia.edu.ua/doctoral-ph-d-program/",
-"https://www.concordia.edu.ua/center-advanced-training/power-in-your-hands-building-a-career/",
-"https://www.concordia.edu.ua/career-counseling/",
-"https://www.concordia.edu.ua/vacancies/",
-"https://www.concordia.edu.ua/2026/01/join-the-course-power-in-your-hands-building-your-career/"
-],
-"rss": [],
-"sitemap": [
-"https://www.concordia.edu.ua/wp-sitemap.xml"
-],
-"sample": [
-"Ukrainian Scholar’s Message to HMC Projects Scholarship Applicants – Concordia U",
-"Selection interviews under the HMC Projects British scholarship program are over"
 ]
 },
 {
@@ -92458,89 +91430,6 @@
 "sample": [
 "Scholarships – The United Methodist University",
 "Master of Divinity (Graduate Program)"
-]
-},
-{
-"id": "R347fa32d",
-"name": "United World College of South East Asia",
-"type": "university",
-"country": "Singapore",
-"cc": "SG",
-"city": "Singapore",
-"url": "https://www.uwcsea.edu.sg",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I026895",
-"ror": "025kf5q07",
-"wd": "Q1784861",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://www.uwcsea.edu.sg/admissions",
-"scholarship": "https://www.uwcsea.edu.sg/admissions/fees-and-scholarships",
-"jobs": "https://www.uwcsea.edu.sg/careers-programme/home"
-},
-"outlinks": [],
-"js": false,
-"method_used": "html",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://www.uwcsea.edu.sg/admissions/fees-and-scholarships",
-"https://www.uwcsea.edu.sg/admissions/fees-and-scholarships/scholarships",
-"https://www.uwcsea.edu.sg/careers-programme/home",
-"https://www.uwcsea.edu.sg/uwcsea-careers",
-"https://www.uwcsea.edu.sg/support-us/our-priorities/our-people/named-scholarships",
-"https://www.uwcsea.edu.sg/careers-programme"
-],
-"rss": [],
-"sitemap": [
-"https://www.uwcsea.edu.sg/sitemap.xml"
-],
-"sample": [
-"Fees and Scholarships",
-"Scholarships at UWC"
-]
-},
-{
-"id": "R3af924e4",
-"name": "Unitelma Sapienza University",
-"type": "university",
-"country": "Italy",
-"cc": "IT",
-"city": "Rome",
-"url": "https://www.unitelmasapienza.it",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "openalex",
-"oa": "https://openalex.org/I4210130905",
-"ror": "https://ror.org/04dfrdm61",
-"works": 1068,
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://www.unitelmasapienza.it/en/students/application/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html+rss",
-"status": "verified",
-"reason": "3 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [],
-"rss": [
-"https://www.unitelmasapienza.it/en/feed/"
-],
-"sitemap": [
-"https://www.unitelmasapienza.it/wp-sitemap.xml"
-],
-"sample": [
-"Fellowships Programme 2022/2023, al via alle candidature",
-"Bando di Ammissione al XXXIX Ciclo del Dottorato Nazionale in Sviluppo Sostenibi"
 ]
 },
 {
@@ -93035,7 +91924,7 @@
 "ror": "02rzpp332",
 "wd": "Q6156432",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "scholarship": "https://www.ucc.mx/becas/"
 },
@@ -93388,44 +92277,6 @@
 "sample": [
 "Doctorados",
 "Admisión en Doctorado"
-]
-},
-{
-"id": "R0e64fadd",
-"name": "Universidad Marista",
-"type": "university",
-"country": "Mexico",
-"cc": "MX",
-"city": "Mexico City",
-"url": "http://umarista.edu.mx/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I020617",
-"ror": "035tcgz88",
-"wd": "Q6156529",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {},
-"outlinks": [],
-"js": false,
-"method_used": "html+rss",
-"status": "verified",
-"reason": "3 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [],
-"rss": [
-"https://umarista.edu.mx/feed/",
-"https://umarista.edu.mx/comments/feed/"
-],
-"sitemap": [
-"https://umarista.edu.mx/sitemap.xml",
-"https://umarista.edu.mx/sitemap.rss"
-],
-"sample": [
-"VIDA ESTUDIANTIL",
-"VIDA ESTUDIANTIL"
 ]
 },
 {
@@ -94104,48 +92955,6 @@
 ]
 },
 {
-"id": "Rde809e17",
-"name": "Universidad Tecnológica Empresarial de Guayaquil",
-"type": "university",
-"country": "Ecuador",
-"cc": "EC",
-"city": "Guayaquil",
-"url": "https://www.uteg.edu.ec",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I008419",
-"ror": "056srs126",
-"wd": "Q6156695",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"jobs": "https://www.uteg.edu.ec/bolsa-de-empleo/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html+rss",
-"status": "verified",
-"reason": "3 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://www.uteg.edu.ec/convocatoriaproyectosinvestigacion/",
-"https://www.uteg.edu.ec/bolsa-de-empleo/"
-],
-"rss": [
-"https://www.uteg.edu.ec/feed/",
-"https://www.uteg.edu.ec/comments/feed/"
-],
-"sitemap": [
-"https://www.uteg.edu.ec/sitemap.xml"
-],
-"sample": [
-"Oportunidades de Becas para Maestrías y Doctorados en Alemania",
-"Lanzamiento Doctorado | Universidad Tecnológica Empresarial de Guayaquil"
-]
-},
-{
 "id": "Rc71251ce",
 "name": "Universidad Técnica \"Luis Vargas Torres\"",
 "type": "university",
@@ -94239,7 +93048,7 @@
 "ror": "014r0rr19",
 "wd": null,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "scholarship": "https://www.univo.edu.sv/unidad-de-becas/"
 },
@@ -94254,6 +93063,8 @@
 "reason": "3 real position(s) extracted at vetting",
 "quality": 70,
 "listing": [
+"https://www.univo.edu.sv/univo-obtiene-el-primer-lugar-en-concurso-academico-nacional-de-competencia/",
+"https://www.univo.edu.sv/univo-obtiene-el-primer-lugar-en-concurso-academico-nacional-de-competencia/#respond",
 "https://www.univo.edu.sv/unidad-de-becas/"
 ],
 "rss": [
@@ -94497,7 +93308,7 @@
 "ror": "03v0qd864",
 "wd": "Q940031",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "scholarship": "https://admision.uandes.cl/becas",
 "phd": "https://www.uandes.cl/investigacion-y-doctorado/doctorados/nuestros-doctorados/#comite"
@@ -95311,7 +94122,7 @@
 "ror": "https://ror.org/00vkhbp60",
 "works": 1139,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://www.uaoceu.es/admision-internacional-de-masteres-y-postgrados",
 "scholarship": "https://www.uaoceu.es/becas-y-ayudas-de-grado"
@@ -95897,7 +94708,7 @@
 "ror": "02yvp6477",
 "wd": "Q25230664",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "http://vrg.univ-batna2.dz/master",
 "scholarship": "https://univ-batna2.dz/language/en/foreign-scholarships/"
@@ -95912,6 +94723,7 @@
 "quality": 70,
 "listing": [
 "https://univ-batna2.dz/language/en/foreign-scholarships/",
+"https://univ-batna2.dz/hungarian-scholarship/",
 "http://vrg.univ-batna2.dz/master"
 ],
 "rss": [
@@ -97947,46 +96759,6 @@
 ]
 },
 {
-"id": "Ra1badbe8",
-"name": "University of Prishtina",
-"type": "university",
-"country": "XK",
-"cc": "XK",
-"city": "Pristina",
-"url": "https://www.uni-pr.edu",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I033393",
-"ror": "05t3p2g92",
-"wd": "Q29659",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"jobs": "https://uni-pr.edu/qendra-per-zhvillim-te-karrieres",
-"graduate": "https://uni-pr.edu/studimet-master"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "4 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://uni-pr.edu/qendra-per-zhvillim-te-karrieres",
-"https://uni-pr.edu/studimet-master"
-],
-"rss": [],
-"sitemap": [
-"https://uni-pr.edu/sitemap.xml"
-],
-"sample": [
-"Doctoral Studies",
-"From UP to the world: mobility and scholarships"
-]
-},
-{
 "id": "Re434bdb5",
 "name": "University of Priština (North Mitrovica)",
 "type": "university",
@@ -98002,7 +96774,7 @@
 "ror": "050p80d78",
 "wd": "Q13527017",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "scholarship": "https://pr.ac.rs/studenti/opste/konkursi-i-stipendije/"
 },
@@ -98018,8 +96790,8 @@
 "https://pr.ac.rs/studenti/opste/konkursi-i-stipendije/",
 "https://pr.ac.rs/studenti/studentski-standard/studentski-krediti-i-stipendije/",
 "https://pr.ac.rs/medjunarodna-saradnja/konkursi-i-stipendije/",
-"https://pr.ac.rs/category/konkursi/konkursi-i-stipendije-studenti/",
-"https://pr.ac.rs/category/konkursi/konkursi-i-stipendije-medjunarodni/"
+"https://pr.ac.rs/category/konkursi/konkursi-i-stipendije-medjunarodni/",
+"https://pr.ac.rs/category/konkursi/konkursi-i-stipendije-studenti/"
 ],
 "rss": [
 "https://pr.ac.rs/feed/",
@@ -98049,7 +96821,7 @@
 "ror": "04w7hre37",
 "wd": "Q7896171",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "jobs": "https://www.uprag.edu/convocatorias/",
 "scholarship": "https://www.uprag.edu/becas-del-fondo-dotal/"
@@ -98364,10 +97136,11 @@
 "ror": "https://ror.org/03pfsnq21",
 "works": 21403,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "phd": "https://www.ur.edu.pl/en/university/the-doctoral-school-",
-"admissions": "https://www.ur.edu.pl/en/incoming-students"
+"admissions": "https://www.ur.edu.pl/en/incoming-students",
+"graduate": "https://www.ur.edu.pl/en/university/news/launch-of-the-master-placements-pilot-project-implemented-by-the-faculty-of-education-and-philosophy-the-faculty-of-philology-and-the-faculty-of-exact-and-technical-sciences-at-the-university-of-rzeszow"
 },
 "outlinks": [],
 "js": false,
@@ -98377,7 +97150,8 @@
 "quality": 70,
 "listing": [
 "https://www.ur.edu.pl/en/university/the-doctoral-school-",
-"https://www.ur.edu.pl/en/university/the-doctoral-school-/rzeszow-university-doctoral-school-recruitment"
+"https://www.ur.edu.pl/en/university/the-doctoral-school-/rzeszow-university-doctoral-school-recruitment",
+"https://www.ur.edu.pl/en/university/news/launch-of-the-master-placements-pilot-project-implemented-by-the-faculty-of-education-and-philosophy-the-faculty-of-philology-and-the-faculty-of-exact-and-technical-sciences-at-the-university-of-rzeszow"
 ],
 "rss": [],
 "sitemap": [
@@ -98429,6 +97203,49 @@
 "sample": [
 "Francis Cardinal George Scholarship - USML",
 "Scholarship Opportunities for Mission Dioceses"
+]
+},
+{
+"id": "Rf29758e0",
+"name": "University of Sannio",
+"type": "university",
+"country": "Italy",
+"cc": "IT",
+"city": "Benevento",
+"url": "https://unisannio.it",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "openalex",
+"oa": "https://openalex.org/I16337185",
+"ror": "https://ror.org/04vc81p87",
+"works": 10987,
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"graduate": "https://www.unisannio.it/it/content/master-universitari",
+"scholarship": "https://www.unisannio.it/it/ateneo/crowdfunding/5x1000"
+},
+"outlinks": [],
+"js": false,
+"method_used": "html+rss",
+"status": "verified",
+"reason": "3 real position(s) extracted at vetting",
+"quality": 70,
+"listing": [
+"https://www.unisannio.it/it/ateneo/crowdfunding/5x1000",
+"https://www.unisannio.it/it/content/master-universitari"
+],
+"rss": [
+"https://www.unisannio.it/it/rss.xml",
+"https://www.unisannio.it/it/bacheca/generale/rss.xml"
+],
+"sitemap": [
+"https://www.unisannio.it/sitemap.xml"
+],
+"sample": [
+"Dottorati di ricerca",
+"Master universitari"
 ]
 },
 {
@@ -98532,7 +97349,7 @@
 "ror": "https://ror.org/01wkb9987",
 "works": 6649,
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [
 "cwn.uph.edu.pl",
@@ -98617,7 +97434,7 @@
 "ror": "05nj7my03",
 "wd": "Q897033",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "admissions": "https://international.uni-sopron.hu/admissions-1",
 "scholarship": "https://international.uni-sopron.hu/stipendium-hungaricum-scholarship"
@@ -99533,7 +98350,7 @@
 "ror": null,
 "wd": "Q140945024",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://univ-eamar.org/formation-a-distance/",
 "admissions": "https://univ-eamar.org/conditions-dadmission/"
@@ -99716,7 +98533,7 @@
 "ror": "02wj89n04",
 "wd": "Q3551417",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "phd": "https://ped.uit.ac.ma/",
 "scholarship": "https://www.uit.ac.ma/bourses/",
@@ -99734,10 +98551,10 @@
 "listing": [
 "https://www.uit.ac.ma/recrutements/",
 "https://www.uit.ac.ma/appels-doffres/",
-"https://www.uit.ac.ma/deuxieme-edition-du-uit-job-fair-forum-de-lexcellence-professionnelle-de-luniversite-ibn-tofail/",
-"https://ped.uit.ac.ma/",
 "https://www.uit.ac.ma/offre-de-formation/",
-"https://www.uit.ac.ma/bourses/"
+"https://www.uit.ac.ma/deuxieme-edition-du-uit-job-fair-forum-de-lexcellence-professionnelle-de-luniversite-ibn-tofail/",
+"https://www.uit.ac.ma/scholarship-opportunities-in-new-york-florida-2027-2028/",
+"https://ped.uit.ac.ma/"
 ],
 "rss": [
 "https://www.uit.ac.ma/feed/"
@@ -99811,7 +98628,7 @@
 "ror": "02vqddp65",
 "wd": "Q30294244",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -103452,51 +102269,6 @@
 ]
 },
 {
-"id": "R39fe559a",
-"name": "École Africaine des Métiers de l'Architecture et de l'Urbanisme",
-"type": "university",
-"country": "TG",
-"cc": "TG",
-"city": "Lomé",
-"url": "http://www.eamau.org",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I027273",
-"ror": "02xyh0e61",
-"wd": "Q3577713",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"admissions": "https://www.eamau.org/?page_id=64",
-"phd": "https://www.eamau.org/?page_id=1134",
-"graduate": "https://www.eamau.org/?page_id=1117"
-},
-"outlinks": [],
-"js": false,
-"method_used": "html+rss",
-"status": "verified",
-"reason": "3 real position(s) extracted at vetting",
-"quality": 70,
-"listing": [
-"https://www.eamau.org/?page_id=1134",
-"https://www.eamau.org/?page_id=1952",
-"https://www.eamau.org/?page_id=1117"
-],
-"rss": [
-"https://www.eamau.org/?feed=rss2",
-"https://www.eamau.org/?feed=comments-rss2"
-],
-"sitemap": [
-"https://www.eamau.org/sitemap.xml"
-],
-"sample": [
-"Formation doctorale",
-"Master de recherche"
-]
-},
-{
 "id": "R84ee823d",
 "name": "École Centrale d'Électronique",
 "type": "university",
@@ -103549,7 +102321,7 @@
 "ror": "02v8m8m62",
 "wd": "Q3578018",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://www.eismv.org/master-sante-publique-veterinaire/",
 "phd": "https://www.eismv.org/formation-doctorale/",
@@ -103563,7 +102335,6 @@
 "quality": 70,
 "listing": [
 "https://www.eismv.org/formation-doctorale/",
-"https://www.eismv.org/",
 "https://www.eismv.org/master-sante-publique-veterinaire/"
 ],
 "rss": [
@@ -104469,7 +103240,7 @@
 "ror": "00zdyy359",
 "wd": "Q6083428",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "scholarship": "https://w2.agu.edu.tr/haberler/8159/AGÜ Öğretim Üyesi Doç. Dr. Burcu Bakır-Güngör, Severo Ochoa Women Researchers Fellowship Programına Seçildi",
 "graduate": "https://w2.agu.edu.tr/haberler/7775/AGÜ’de 2.⁠ ⁠Postgraduate English Language Teaching (PGELT) Konferansı"
@@ -104810,7 +103581,7 @@
 "ror": "0443y6a81",
 "wd": "Q2822379",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "graduate": "https://www.vsvu.sk/en/standard-study/master-studies/?v=8X0Q4WO0",
 "phd": "https://www.vsvu.sk/en/standard-study/doctoral-studies/?v=8X0Q4WO0",
@@ -104825,10 +103596,10 @@
 "quality": 60,
 "listing": [
 "https://www.vsvu.sk/en/standard-study/doctoral-studies/?v=8X0Q4WO0",
-"https://www.vsvu.sk/en/office-for-quality/field-of-study-board-for-doctoral-studies/?v=8X0Q4WO0",
+"https://www.vsvu.sk/en/department-of-quality/field-of-study-board-for-doctoral-studies/?v=8X0Q4WO0",
 "https://www.vsvu.sk/en/admissions/admissions-the-doctoral-studies/?v=LRJ8jJO2",
 "https://www.vsvu.sk/en/official-board/job-offers/?v=VOP0l4OQ",
-"https://www.vsvu.sk/en/events/aOmdyvXl/open-call-studio-at-koliba-for-afad-design-disciplines-291026/",
+"https://www.vsvu.sk/en/events/Y7veB1Ob/open-call-study-stays-abroad-2027-2028-181226/",
 "https://www.vsvu.sk/en/standard-study/master-studies/?v=8X0Q4WO0"
 ],
 "rss": [],
@@ -104838,50 +103609,6 @@
 "sample": [
 "Zoznam študujúcich a ich tém",
 "Študujúci*e v PhD. odbore Vedy o umení a kultúre"
-]
-},
-{
-"id": "R40a31f97",
-"name": "Academy of Medicine",
-"type": "university",
-"country": "Singapore",
-"cc": "SG",
-"city": "Singapore",
-"url": "http://www.ams.edu.sg/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I026880",
-"ror": "00fnk0q46",
-"wd": "Q16058017",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"jobs": "https://www.ams.edu.sg/about-us/career",
-"graduate": "https://www.ams.edu.sg/about-us/past-masters-honorary-fellows"
-},
-"outlinks": [
-"annals.edu.sg"
-],
-"js": false,
-"method_used": "html",
-"status": "verified",
-"reason": "3 real position(s) extracted at vetting",
-"quality": 60,
-"listing": [
-"https://www.ams.edu.sg/about-us/career",
-"https://www.ams.edu.sg/membership/join-the-academy",
-"https://mms.ams.edu.sg/form",
-"https://www.ams.edu.sg/about-us/past-masters-honorary-fellows"
-],
-"rss": [],
-"sitemap": [
-"https://www.ams.edu.sg/sitemap.xml"
-],
-"sample": [
-"Master's Message",
-"Master's Message"
 ]
 },
 {
@@ -106626,7 +105353,7 @@
 "ror": "02dt6ta13",
 "wd": "Q108044059",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "jobs": "https://ual.edu.al/staff-and-careers/",
 "admissions": "https://ual.edu.al/admission-process/",
@@ -106803,7 +105530,7 @@
 "via": "ror",
 "ror": "https://ror.org/005s1m246",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {},
 "outlinks": [],
 "js": false,
@@ -106876,7 +105603,7 @@
 "ror": "03jgjt094",
 "wd": "Q2983704",
 "discovered": "2026-11-22",
-"vetted": "2026-11-22",
+"vetted": "2026-12-25",
 "pages": {
 "scholarship": "https://www.algonquincollege.com/financial-aid/",
 "graduate": "https://www.algonquincollege.com/public-relations/master-event-list/",
@@ -108277,55 +107004,6 @@
 "sample": [
 "Support our PhD Programme",
 "Fellowships"
-]
-},
-{
-"id": "Rcb6fbee9",
-"name": "Arrupe Jesuit University",
-"type": "university",
-"country": "ZW",
-"cc": "ZW",
-"city": "Harare",
-"url": "https://www.aju.ac.zw/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I033560",
-"ror": "00pffe521",
-"wd": "Q22032220",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"jobs": "https://aju.ac.zw/vacancies/",
-"admissions": "https://apply.apps.aju.ac.zw/",
-"scholarship": "https://aju.ac.zw/scholarships/",
-"phd": "https://aju.ac.zw/mphil-phd-in-philosophy-2/",
-"graduate": "https://aju.ac.zw/masters-degree-in-philosophy-2/"
-},
-"outlinks": [],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "2 real position(s) extracted at vetting",
-"quality": 60,
-"listing": [
-"https://aju.ac.zw/vacancies/",
-"https://aju.ac.zw/scholarships/",
-"https://aju.ac.zw/mphil-phd-in-philosophy-2/",
-"https://aju.ac.zw/scholarships",
-"https://aju.ac.zw/masters-degree-in-philosophy-2/"
-],
-"rss": [
-"https://aju.ac.zw/feed/",
-"https://aju.ac.zw/comments/feed/"
-],
-"sitemap": [
-"https://aju.ac.zw/wp-sitemap.xml"
-],
-"sample": [
-"Mphil/PhD. in Philosophy",
-"Masters in Philosophy"
 ]
 },
 {
@@ -111174,69 +109852,6 @@
 "sample": [
 "Graduate Scholarship",
 "Fees, costs and scholarships"
-]
-},
-{
-"id": "R26fef066",
-"name": "Birsa Agricultural University",
-"type": "university",
-"country": "India",
-"cc": "IN",
-"city": "Ranchi",
-"url": "https://www.bauranchi.org/",
-"search": null,
-"method": "auto",
-"active": true,
-"via": "institutions-db",
-"inst": "I013802",
-"ror": "03a7ksb41",
-"wd": "Q13184031",
-"discovered": "2026-11-22",
-"vetted": "2026-11-22",
-"pages": {
-"jobs": "https://bauranchi.org/category/vacancies/",
-"graduate": "https://bauranchi.org/academics-under-graduate-programmes/",
-"phd": "https://bauranchi.org/academics-doctorate-programme/",
-"admissions": "https://bauranchi.org/certificate-diploma-admissions/"
-},
-"outlinks": [
-"egyankosh.ac.in",
-"epgp.inflibnet.ac.in",
-"ess.inflibnet.ac.in",
-"inflibnet.ac.in",
-"jharkhanduniversities.nic.in",
-"krishikosh.egranth.ac.in",
-"ndl.iitkgp.ac.in",
-"nptel.ac.in",
-"pau.edu",
-"shodhganga.inflibnet.ac.in",
-"shodhgangotri.inflibnet.ac.in",
-"vidwan.inflibnet.ac.in",
-"vidyamitra.inflibnet.ac.in"
-],
-"js": false,
-"method_used": "adapter+html",
-"status": "verified",
-"reason": "2 real position(s) extracted at vetting",
-"quality": 60,
-"listing": [
-"https://bauranchi.org/category/vacancies/",
-"https://bauranchi.org/academics-doctorate-programme/",
-"https://bauranchi.org/doctorate-programme/",
-"https://bauranchi.org/advertisement-for-recruitment-of-contractual-posts-under-jharkhand-state-horticulture-promotion-society-jshps-department-of-agriculture-animal-husbandry-cooperative-government-of-jharkhand-vid/",
-"https://bauranchi.org/vacancies/",
-"https://bauranchi.org/semester-calendar-pg-phd/"
-],
-"rss": [
-"https://bauranchi.org/feed/",
-"https://bauranchi.org/comments/feed/"
-],
-"sitemap": [
-"https://bauranchi.org/wp-sitemap.xml"
-],
-"sample": [
-"2020-2021 Fulbright-Nehru and other Fulbright Fellowships for Indian Citizens",
-"Counselling for Admission to Doctoral Degree Programme for The Session 2020-2021"
 ]
 },
 {
@@ -130353,6 +128968,53 @@
 "sample": [
 "Corsi di Dottorato | IMT",
 "Master universitari di I e II livello | IMT"
+]
+},
+{
+"id": "Rbb555458",
+"name": "IMU University",
+"type": "university",
+"country": "Malaysia",
+"cc": "MY",
+"city": "Kuala Lumpur",
+"url": "https://imu.edu.my",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I021374",
+"ror": "04d4wjw61",
+"wd": "Q12712164",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"admissions": "https://imu.edu.my/online-admissions-application/",
+"graduate": "https://imu.edu.my/schools/postgraduate-studies/",
+"scholarship": "https://imu.edu.my/admissions/scholarship-bursary/",
+"phd": "https://imu.edu.my/academics/postgraduates/behavioural-and-social-science-phd/",
+"jobs": "https://imu.edu.my/campus-life/career-development/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "verified",
+"reason": "3 real position(s) extracted at vetting",
+"quality": 60,
+"listing": [
+"https://imu.edu.my/admissions/scholarship-bursary/",
+"https://imu.edu.my/academics/postgraduates/behavioural-and-social-science-phd/",
+"https://imu.edu.my/academics/postgraduates/business-and-management-phd/",
+"https://imu.edu.my/academics/postgraduates/health-professions-education-phd/",
+"https://imu.edu.my/academics/postgraduates/medical-and-health-sciences-msc-phd/",
+"https://imu.edu.my/campus-life/career-development/"
+],
+"rss": [],
+"sitemap": [
+"https://imu.edu.my/sitemap.xml"
+],
+"sample": [
+"Acupuncture",
+"Analytical and Pharmaceutical Chemistry"
 ]
 },
 {
@@ -155159,6 +153821,49 @@
 "sample": [
 "2020 Scientific Retreat- Welcome & Opening Remarks | PCF",
 "2021 Scientific Retreat- Welcome & Opening Remarks | Prostate Cancer Foundation"
+]
+},
+{
+"id": "Rc7f344e0",
+"name": "Protestant Theological Institute of Cluj-Napoca",
+"type": "university",
+"country": "Romania",
+"cc": "RO",
+"city": "Cluj-Napoca",
+"url": "http://www.proteo.cj.edu.ro/en",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I025377",
+"ror": "01hb90y08",
+"wd": "Q532460",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"jobs": "https://www.proteo.cj.edu.ro/en/news/jobs",
+"admissions": "https://www.proteo.cj.edu.ro/en/application",
+"phd": "https://www.proteo.cj.edu.ro/en/application/phd"
+},
+"outlinks": [],
+"js": false,
+"method_used": "html+rss",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 60,
+"listing": [
+"https://www.proteo.cj.edu.ro/en/news/jobs",
+"https://www.proteo.cj.edu.ro/en/application/phd"
+],
+"rss": [
+"https://www.proteo.cj.edu.ro/en/rss.xml"
+],
+"sitemap": [
+"https://www.proteo.cj.edu.ro/sitemap.xml"
+],
+"sample": [
+"Protestant Theological Institute of Cluj-Napoca",
+"Protestant Theological Institute of Cluj-Napoca"
 ]
 },
 {
@@ -182981,6 +181686,51 @@
 ]
 },
 {
+"id": "R39fe559a",
+"name": "École Africaine des Métiers de l'Architecture et de l'Urbanisme",
+"type": "university",
+"country": "TG",
+"cc": "TG",
+"city": "Lomé",
+"url": "http://www.eamau.org",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I027273",
+"ror": "02xyh0e61",
+"wd": "Q3577713",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"admissions": "https://www.eamau.org/?page_id=64",
+"phd": "https://www.eamau.org/?page_id=1134",
+"graduate": "https://www.eamau.org/?page_id=1117"
+},
+"outlinks": [],
+"js": false,
+"method_used": "html+rss",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 60,
+"listing": [
+"https://www.eamau.org/?page_id=1134",
+"https://www.eamau.org/?page_id=1952",
+"https://www.eamau.org/?page_id=1117"
+],
+"rss": [
+"https://www.eamau.org/?feed=rss2",
+"https://www.eamau.org/?feed=comments-rss2"
+],
+"sitemap": [
+"https://www.eamau.org/sitemap.xml"
+],
+"sample": [
+"Formation doctorale",
+"Master de recherche"
+]
+},
+{
 "id": "Rcc06c04b",
 "name": "École Centrale de Lyon",
 "type": "university",
@@ -184894,6 +183644,40 @@
 ],
 "sample": [
 "Affiliated and Associated Societies"
+]
+},
+{
+"id": "R40a31f97",
+"name": "Academy of Medicine",
+"type": "university",
+"country": "Singapore",
+"cc": "SG",
+"city": "Singapore",
+"url": "http://www.ams.edu.sg/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I026880",
+"ror": "00fnk0q46",
+"wd": "Q16058017",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [],
+"rss": [],
+"sitemap": [
+"https://www.ams.edu.sg/sitemap.xml"
+],
+"sample": [
+"Master's Message",
+"Master's Message"
 ]
 },
 {
@@ -227913,6 +226697,53 @@
 ],
 "sample": [
 "Financial Assistance/ Scholarship"
+]
+},
+{
+"id": "R6df0aae2",
+"name": "Information and Communications University",
+"type": "university",
+"country": "ZM",
+"cc": "ZM",
+"city": "Lusaka",
+"url": "https://icuzambia.net",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I033542",
+"ror": "0011vmg97",
+"wd": null,
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"jobs": "https://workspace.icu.ac.zm",
+"admissions": "https://admissions.icu.ac.zm",
+"scholarship": "https://icu.ac.zm/admissions/scholarships-and-financial-aid",
+"graduate": "https://icu.ac.zm/academics/undergraduate"
+},
+"outlinks": [
+"kaist.ac.kr",
+"multiresearch.net"
+],
+"js": true,
+"method_used": "html",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [
+"https://icu.ac.zm/admissions/scholarships-and-financial-aid",
+"https://workspace.icu.ac.zm",
+"https://icu.ac.zm/academics/short-courses",
+"https://icu.ac.zm/academics/undergraduate"
+],
+"rss": [],
+"sitemap": [
+"https://icu.ac.zm/sitemap.xml"
+],
+"sample": [
+"Scholarships & Financial Aid",
+"Postgraduate Programs"
 ]
 },
 {
@@ -286965,6 +285796,43 @@
 ]
 },
 {
+"id": "R3af924e4",
+"name": "Unitelma Sapienza University",
+"type": "university",
+"country": "Italy",
+"cc": "IT",
+"city": "Rome",
+"url": "https://www.unitelmasapienza.it",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "openalex",
+"oa": "https://openalex.org/I4210130905",
+"ror": "https://ror.org/04dfrdm61",
+"works": 1068,
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"admissions": "https://www.unitelmasapienza.it/en/students/application/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "html+rss",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [],
+"rss": [
+"https://www.unitelmasapienza.it/en/feed/"
+],
+"sitemap": [
+"https://www.unitelmasapienza.it/wp-sitemap.xml"
+],
+"sample": [
+"Curricular Internship | UnitelmaSapienza"
+]
+},
+{
 "id": "R1ac3d8fa",
 "name": "Universal College of Learning",
 "type": "university",
@@ -288844,6 +287712,43 @@
 ],
 "sample": [
 "Quién es el biólogo que estudió el mar durante décadas y lo pinta"
+]
+},
+{
+"id": "R0e64fadd",
+"name": "Universidad Marista",
+"type": "university",
+"country": "Mexico",
+"cc": "MX",
+"city": "Mexico City",
+"url": "http://umarista.edu.mx/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I020617",
+"ror": "035tcgz88",
+"wd": "Q6156529",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "html+rss",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [],
+"rss": [
+"https://umarista.edu.mx/feed/",
+"https://umarista.edu.mx/comments/feed/"
+],
+"sitemap": [
+"https://umarista.edu.mx/sitemap.xml",
+"https://umarista.edu.mx/sitemap.rss"
+],
+"sample": [
+"La investigación jurídica como motor de cambio social: un ejemplo desde el Docto"
 ]
 },
 {
@@ -300906,6 +299811,46 @@
 "sample": [
 "UPEI Recruitment Events",
 "$10 million in student scholarships and awards!"
+]
+},
+{
+"id": "Ra1badbe8",
+"name": "University of Prishtina",
+"type": "university",
+"country": "XK",
+"cc": "XK",
+"city": "Pristina",
+"url": "https://www.uni-pr.edu",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I033393",
+"ror": "05t3p2g92",
+"wd": "Q29659",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"jobs": "https://uni-pr.edu/qendra-per-zhvillim-te-karrieres",
+"graduate": "https://uni-pr.edu/studimet-master"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "verified",
+"reason": "2 real position(s) extracted at vetting",
+"quality": 50,
+"listing": [
+"https://uni-pr.edu/qendra-per-zhvillim-te-karrieres",
+"https://uni-pr.edu/studimet-master"
+],
+"rss": [],
+"sitemap": [
+"https://uni-pr.edu/sitemap.xml"
+],
+"sample": [
+"Doctoral Studies",
+"From UP to the world: mobility and scholarships"
 ]
 },
 {
@@ -323051,6 +321996,46 @@
 ],
 "sample": [
 "Build meaningful AI with CAIR-Nepal."
+]
+},
+{
+"id": "Rfa46c28a",
+"name": "Center for the Advancement of Natural Discoveries using Light Emission",
+"type": "university",
+"country": "Armenia",
+"cc": "AM",
+"city": "",
+"url": "http://candle.am/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I000262",
+"ror": null,
+"wd": "Q4035562",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"jobs": "https://candle.am/job/",
+"phd": "https://candle.am/defense-of-candidate-phd-dissertations/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "verified",
+"reason": "1 real position(s) extracted at vetting",
+"quality": 40,
+"listing": [
+"https://candle.am/job/",
+"https://candle.am/defense-of-candidate-phd-dissertations/"
+],
+"rss": [],
+"sitemap": [
+"https://candle.am/sitemap.xml"
+],
+"wp": "https://candle.am",
+"sample": [
+"C enter for the A dvancement of N atural D iscoveries using L ight E mission"
 ]
 },
 {
@@ -411100,6 +410085,53 @@
 ],
 "sitemap": [
 "https://alfa.edu.rs/sitemap.xml"
+]
+},
+{
+"id": "R3e8fae72",
+"name": "Alfa University College",
+"type": "university",
+"country": "Malaysia",
+"cc": "MY",
+"city": "Subang Jaya",
+"url": "https://alfa.edu.my",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I021383",
+"ror": "01qz28660",
+"wd": "Q16250609",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"admissions": "https://alfa.edu.my/apply-now/",
+"jobs": "https://alfa.edu.my/career/",
+"graduate": "https://alfa.edu.my/programmes/#masters",
+"phd": "https://alfa.edu.my/programmes/#phd"
+},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://alfa.edu.my/career/",
+"https://alfa.edu.my/can-you-really-build-a-career-out-of-good-taste-study-interior-design-at-alfa-university-college/",
+"https://alfa.edu.my/programmes/#phd",
+"https://alfa.edu.my/programmes/#masters"
+],
+"rss": [
+"https://alfa.edu.my/feed/",
+"https://alfa.edu.my/comments/feed/"
+],
+"sitemap": [
+"https://alfa.edu.my/sitemap.xml"
+],
+"sample": [
+"Doctor Of Philosophy (PhD) in Education – ALFA University College (AUC)",
+"Doctor Of Philosophy (PhD) in Management – ALFA University College (AUC)"
 ]
 },
 {
@@ -653611,6 +652643,53 @@
 ]
 },
 {
+"id": "R7b385960",
+"name": "Ukrainian-American Concordia University",
+"type": "university",
+"country": "Ukraine",
+"cc": "UA",
+"city": "Kyiv",
+"url": "https://www.concordia.edu.ua/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I028042",
+"ror": "03w9qt084",
+"wd": "Q8027214",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"admissions": "https://www.concordia.edu.ua/admissions-department/",
+"graduate": "https://www.concordia.edu.ua/admission-for-master-degrees/",
+"phd": "https://www.concordia.edu.ua/admission-for-ph-d-degree/",
+"scholarship": "https://www.concordia.edu.ua/scholarships/",
+"jobs": "https://www.concordia.edu.ua/center-advanced-training/power-in-your-hands-building-a-career/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "unverified",
+"reason": "listing page found but no current position could be extracted",
+"quality": 10,
+"listing": [
+"https://www.concordia.edu.ua/scholarships/",
+"https://www.concordia.edu.ua/doctoral-ph-d-program/",
+"https://www.concordia.edu.ua/center-advanced-training/power-in-your-hands-building-a-career/",
+"https://www.concordia.edu.ua/career-counseling/",
+"https://www.concordia.edu.ua/vacancies/",
+"https://www.concordia.edu.ua/2026/01/join-the-course-power-in-your-hands-building-your-career/"
+],
+"rss": [],
+"sitemap": [
+"https://www.concordia.edu.ua/wp-sitemap.xml"
+],
+"sample": [
+"Ukrainian Scholar’s Message to HMC Projects Scholarship Applicants – Concordia U",
+"Selection interviews under the HMC Projects British scholarship program are over"
+]
+},
+{
 "id": "R817abd25",
 "name": "Ulsan College",
 "type": "university",
@@ -707557,6 +706636,42 @@
 "quality": 0
 },
 {
+"id": "R85cd6076",
+"name": "AVA – Academy of Visual Arts",
+"type": "university",
+"country": "Slovenia",
+"cc": "SI",
+"city": "Ljubljana",
+"url": "https://www.ava.si",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I027009",
+"ror": "01vnc0w82",
+"wd": "Q12783893",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"graduate": "https://www.ava.si/?page_id=16&lang=en#post-course",
+"admissions": "https://www.ava.si/en/apply/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='www.ava.si', port=443): Max retries exceeded with url:",
+"quality": 0,
+"listing": [],
+"rss": [],
+"sitemap": [],
+"wp": "https://www.ava.si",
+"sample": [
+"Visiting Artist: Sezgin Boynik - AVA",
+"Visiting Artist: Apolonija Šušteršič - AVA"
+]
+},
+{
 "id": "R390327d9",
 "name": "AVM Faculdade Integrada",
 "type": "university",
@@ -712401,6 +711516,39 @@
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
+},
+{
+"id": "R21ac7609",
+"name": "Agribusiness Teaching Center",
+"type": "university",
+"country": "Armenia",
+"cc": "AM",
+"city": "",
+"url": "https://icare.am/atc/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I000261",
+"ror": null,
+"wd": "Q3648598",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"listing": [],
+"rss": [],
+"sitemap": [],
+"wp": "https://icare.am",
+"sample": [
+"Operations Management Using Solver – ICARE",
+"Quantitative Tools for Marketing Professionals – ICARE"
+]
 },
 {
 "id": "R07930e6a",
@@ -718774,6 +717922,46 @@
 "rss": [],
 "sitemap": [
 "https://ageu.edu.kz/sitemap.xml"
+]
+},
+{
+"id": "R67b216ba",
+"name": "Almaty Technological University",
+"type": "university",
+"country": "Kazakhstan",
+"cc": "KZ",
+"city": "Almaty",
+"url": "https://atu.edu.kz",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I019415",
+"ror": "01xeb1c73",
+"wd": "Q2399553",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"listing": [
+"https://atu.edu.kz/kk/news/atu-da-phd-doktorlaryna-diplomdardy-saltanatty-trde-tabystau-rsimi-tti_1129.html",
+"https://atu.edu.kz/kk/welcome/phd/",
+"https://atu.edu.kz/kk/training/doctorate/",
+"https://atu.edu.kz/kk/degree-programs-phds/",
+"https://atu.edu.kz/kk/welcome/masters-program/"
+],
+"rss": [],
+"sitemap": [
+"https://atu.edu.kz/sitemap.xml"
+],
+"sample": [
+"Докторантура",
+"Докторантура"
 ]
 },
 {
@@ -725380,6 +724568,55 @@
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
+},
+{
+"id": "Rcb6fbee9",
+"name": "Arrupe Jesuit University",
+"type": "university",
+"country": "ZW",
+"cc": "ZW",
+"city": "Harare",
+"url": "https://www.aju.ac.zw/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I033560",
+"ror": "00pffe521",
+"wd": "Q22032220",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"jobs": "https://aju.ac.zw/vacancies/",
+"admissions": "https://apply.apps.aju.ac.zw/",
+"scholarship": "https://aju.ac.zw/scholarships/",
+"phd": "https://aju.ac.zw/mphil-phd-in-philosophy-2/",
+"graduate": "https://aju.ac.zw/masters-degree-in-philosophy-2/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='www.aju.ac.zw', port=443): Max retries exceeded with u",
+"quality": 0,
+"listing": [
+"https://aju.ac.zw/vacancies/",
+"https://aju.ac.zw/scholarships/",
+"https://aju.ac.zw/mphil-phd-in-philosophy-2/",
+"https://aju.ac.zw/scholarships",
+"https://aju.ac.zw/masters-degree-in-philosophy-2/"
+],
+"rss": [
+"https://aju.ac.zw/feed/",
+"https://aju.ac.zw/comments/feed/"
+],
+"sitemap": [
+"https://aju.ac.zw/wp-sitemap.xml"
+],
+"sample": [
+"Mphil/PhD. in Philosophy",
+"Masters in Philosophy"
+]
 },
 {
 "id": "R9795b838",
@@ -739742,6 +738979,50 @@
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
+},
+{
+"id": "R26fef066",
+"name": "Birsa Agricultural University",
+"type": "university",
+"country": "India",
+"cc": "IN",
+"city": "Ranchi",
+"url": "https://www.bauranchi.org/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I013802",
+"ror": "03a7ksb41",
+"wd": "Q13184031",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"listing": [
+"https://bauranchi.org/category/vacancies/",
+"https://bauranchi.org/academics-doctorate-programme/",
+"https://bauranchi.org/doctorate-programme/",
+"https://bauranchi.org/advertisement-for-recruitment-of-contractual-posts-under-jharkhand-state-horticulture-promotion-society-jshps-department-of-agriculture-animal-husbandry-cooperative-government-of-jharkhand-vid/",
+"https://bauranchi.org/vacancies/",
+"https://bauranchi.org/semester-calendar-pg-phd/"
+],
+"rss": [
+"https://bauranchi.org/feed/",
+"https://bauranchi.org/comments/feed/"
+],
+"sitemap": [
+"https://bauranchi.org/wp-sitemap.xml"
+],
+"sample": [
+"2020-2021 Fulbright-Nehru and other Fulbright Fellowships for Indian Citizens",
+"Counselling for Admission to Doctoral Degree Programme for The Session 2020-2021"
+]
 },
 {
 "id": "R5ac415d9",
@@ -773489,6 +772770,47 @@
 "quality": 0
 },
 {
+"id": "R9088eced",
+"name": "DMI St. Eugene University",
+"type": "university",
+"country": "ZM",
+"cc": "ZM",
+"city": "Lusaka",
+"url": "https://www.dmiseu.edu.zm/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I033528",
+"ror": "01z6f4063",
+"wd": "Q25043205",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"listing": [
+"https://www.dmiseu.edu.zm/pg-programmes-fee-structure-zambia.php",
+"https://www.dmiseu.edu.zm/career-events-opportunities-zambia.php",
+"https://www.dmiseu.edu.zm/civil.php",
+"https://www.dmiseu.edu.zm/phd-computer-science-zambia.php",
+"https://www.dmiseu.edu.zm/phd-social-work-zambia.php",
+"https://www.dmiseu.edu.zm/phd-commerce-course-in-zambia.php"
+],
+"rss": [],
+"sitemap": [
+"https://www.dmiseu.edu.zm/sitemap.xml"
+],
+"sample": [
+"PhD in Computer Science in Zambia | DMISEU",
+"PhD Social Work Programme in Zambia | DMISEU"
+]
+},
+{
 "id": "R54c7c445",
 "name": "DMI-St. John the Baptist University",
 "type": "university",
@@ -781017,6 +780339,46 @@
 "quality": 0
 },
 {
+"id": "R60fea883",
+"name": "Dr. Rajendra Prasad Central Agriculture University",
+"type": "university",
+"country": "India",
+"cc": "IN",
+"city": "Samāstipur",
+"url": "https://www.rpcau.ac.in/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I013803",
+"ror": "0056jkv70",
+"wd": "Q7285978",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"listing": [
+"https://rpcau.ac.in/job-opportunities/",
+"https://rpcau.ac.in/career/"
+],
+"rss": [
+"https://rpcau.ac.in/feed/",
+"https://rpcau.ac.in/comments/feed/"
+],
+"sitemap": [
+"https://rpcau.ac.in/sitemap_index.xml"
+],
+"sample": [
+"Scholarships",
+"PhD Study Material"
+]
+},
+{
 "id": "R6eb34534",
 "name": "Dr. Rajendra Prasad Government Medical College",
 "type": "university",
@@ -783248,6 +782610,46 @@
 "status": "unreachable",
 "reason": "HTTP 404",
 "quality": 0
+},
+{
+"id": "R1ef07b0a",
+"name": "Eastern and Southern African Management Institute",
+"type": "university",
+"country": "TZ",
+"cc": "TZ",
+"city": "Arusha",
+"url": "http://www.esami-africa.org/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I027980",
+"ror": "0276bwh55",
+"wd": "Q5330584",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"listing": [
+"https://esami-africa.org/esami-ghu-doctoral-programme/",
+"https://esami-africa.org/procurement",
+"https://esami-africa.org/masters-programmes/"
+],
+"rss": [
+"https://esami-africa.org/feed/"
+],
+"sitemap": [
+"https://esami-africa.org/sitemap_index.xml"
+],
+"sample": [
+"ESAMI – GHU Doctoral Programme",
+"Masters Programmes"
+]
 },
 {
 "id": "R0cf354cf",
@@ -794831,6 +794233,45 @@
 "quality": 0
 },
 {
+"id": "Ra3c80154",
+"name": "Fo Guang University",
+"type": "university",
+"country": "Taiwan",
+"cc": "TW",
+"city": "Yilan",
+"url": "http://website.fgu.edu.tw/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I027816",
+"ror": "046wjy580",
+"wd": "Q5463783",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"graduate": "https://mhydh.fgu.edu.tw/zh_tw/new/news/-%E2%80%9CVenerable-Master-Hsing-Yun-Digital-Humanities%E2%80%9D-Platform-Officially-Launched-%C2%A0-92342352",
+"jobs": "https://website.fgu.edu.tw/zh_tw/announcement/FGU_Job?category%5B%5D=55858f1174700054f300003b&tags%5B%5D=all",
+"admissions": "https://selcourse2.fgu.edu.tw/doc_apply/st_doc_apply_login.aspx"
+},
+"outlinks": [
+"cloud.ncl.edu.tw"
+],
+"js": false,
+"method_used": "html",
+"status": "unreachable",
+"reason": "HTTPConnectionPool(host='website.fgu.edu.tw', port=80): Max retries exceeded wit",
+"quality": 0,
+"listing": [],
+"rss": [],
+"sitemap": [],
+"wp": "https://website.fgu.edu.tw",
+"sample": [
+"Brief Biography of Venerable Master Hsing Yun | Fo Guang University",
+"2026 FGU Overseas Internships | Fo Guang University"
+]
+},
+{
 "id": "R576888b6",
 "name": "Folha (Brazil)",
 "type": "funder",
@@ -796506,6 +795947,44 @@
 "status": "unreachable",
 "reason": "HTTP 403",
 "quality": 0
+},
+{
+"id": "Ra90f8ce6",
+"name": "Foundation Blanceflor",
+"type": "funder",
+"country": "Sweden",
+"cc": "SE",
+"city": "",
+"url": "http://blanceflor.se/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "ror",
+"ror": "https://ror.org/0440znq24",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"listing": [
+"https://blanceflor.org/scholarship/",
+"https://blanceflor.org/stipendiet/"
+],
+"rss": [
+"https://blanceflor.org/feed/",
+"https://blanceflor.org/comments/feed/"
+],
+"sitemap": [
+"https://blanceflor.org/wp-sitemap.xml"
+],
+"sample": [
+"Scholarship – The Foundation Blanceflor",
+"APPLICATION WINDOW OPEN! – The Foundation Blanceflor"
+]
 },
 {
 "id": "R1fd54df1",
@@ -840667,6 +840146,44 @@
 "quality": 0
 },
 {
+"id": "Rbd2654cc",
+"name": "Institut Privé de Gestion Institut Supérieur de Technologie Industrielle",
+"type": "university",
+"country": "SN",
+"cc": "SN",
+"city": "Dakar",
+"url": "http://www.ipg-isti.com/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I027114",
+"ror": "01px61q40",
+"wd": "Q30294413",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"listing": [
+"https://ipg-isti.com/recruteurs",
+"https://ipg-isti.com/habilitation.php",
+"https://ipg-isti.com/formations.php"
+],
+"rss": [],
+"sitemap": [
+"https://ipg-isti.com/sitemap.xml"
+],
+"sample": [
+"Master Administration des Affaires",
+"Master Banque & Ingénierie Financière"
+]
+},
+{
 "id": "R6fbeeb3e",
 "name": "Institut Protestant de Théologie",
 "type": "university",
@@ -849109,6 +848626,27 @@
 "vetted": "2026-12-11",
 "status": "unreachable",
 "reason": "HTTPConnectionPool(host='kirensky.ru', port=80): Max retries exceeded with url: ",
+"quality": 0
+},
+{
+"id": "R5a5316f0",
+"name": "Institute of Physics and Technology",
+"type": "institute",
+"country": "MN",
+"cc": "MN",
+"city": "Ulaanbaatar",
+"url": "http://www.ipt.ac.mn/index.php?lang=en",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "openalex",
+"oa": "https://openalex.org/I4210098491",
+"ror": "https://ror.org/00ypx0z29",
+"works": 1001,
+"discovered": "2026-12-25",
+"vetted": "2026-12-25",
+"status": "unreachable",
+"reason": "HTTP 404",
 "quality": 0
 },
 {
@@ -880285,6 +879823,56 @@
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
+},
+{
+"id": "R7fd7cffd",
+"name": "Kolegji Dardania",
+"type": "university",
+"country": "XK",
+"cc": "XK",
+"city": "Pristina",
+"url": "http://www.kolegjidardania.com/en",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I033390",
+"ror": "012tyys59",
+"wd": null,
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"graduate": "https://kolegjidardania.com/en/academics/study-programs/",
+"scholarship": "https://kolegjidardania.com/en/academics/scholarships/",
+"admissions": "https://kolegjidardania.com/en/students/how-to-apply/",
+"jobs": "https://kolegjidardania.com/en/students/student-services/career-office/",
+"phd": "https://kolegjidardania.com/en/research-and-collaboration/promotions/"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "unreachable",
+"reason": "HTTPConnectionPool(host='www.kolegjidardania.com', port=80): Max retries exceede",
+"quality": 0,
+"listing": [
+"https://kolegjidardania.com/en/academics/scholarships/",
+"https://kolegjidardania.com/en/students/student-services/career-office/",
+"https://kolegjidardania.com/en/research-and-collaboration/promotions/",
+"https://kolegjidardania.com/en/scholarships/",
+"https://kolegjidardania.com/en/career-office/",
+"https://kolegjidardania.com/en/academics/study-programs/"
+],
+"rss": [
+"https://kolegjidardania.com/en/feed/",
+"https://kolegjidardania.com/en/comments/feed/"
+],
+"sitemap": [
+"https://kolegjidardania.com/sitemap.xml"
+],
+"sample": [
+"Bachelor & Master Study Programs",
+"Master of Public Administration"
+]
 },
 {
 "id": "R35274b09",
@@ -930797,6 +930385,45 @@
 "quality": 0
 },
 {
+"id": "R3e40c140",
+"name": "Nicolaus Copernicus University",
+"type": "university",
+"country": "Poland",
+"cc": "PL",
+"city": "Torun",
+"url": "https://www.umk.pl",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "openalex",
+"oa": "https://openalex.org/I3019271933",
+"ror": "https://ror.org/0102mm775",
+"works": 50571,
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"scholarship": "https://portal.umk.pl/pl/event/nabory-visegrad-fellowship-krotkoterminowe-stypendia-zagraniczne"
+},
+"outlinks": [],
+"js": false,
+"method_used": "adapter+html",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='www.umk.pl', port=443): Max retries exceeded with url:",
+"quality": 0,
+"listing": [
+"https://portal.umk.pl/pl/event/nabory-visegrad-fellowship-krotkoterminowe-stypendia-zagraniczne"
+],
+"rss": [],
+"sitemap": [
+"https://www.umk.pl/sitemap.xml",
+"https://www.umk.pl/en/sitemap.xml"
+],
+"sample": [
+"Directors of the Doctoral Schools",
+"Doctoral Schools"
+]
+},
+{
 "id": "R7e145f11",
 "name": "Niepubliczna Wyższa Szkoła Medyczna",
 "type": "university",
@@ -936211,6 +935838,49 @@
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
+},
+{
+"id": "R2a15e68a",
+"name": "Nāgānanda International Institute for Buddhist Studies",
+"type": "university",
+"country": "Sri Lanka",
+"cc": "LK",
+"city": "Kelaniya",
+"url": "https://niibs.lk",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I019626",
+"ror": "05qv3p611",
+"wd": null,
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"listing": [
+"https://niibs.lk/careers/",
+"https://niibs.lk/scholarships/",
+"https://niibs.lk/bursar/",
+"https://fgs.niibs.lk/",
+"https://fgs.niibs.lk/mphil-phd/"
+],
+"rss": [
+"https://niibs.lk/feed/",
+"https://niibs.lk/comments/feed/"
+],
+"sitemap": [
+"https://niibs.lk/sitemap_index.xml"
+],
+"sample": [
+"Applications are calling for MPhil. in Buddhist Studies and PhD. in Buddhist Stu",
+"Fully Funded Buddhist Nuns Scholarship Program, Nāgānanda International Institut"
+]
 },
 {
 "id": "R335b49c4",
@@ -970342,6 +970012,50 @@
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
+},
+{
+"id": "Rc3845d8e",
+"name": "Salaam University",
+"type": "university",
+"country": "SO",
+"cc": "SO",
+"city": "Mogadishu",
+"url": "http://salaam.edu.so",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I027150",
+"ror": "05g7ez988",
+"wd": null,
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"admissions": "https://salaam.edu.so/admissions/apply",
+"scholarship": "https://salaam.edu.so/admissions/scholarships"
+},
+"outlinks": [
+"aaru.edu.jo",
+"bahri.edu.sd",
+"just.edu.so",
+"uskudar.edu.tr"
+],
+"js": false,
+"method_used": "adapter+html",
+"status": "unreachable",
+"reason": "HTTPConnectionPool(host='salaam.edu.so', port=80): Max retries exceeded with url",
+"quality": 0,
+"listing": [
+"https://salaam.edu.so/admissions/scholarships"
+],
+"rss": [],
+"sitemap": [
+"https://salaam.edu.so/sitemap.xml"
+],
+"sample": [
+"Scholarships & Financial Aid",
+"Doctor of Philosophy in Management and Administration"
+]
 },
 {
 "id": "R2acaa78f",
@@ -1015983,6 +1015697,58 @@
 "quality": 0
 },
 {
+"id": "Rf3c126c0",
+"name": "The National University of Malaysia-Qatar",
+"type": "university",
+"country": "Qatar",
+"cc": "QA",
+"city": "Lusail",
+"url": "https://www.ukm.qa",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I025325",
+"ror": "028pwn228",
+"wd": null,
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"admissions": "https://ukm.edu.qa/apply-now/",
+"jobs": "https://ukm.edu.qa/career/",
+"graduate": "https://ukm.edu.qa/undergraduate-programmes/",
+"phd": "https://ukm.edu.qa/masters-phd-programmes/",
+"scholarship": "https://ukm.edu.qa/fees-scholarships/"
+},
+"outlinks": [
+"univet.rstheme.com"
+],
+"js": false,
+"method_used": "adapter+html",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='ukm.edu.qa', port=443): Max retries exceeded with url:",
+"quality": 0,
+"listing": [
+"https://ukm.edu.qa/career/",
+"https://ukm.edu.qa/masters-phd-programmes/",
+"https://ukm.edu.qa/fees-scholarships/",
+"https://ukm.edu.qa/programs/faculty-of-law-phd/",
+"https://ukm.edu.qa/programs/faculty-of-information-science-and-technology-phd/",
+"https://ukm.edu.qa/programs/faculty-of-engineering-and-built-environment-phd/"
+],
+"rss": [
+"https://ukm.edu.qa/feed/",
+"https://ukm.edu.qa/comments/feed/"
+],
+"sitemap": [
+"https://ukm.edu.qa/wp-sitemap.xml"
+],
+"sample": [
+"Fees & Scholarships",
+"Masters & PhD Programmes"
+]
+},
+{
 "id": "R108615e9",
 "name": "The New School",
 "type": "university",
@@ -1025589,6 +1025355,51 @@
 "quality": 0
 },
 {
+"id": "R347fa32d",
+"name": "United World College of South East Asia",
+"type": "university",
+"country": "Singapore",
+"cc": "SG",
+"city": "Singapore",
+"url": "https://www.uwcsea.edu.sg",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I026895",
+"ror": "025kf5q07",
+"wd": "Q1784861",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"admissions": "https://www.uwcsea.edu.sg/admissions",
+"scholarship": "https://www.uwcsea.edu.sg/admissions/fees-and-scholarships",
+"jobs": "https://www.uwcsea.edu.sg/careers-programme/home"
+},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unreachable",
+"reason": "HTTP 403",
+"quality": 0,
+"listing": [
+"https://www.uwcsea.edu.sg/admissions/fees-and-scholarships",
+"https://www.uwcsea.edu.sg/admissions/fees-and-scholarships/scholarships",
+"https://www.uwcsea.edu.sg/careers-programme/home",
+"https://www.uwcsea.edu.sg/uwcsea-careers",
+"https://www.uwcsea.edu.sg/support-us/our-priorities/our-people/named-scholarships",
+"https://www.uwcsea.edu.sg/careers-programme"
+],
+"rss": [],
+"sitemap": [
+"https://www.uwcsea.edu.sg/sitemap.xml"
+],
+"sample": [
+"Fees and Scholarships",
+"Scholarships at UWC"
+]
+},
+{
 "id": "Re7afe344",
 "name": "United World College of the Adriatic",
 "type": "university",
@@ -1025870,6 +1025681,45 @@
 "status": "blocked_robots",
 "reason": "robots.txt does not allow automated access",
 "quality": 0
+},
+{
+"id": "R2dc2a4b3",
+"name": "Universidad Adventista Dominicana",
+"type": "university",
+"country": "DO",
+"cc": "DO",
+"city": "Bonao",
+"url": "https://www.unad.edu.do",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I008196",
+"ror": "03h800j91",
+"wd": "Q5290724",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"listing": [
+"https://www.unad.edu.do/trabajos/"
+],
+"rss": [
+"https://www.unad.edu.do/feed/",
+"https://www.unad.edu.do/comments/feed/"
+],
+"sitemap": [
+"https://www.unad.edu.do/wp-sitemap.xml"
+],
+"sample": [
+"Ministro de Educación Superior propone a la UNAD crear programas de doctorado – ",
+"Doctorado en Educación"
+]
 },
 {
 "id": "R175ddeef",
@@ -1057303,6 +1057153,44 @@
 "quality": 0
 },
 {
+"id": "R597db7fc",
+"name": "University of Security Management in Košice",
+"type": "university",
+"country": "Slovakia",
+"cc": "SK",
+"city": "Košice",
+"url": "https://vsbm.sk",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I027076",
+"ror": "054ygw858",
+"wd": "Q29054632",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {
+"graduate": "https://vsbm.sk/MBA.html"
+},
+"outlinks": [],
+"js": false,
+"method_used": "html",
+"status": "unreachable",
+"reason": "HTTPSConnectionPool(host='vsbm.sk', port=443): Max retries exceeded with url: / ",
+"quality": 0,
+"listing": [
+"https://vsbm.sk/MBA.html"
+],
+"rss": [],
+"sitemap": [
+"https://vsbm.sk/sitemap.xml"
+],
+"sample": [
+"VŠBM v Košiciach - Master of Business Administration (MBA)",
+"VŠBM v Košiciach - Master of Laws (LL.M.)"
+]
+},
+{
 "id": "R5b242238",
 "name": "University of Security and Economics",
 "type": "university",
@@ -1070512,6 +1070400,46 @@
 "quality": 0
 },
 {
+"id": "Rffb33df8",
+"name": "Western Delta University",
+"type": "university",
+"country": "Nigeria",
+"cc": "NG",
+"city": "Asaba",
+"url": "http://www.wdu.edu.ng/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I021958",
+"ror": "05pvbk494",
+"wd": "Q7987775",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"listing": [
+"https://wdu.edu.ng/page/fees",
+"https://wdu.edu.ng/page/undergraduate",
+"https://wdu.edu.ng/programmes/PHD-BAD"
+],
+"rss": [
+"https://wdu.edu.ng/feed.xml"
+],
+"sitemap": [
+"https://wdu.edu.ng/sitemap.xml"
+],
+"sample": [
+"Scholarship Opportunities.",
+"Master of Business Administration (MBA)"
+]
+},
+{
 "id": "R053421da",
 "name": "Western Forensic Law Enforcement Training Center",
 "type": "university",
@@ -1083205,6 +1083133,42 @@
 "status": "no_listing",
 "reason": "no jobs / PhD / scholarship page found from the home page",
 "quality": 0
+},
+{
+"id": "Rd1815ac7",
+"name": "Zambia Catholic University",
+"type": "university",
+"country": "ZM",
+"cc": "ZM",
+"city": "Kalulushi",
+"url": "https://www.zcuniversity.edu.zm/",
+"search": null,
+"method": "auto",
+"active": true,
+"via": "institutions-db",
+"inst": "I033538",
+"ror": "054gnsn02",
+"wd": "Q8065671",
+"discovered": "2026-11-22",
+"vetted": "2026-12-25",
+"pages": {},
+"outlinks": [],
+"js": false,
+"method_used": "",
+"status": "no_listing",
+"reason": "no jobs / PhD / scholarship page found from the home page",
+"quality": 0,
+"listing": [
+"https://www.zcuniversity.edu.zm/PostgraduateStudies.html"
+],
+"rss": [],
+"sitemap": [
+"https://www.zcuniversity.edu.zm/sitemap.xml"
+],
+"sample": [
+"Postgraduate Programs",
+"Postgraduate Programs"
+]
 },
 {
 "id": "Rc2a92ff0",
