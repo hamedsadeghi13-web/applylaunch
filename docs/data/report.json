@@ -678,17 +678,17 @@
   "curated": 886,
   "discovered": 34291,
   "discovered_by_status": {
-   "verified": 9526,
-   "unverified": 8250,
-   "unreachable": 8883,
-   "no_listing": 6755,
+   "verified": 9518,
+   "unverified": 8251,
+   "unreachable": 8888,
+   "no_listing": 6757,
    "js_required": 545,
    "blocked_robots": 332
   },
   "curated_reachable": 601,
   "curated_with_real_positions": 430,
-  "discovered_verified": 9526,
-  "really_extractable_total": 9956
+  "discovered_verified": 9518,
+  "really_extractable_total": 9948
  },
  "positions": {
   "total": 73177,
@@ -735,13 +735,13 @@
    "wikidata": 9310
   },
   "checked_for_opportunities": 29372,
-  "with_verified_source": 8776,
+  "with_verified_source": 8768,
   "pages_identified": {
-   "jobs": 8325,
-   "admissions": 9573,
-   "scholarship": 7214,
-   "phd": 3131,
-   "graduate": 5676
+   "jobs": 8324,
+   "admissions": 9570,
+   "scholarship": 7213,
+   "phd": 3129,
+   "graduate": 5673
   },
   "directory_tasks_done": {
    "ror": 224,
